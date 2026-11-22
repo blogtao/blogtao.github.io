@@ -2,13 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://blog.imsoeasy.com/site/data/bookmark.json</loc>
-    
-    <lastmod>2022-11-03T15:23:12.000Z</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://blog.imsoeasy.com/2015/09/10/node-and-npm/</loc>
     
     <lastmod>2022-10-13T14:38:01.000Z</lastmod>
@@ -37,13 +30,6 @@
   </url>
   
   <url>
-    <loc>https://blog.imsoeasy.com/site/data/xsp_ios.json</loc>
-    
-    <lastmod>2022-07-15T21:30:16.000Z</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://blog.imsoeasy.com/2020/01/18/homebrew-usage/</loc>
     
     <lastmod>2022-07-13T14:27:40.000Z</lastmod>
@@ -58,20 +44,6 @@
   </url>
   
   <url>
-    <loc>https://blog.imsoeasy.com/site/data/ad.json</loc>
-    
-    <lastmod>2022-07-12T00:02:37.000Z</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>https://blog.imsoeasy.com/site/data/dsp_ios.json</loc>
-    
-    <lastmod>2022-07-11T23:50:40.000Z</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://blog.imsoeasy.com/2020/03/20/heroku-guide/</loc>
     
     <lastmod>2022-06-09T14:38:23.000Z</lastmod>
@@ -82,13 +54,6 @@
     <loc>https://blog.imsoeasy.com/2022/04/15/about-video/</loc>
     
     <lastmod>2022-04-18T13:06:40.000Z</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>https://blog.imsoeasy.com/site/data/discover_data.json</loc>
-    
-    <lastmod>2021-12-18T13:32:35.000Z</lastmod>
     
   </url>
   
@@ -296,13 +261,6 @@
   </url>
   
   <url>
-    <loc>https://blog.imsoeasy.com/baidu_verify_IH05gTwXFo.html</loc>
-    
-    <lastmod>2020-03-25T09:26:22.000Z</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://blog.imsoeasy.com/2016/06/10/afnetworking/</loc>
     
     <lastmod>2020-03-22T08:19:36.000Z</lastmod>
@@ -478,20 +436,6 @@
   </url>
   
   <url>
-    <loc>https://blog.imsoeasy.com/site/apple_app/kiwivm/TermsofUse.html</loc>
-    
-    <lastmod>2019-06-08T15:44:13.000Z</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>https://blog.imsoeasy.com/site/apple_app/kiwivm/privacy.html</loc>
-    
-    <lastmod>2019-06-08T15:43:56.000Z</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://blog.imsoeasy.com/2019/06/02/write_image_to_saved_photos_album/</loc>
     
     <lastmod>2019-06-03T13:48:25.000Z</lastmod>
@@ -611,13 +555,6 @@
   </url>
   
   <url>
-    <loc>https://blog.imsoeasy.com//404.html</loc>
-    
-    <lastmod>2018-12-19T00:35:38.000Z</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://blog.imsoeasy.com/2014/06/10/about-database/</loc>
     
     <lastmod>2018-12-19T00:26:55.000Z</lastmod>
@@ -702,13 +639,6 @@
   </url>
   
   <url>
-    <loc>https://blog.imsoeasy.com/site/privacy.html</loc>
-    
-    <lastmod>2018-11-07T13:20:43.000Z</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://blog.imsoeasy.com/site/superplayer-itunes.html</loc>
     
     <lastmod>2018-10-20T08:34:33.000Z</lastmod>
@@ -754,13 +684,6 @@
     <loc>https://blog.imsoeasy.com/2017/09/25/mqtt-iot/</loc>
     
     <lastmod>2018-03-19T03:41:12.000Z</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>https://blog.imsoeasy.com/github-404.html</loc>
-    
-    <lastmod>2018-03-13T05:22:16.000Z</lastmod>
     
   </url>
   
@@ -887,13 +810,6 @@
     <loc>https://blog.imsoeasy.com/2015/10/15/learn-use-reveal/</loc>
     
     <lastmod>2017-02-05T13:46:35.000Z</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>https://blog.imsoeasy.com/googlecb9885b940fa1d4b.html</loc>
-    
-    <lastmod>2017-01-02T09:20:55.000Z</lastmod>
     
   </url>
   

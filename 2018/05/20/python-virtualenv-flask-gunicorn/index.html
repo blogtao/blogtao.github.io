@@ -12,18 +12,21 @@
     
 
     
-    <meta name="description" content="前言 最近由于业务需要在服务器上操作，所以记录一下搭建过程。 经过多方的查找资料，最终选中 Flask Web 框架. 准备 检测或安装项目环境所需要的 Python 版本、安装 virtualenv、Flask、gunicorn 等模块。 安装 Python根据需要安装 Python 版本环境。 1pip freeze 安装 virtualenv ，并创建环境 12virtualenv --ve">
-<meta name="keywords" content="gunicorn,flask,pip,virtualenv">
+    <meta name="description" content="前言 最近由于业务需要在服务器上操作，所以记录一下搭建过程。 经过多方的查找资料，最终选中 Flask Web 框架. 准备 检测或安装项目环境所需要的 Python 版本、安装 virtualenv、Flask、gunicorn 等模块。 安装 Python根据需要安装 Python 版本环境。 1pip freeze  安装 virtualenv ，并创建环境 12virtualenv --v">
 <meta property="og:type" content="article">
 <meta property="og:title" content="使用 Python 搭建 API 服务器">
 <meta property="og:url" content="https://blog.imsoeasy.com/2018/05/20/python-virtualenv-flask-gunicorn/index.html">
 <meta property="og:site_name" content="郭工笔记">
-<meta property="og:description" content="前言 最近由于业务需要在服务器上操作，所以记录一下搭建过程。 经过多方的查找资料，最终选中 Flask Web 框架. 准备 检测或安装项目环境所需要的 Python 版本、安装 virtualenv、Flask、gunicorn 等模块。 安装 Python根据需要安装 Python 版本环境。 1pip freeze 安装 virtualenv ，并创建环境 12virtualenv --ve">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2019-12-22T06:57:32.000Z">
+<meta property="og:description" content="前言 最近由于业务需要在服务器上操作，所以记录一下搭建过程。 经过多方的查找资料，最终选中 Flask Web 框架. 准备 检测或安装项目环境所需要的 Python 版本、安装 virtualenv、Flask、gunicorn 等模块。 安装 Python根据需要安装 Python 版本环境。 1pip freeze  安装 virtualenv ，并创建环境 12virtualenv --v">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2018-05-20T13:49:25.000Z">
+<meta property="article:modified_time" content="2019-12-22T06:57:32.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="flask">
+<meta property="article:tag" content="gunicorn">
+<meta property="article:tag" content="pip">
+<meta property="article:tag" content="virtualenv">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="使用 Python 搭建 API 服务器">
-<meta name="twitter:description" content="前言 最近由于业务需要在服务器上操作，所以记录一下搭建过程。 经过多方的查找资料，最终选中 Flask Web 框架. 准备 检测或安装项目环境所需要的 Python 版本、安装 virtualenv、Flask、gunicorn 等模块。 安装 Python根据需要安装 Python 版本环境。 1pip freeze 安装 virtualenv ，并创建环境 12virtualenv --ve">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +35,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +46,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,7 +100,7 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#前言"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#准备"><span class="toc-number">2.</span> <span class="toc-text">准备</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#安装-Python"><span class="toc-number">3.</span> <span class="toc-text">安装 Python</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考资料"><span class="toc-number">4.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">5.</span> <span class="toc-text">文档信息</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%87%86%E5%A4%87"><span class="toc-number">2.</span> <span class="toc-text">准备</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85-Python"><span class="toc-number">3.</span> <span class="toc-text">安装 Python</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">4.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">5.</span> <span class="toc-text">文档信息</span></a></li></ol>
 		
 		</div>
 		
@@ -105,39 +110,49 @@
 <h3 id="准备"><a href="#准备" class="headerlink" title="准备"></a>准备</h3><hr>
 <p>检测或安装项目环境所需要的 Python 版本、安装 virtualenv、Flask、gunicorn 等模块。</p>
 <h3 id="安装-Python"><a href="#安装-Python" class="headerlink" title="安装 Python"></a>安装 Python</h3><p>根据需要安装 Python 版本环境。</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip freeze</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip freeze</span><br></pre></td></tr></table></figure>
+
 <p>安装 virtualenv ，并创建环境</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">virtualenv --version</span><br><span class="line">virtualenv  -p /usr/bin/python2.7 venv2.7 //指定 python 版本 会带pip 过来， py3.4 之后不会带有pip.</span><br></pre></td></tr></table></figure>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">source ./venv2.7/bin/activate  //进入虚拟环境  source ./venv/bin/activate</span><br><span class="line">deactivate //退出环境</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">virtualenv --version</span><br><span class="line">virtualenv  -p /usr/bin/python2.7 venv2.7 //指定 python 版本 会带pip 过来， py3.4 之后不会带有pip.</span><br></pre></td></tr></table></figure>
+
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">source ./venv2.7/bin/activate  //进入虚拟环境  source ./venv/bin/activate</span><br><span class="line">deactivate //退出环境</span><br></pre></td></tr></table></figure>
+
 <p><code>--no-site-packages</code> 表示不带任何包</p>
 <p>删除：直接删除 环境(eg:venv2.7) 文件夹即可。</p>
 <p>安装 Flask</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">pip2.7 install flask</span><br><span class="line">pip2.7 install requests</span><br><span class="line">pip2.7 install flask_restful</span><br><span class="line"> </span><br><span class="line">pip install qiniu</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">pip2.7 install flask</span><br><span class="line">pip2.7 install requests</span><br><span class="line">pip2.7 install flask_restful</span><br><span class="line"> </span><br><span class="line">pip install qiniu</span><br></pre></td></tr></table></figure>
+
 <p>安装 gunicorn</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">pip3 install gunicorn</span><br><span class="line"></span><br><span class="line">gunicorn -w 2 -b 127.0.0.1:9045 testflaskapi:app   //监听端口，</span><br><span class="line"></span><br><span class="line">pstree -ap|grep gunicorn</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">pip3 install gunicorn</span><br><span class="line"></span><br><span class="line">gunicorn -w 2 -b 127.0.0.1:9045 testflaskapi:app   //监听端口，</span><br><span class="line"></span><br><span class="line">pstree -ap|grep gunicorn</span><br></pre></td></tr></table></figure>
+
 <p>重启Gunicorn任务</p>
-<p>先进行查找<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pstree -ap | grep gunicorn</span><br></pre></td></tr></table></figure></p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">kill -HUP 14226 //重启子线程任务</span><br></pre></td></tr></table></figure>
+<p>先进行查找</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pstree -ap | grep gunicorn</span><br></pre></td></tr></table></figure>
+
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">kill -HUP 14226 //重启子线程任务</span><br></pre></td></tr></table></figure>
 <p>退出Gunicorn任务</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">kill -9 28097 //退出主线程任务</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">kill -9 28097 //退出主线程任务</span><br></pre></td></tr></table></figure>
+
 <p>结合 Nginx 进行反向代理</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">server &#123;</span><br><span class="line">    listen       80;</span><br><span class="line">    server_name  api.imsoeasy.com;</span><br><span class="line">    access_log  /var/log/nginx/example.log;</span><br><span class="line">    </span><br><span class="line">    location / &#123;</span><br><span class="line">		proxy_pass http://127.0.0.1:9045;</span><br><span class="line">		</span><br><span class="line">		# Set some HTTP headers so that our app knows where the request really came from</span><br><span class="line">		proxy_set_header Host $host;</span><br><span class="line">		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; </span><br><span class="line">		# proxy_set_header X-Real-IP $remote_addr;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p><a href="https://flask-restful.readthedocs.io/en/latest/" target="_blank" rel="noopener">https://flask-restful.readthedocs.io/en/latest/</a></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">server &#123;</span><br><span class="line">    listen       80;</span><br><span class="line">    server_name  api.devhitao.com;</span><br><span class="line">    access_log  /var/log/nginx/example.log;</span><br><span class="line">    </span><br><span class="line">    location / &#123;</span><br><span class="line">		proxy_pass http://127.0.0.1:9045;</span><br><span class="line">		</span><br><span class="line">		# Set some HTTP headers so that our app knows where the request really came from</span><br><span class="line">		proxy_set_header Host $host;</span><br><span class="line">		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for; </span><br><span class="line">		# proxy_set_header X-Real-IP $remote_addr;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+
+<p><a target="_blank" rel="noopener" href="https://flask-restful.readthedocs.io/en/latest/">https://flask-restful.readthedocs.io/en/latest/</a></p>
 <h3 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h3><hr>
 <ul>
-<li><a href="http://www.pythondoc.com/flask-restful/index.html" target="_blank" rel="noopener">使用 Flask 设计 RESTful APIs</a></li>
-<li><a href="https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000/001432712108300322c61f256c74803b43bfd65c6f8d0d0000" target="_blank" rel="noopener">廖雪峰 - virtualenv</a></li>
-<li><a href="https://blog.csdn.net/my2010Sam/article/details/79722189" target="_blank" rel="noopener">如何在virtualenv环境中安装指定的python版本</a></li>
-<li><a href="https://virtualenv-chinese-docs.readthedocs.io/en/latest/#" target="_blank" rel="noopener">virtualenv-chinese-docs</a></li>
-<li><a href="https://spacewander.github.io/explore-flask-zh/1-introduction.html" target="_blank" rel="noopener">Flask之旅</a></li>
-<li><a href="http://docs.gunicorn.org/en/latest/index.html" target="_blank" rel="noopener">Docs » Gunicorn - WSGI server</a></li>
-<li><a href="http://flask.pocoo.org/" target="_blank" rel="noopener">flask</a></li>
-<li><a href="https://blog.csdn.net/Yvettre/article/details/80729851" target="_blank" rel="noopener">Centos6.8：源码安装python2.7.14（和自带的python2.6共存）</a></li>
-<li><a href="https://blog.csdn.net/PantherZC/article/details/67638331" target="_blank" rel="noopener">使用flask开发RESTful架构的api服务器端–部署flask应用到nginx</a></li>
+<li><a target="_blank" rel="noopener" href="http://www.pythondoc.com/flask-restful/index.html">使用 Flask 设计 RESTful APIs</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000/001432712108300322c61f256c74803b43bfd65c6f8d0d0000">廖雪峰 - virtualenv</a></li>
+<li><a target="_blank" rel="noopener" href="https://blog.csdn.net/my2010Sam/article/details/79722189">如何在virtualenv环境中安装指定的python版本</a></li>
+<li><a target="_blank" rel="noopener" href="https://virtualenv-chinese-docs.readthedocs.io/en/latest/#">virtualenv-chinese-docs</a></li>
+<li><a target="_blank" rel="noopener" href="https://spacewander.github.io/explore-flask-zh/1-introduction.html">Flask之旅</a></li>
+<li><a target="_blank" rel="noopener" href="http://docs.gunicorn.org/en/latest/index.html">Docs » Gunicorn - WSGI server</a></li>
+<li><a target="_blank" rel="noopener" href="http://flask.pocoo.org/">flask</a></li>
+<li><a target="_blank" rel="noopener" href="https://blog.csdn.net/Yvettre/article/details/80729851">Centos6.8：源码安装python2.7.14（和自带的python2.6共存）</a></li>
+<li><a target="_blank" rel="noopener" href="https://blog.csdn.net/PantherZC/article/details/67638331">使用flask开发RESTful架构的api服务器端–部署flask应用到nginx</a></li>
 </ul>
 <h3 id="文档信息"><a href="#文档信息" class="headerlink" title="文档信息"></a>文档信息</h3><hr>
 <ul>
-<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="noopener" href="http://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY-NC-ND 4.0</a> )</li>
+<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="license noopener" target="_blank" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> )</li>
 </ul>
   
 	</div>
@@ -159,7 +174,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2018/05/20/python-virtualenv-flask-gunicorn/" data-title="使用 Python 搭建 API 服务器 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2018/05/20/python-virtualenv-flask-gunicorn/" data-title="使用 Python 搭建 API 服务器 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -200,7 +215,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#前言"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#准备"><span class="toc-number">2.</span> <span class="toc-text">准备</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#安装-Python"><span class="toc-number">3.</span> <span class="toc-text">安装 Python</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考资料"><span class="toc-number">4.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">5.</span> <span class="toc-text">文档信息</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%87%86%E5%A4%87"><span class="toc-number">2.</span> <span class="toc-text">准备</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85-Python"><span class="toc-number">3.</span> <span class="toc-text">安装 Python</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">4.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">5.</span> <span class="toc-text">文档信息</span></a></li></ol>
  
   </div>
 
@@ -274,7 +289,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -321,7 +336,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -465,16 +480,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

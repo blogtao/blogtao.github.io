@@ -13,17 +13,17 @@
 
     
     <meta name="description" content="引言 What is CocoaPods  CocoaPods manages library dependencies for your Xcode projects.   The dependencies for your projects are specified in a single text file called a Podfile. CocoaPods will resolve">
-<meta name="keywords" content="CocoaPods">
 <meta property="og:type" content="article">
 <meta property="og:title" content="CocoaPods 安装、使用、更新和卸载">
 <meta property="og:url" content="https://blog.imsoeasy.com/2015/02/26/install-use-update-cocoapods-on-mac/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="引言 What is CocoaPods  CocoaPods manages library dependencies for your Xcode projects.   The dependencies for your projects are specified in a single text file called a Podfile. CocoaPods will resolve">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2022-07-13T14:21:40.000Z">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2015-02-26T05:02:52.000Z">
+<meta property="article:modified_time" content="2026-11-22T02:43:15.111Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="CocoaPods">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="CocoaPods 安装、使用、更新和卸载">
-<meta name="twitter:description" content="引言 What is CocoaPods  CocoaPods manages library dependencies for your Xcode projects.   The dependencies for your projects are specified in a single text file called a Podfile. CocoaPods will resolve">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,7 +97,7 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#准备"><span class="toc-number">2.</span> <span class="toc-text">准备</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#升级-Gems"><span class="toc-number">2.1.</span> <span class="toc-text">升级 Gems</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#更改-RubyGems-源"><span class="toc-number">2.2.</span> <span class="toc-text">更改 RubyGems 源</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#安装"><span class="toc-number">3.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#使用"><span class="toc-number">4.</span> <span class="toc-text">使用</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#第三方类库"><span class="toc-number">4.1.</span> <span class="toc-text">第三方类库</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#更改-Spec-镜像源"><span class="toc-number">4.2.</span> <span class="toc-text">更改 Spec 镜像源</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#更新升级"><span class="toc-number">5.</span> <span class="toc-text">更新升级</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#卸载"><span class="toc-number">6.</span> <span class="toc-text">卸载</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FQA"><span class="toc-number">7.</span> <span class="toc-text">FQA</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考链接"><span class="toc-number">8.</span> <span class="toc-text">参考链接</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">9.</span> <span class="toc-text">文档信息</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%87%86%E5%A4%87"><span class="toc-number">2.</span> <span class="toc-text">准备</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8D%87%E7%BA%A7-Gems"><span class="toc-number">2.1.</span> <span class="toc-text">升级 Gems</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9B%B4%E6%94%B9-RubyGems-%E6%BA%90"><span class="toc-number">2.2.</span> <span class="toc-text">更改 RubyGems 源</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85"><span class="toc-number">3.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BD%BF%E7%94%A8"><span class="toc-number">4.</span> <span class="toc-text">使用</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%AC%AC%E4%B8%89%E6%96%B9%E7%B1%BB%E5%BA%93"><span class="toc-number">4.1.</span> <span class="toc-text">第三方类库</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9B%B4%E6%94%B9-Spec-%E9%95%9C%E5%83%8F%E6%BA%90"><span class="toc-number">4.2.</span> <span class="toc-text">更改 Spec 镜像源</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9B%B4%E6%96%B0%E5%8D%87%E7%BA%A7"><span class="toc-number">5.</span> <span class="toc-text">更新升级</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8D%B8%E8%BD%BD"><span class="toc-number">6.</span> <span class="toc-text">卸载</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FQA"><span class="toc-number">7.</span> <span class="toc-text">FQA</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E9%93%BE%E6%8E%A5"><span class="toc-number">8.</span> <span class="toc-text">参考链接</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">9.</span> <span class="toc-text">文档信息</span></a></li></ol>
 		
 		</div>
 		
@@ -107,67 +109,98 @@
 <blockquote>
 <p>The dependencies for your projects are specified in a single text file called a Podfile. CocoaPods will resolve dependencies between libraries, fetch the resulting source code, then link it together in an Xcode workspace to build your project</p>
 </blockquote>
-<p>有兴趣的小伙伴，可以研究一下官方文档，附赠下面几个链接。<br><a href="https://guides.cocoapods.org/using/getting-started.html" target="_blank" rel="noopener">Getting Started</a>、<a href="https://blog.cocoapods.org" target="_blank" rel="noopener">CocosPods Blog</a>、 <a href="https://github.com/CocoaPods/CocoaPods/releases/tag/1.1.1" target="_blank" rel="noopener">CocosPods Source Code on Github</a></p>
+<p>有兴趣的小伙伴，可以研究一下官方文档，附赠下面几个链接。<br><a target="_blank" rel="noopener" href="https://guides.cocoapods.org/using/getting-started.html">Getting Started</a>、<a target="_blank" rel="noopener" href="https://blog.cocoapods.org/">CocosPods Blog</a>、 <a target="_blank" rel="noopener" href="https://github.com/CocoaPods/CocoaPods/releases/tag/1.1.1">CocosPods Source Code on Github</a></p>
 <h3 id="准备"><a href="#准备" class="headerlink" title="准备"></a>准备</h3><hr>
 <h4 id="升级-Gems"><a href="#升级-Gems" class="headerlink" title="升级 Gems"></a>升级 Gems</h4><hr>
-<p>0、查看 gem 系统版本<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ gem -v //查看系统版本</span><br></pre></td></tr></table></figure></p>
-<p>1、升级 gem<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ gem update --system //进行升级</span><br></pre></td></tr></table></figure></p>
+<p>0、查看 gem 系统版本</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ gem -v //查看系统版本</span><br></pre></td></tr></table></figure>
+<p>1、升级 gem</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ gem update --system //进行升级</span><br></pre></td></tr></table></figure>
 <h4 id="更改-RubyGems-源"><a href="#更改-RubyGems-源" class="headerlink" title="更改 RubyGems 源"></a>更改 RubyGems 源</h4><hr>
 <blockquote>
 <p>RubyGems 是 Ruby 的高级软件包管理器</p>
 </blockquote>
-<p>0、查看系统 RubyGems 的安装源，一般系统默认镜像源为 <a href="https://rubygems.org/" target="_blank" rel="noopener">https://rubygems.org/</a> 。<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ gem sources -l</span><br></pre></td></tr></table></figure></p>
-<p>1、若电脑环境访问外网吃力，可用国内镜像源，目前国内可靠镜像源有： <a href="https://ruby-china.org/" target="_blank" rel="noopener">Ruby China</a> 的 <code>https://gems.ruby-china.com/</code>。</p>
-<p>1.1、将镜像源改为 <code>https://gems.ruby-china.com/</code>：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ gem source --remove https://rubygems.org/</span><br><span class="line">$ gem sources --add https://gems.ruby-china.com/</span><br></pre></td></tr></table></figure></p>
+<p>0、查看系统 RubyGems 的安装源，一般系统默认镜像源为 <a target="_blank" rel="noopener" href="https://rubygems.org/">https://rubygems.org/</a> 。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ gem sources -l</span><br></pre></td></tr></table></figure>
+
+<p>1、若电脑环境访问外网吃力，可用国内镜像源，目前国内可靠镜像源有： <a target="_blank" rel="noopener" href="https://ruby-china.org/">Ruby China</a> 的 <code>https://gems.ruby-china.com/</code>。</p>
+<p>1.1、将镜像源改为 <code>https://gems.ruby-china.com/</code>：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ gem source --remove https://rubygems.org/</span><br><span class="line">$ gem sources --add https://gems.ruby-china.com/</span><br></pre></td></tr></table></figure>
+
 <p>上面两行代码可以合并成一行代码进行处理，即：</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ gem sources --add https://gems.ruby-china.com/ --remove https://rubygems.org/</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ gem sources --add https://gems.ruby-china.com/ --remove https://rubygems.org/</span><br></pre></td></tr></table></figure>
+
 <blockquote>
-<p>在使用国外镜像时，如果遇到 SSL 证书问题，你又无法解决，请直接用 <a href="https://gems.ruby-china.com" target="_blank" rel="noopener">https://gems.ruby-china.com</a> 避免 SSL 的问题。</p>
+<p>在使用国外镜像时，如果遇到 SSL 证书问题，你又无法解决，请直接用 <a target="_blank" rel="noopener" href="https://gems.ruby-china.com/">https://gems.ruby-china.com</a> 避免 SSL 的问题。</p>
 </blockquote>
-<p>更改之后后悔怎么办，可以通过下面命令重置为官方源：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">gem sources -a https://rubygems.org/ -r https://gems.ruby-china.com/</span><br></pre></td></tr></table></figure></p>
+<p>更改之后后悔怎么办，可以通过下面命令重置为官方源：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">gem sources -a https://rubygems.org/ -r https://gems.ruby-china.com/ </span><br></pre></td></tr></table></figure>
+
 <h3 id="安装"><a href="#安装" class="headerlink" title="安装"></a>安装</h3><hr>
-<p>1、使用 gem 安装 Cocoapods , 输入管理员密码，回车。（注：这里指的安装是系统全局安装，不是专为某个用户安装）<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">$ sudo gem install cocoapods </span><br><span class="line">or</span><br><span class="line">$ sudo gem install cocoapods -v 版本号(1.1.0) //指定版本安装</span><br><span class="line">or</span><br><span class="line">$ sudo gem install cocoapods --pre  //安装最新版本，包括 beta 版</span><br></pre></td></tr></table></figure></p>
-<p>如系统 10.11 later 以后<a href="https://github.com/CocoaPods/CocoaPods/issues/3680" target="_blank" rel="noopener">安装方法</a><br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ sudo gem install -n /usr/local/bin cocoapods</span><br><span class="line">or</span><br><span class="line">$ sudo gem install -n /usr/local/bin cocoapods -v 1.7.2 //指定版本安装</span><br></pre></td></tr></table></figure></p>
-<p>2、执行 <code>pod setup</code> 配置 CocoaPods 的环境，实际上是更新本地类库（注：更新可能需要一些时间，请耐心等待）。<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ pod setup //配置 cocoapods 环境</span><br></pre></td></tr></table></figure></p>
-<p>3、搜索查看类库，如果显示查找结果，则安装成功。<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ pod env //查看本地 Cocoapods 安装情况</span><br><span class="line">$ gem which cocoapods //查看 Cocoapods 安装路径</span><br><span class="line">$ pod search YYKit(类库名)</span><br></pre></td></tr></table></figure></p>
+<p>1、使用 gem 安装 Cocoapods , 输入管理员密码，回车。（注：这里指的安装是系统全局安装，不是专为某个用户安装）</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">$ sudo gem install cocoapods </span><br><span class="line">or</span><br><span class="line">$ sudo gem install cocoapods -v 版本号(1.1.0) //指定版本安装</span><br><span class="line">or</span><br><span class="line">$ sudo gem install cocoapods --pre  //安装最新版本，包括 beta 版</span><br></pre></td></tr></table></figure>
+
+<p>如系统 10.11 later 以后<a target="_blank" rel="noopener" href="https://github.com/CocoaPods/CocoaPods/issues/3680">安装方法</a></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ sudo gem install -n /usr/local/bin cocoapods</span><br><span class="line">or</span><br><span class="line">$ sudo gem install -n /usr/local/bin cocoapods -v 1.7.2 //指定版本安装</span><br></pre></td></tr></table></figure>
+
+<p>2、执行 <code>pod setup</code> 配置 CocoaPods 的环境，实际上是更新本地类库（注：更新可能需要一些时间，请耐心等待）。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ pod setup //配置 cocoapods 环境</span><br></pre></td></tr></table></figure>
+<p>3、搜索查看类库，如果显示查找结果，则安装成功。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ pod env //查看本地 Cocoapods 安装情况</span><br><span class="line">$ gem which cocoapods //查看 Cocoapods 安装路径</span><br><span class="line">$ pod search YYKit(类库名)</span><br></pre></td></tr></table></figure>
+
 <h3 id="使用"><a href="#使用" class="headerlink" title="使用"></a>使用</h3><hr>
 <h4 id="第三方类库"><a href="#第三方类库" class="headerlink" title="第三方类库"></a>第三方类库</h4><hr>
-<p>0、<code>$ cd 项目目录</code>,在项目目录下输入 <code>pod init</code> ,快速生成 Podfile 文件<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ pod search YYKit</span><br></pre></td></tr></table></figure></p>
-<p>1、打开 Podfile 文件，在其中输入想要插入的类库，比如: <code>pod &#39;YYKit&#39;, &#39;~&gt; 1.0.1&#39;</code><br>2、第一次使用 <code>pod install</code> 命令进行插入相应的类库，以后输入 <code>pod update</code> 命令即可。</p>
-<p>可参考官方 <a href="https://guides.cocoapods.org/using/the-podfile.html" target="_blank" rel="noopener">Podfile</a> 文件使用说明</p>
-<p>1、输入 <code>pod install</code>，终端无响应, 可以添加相应的参数忽略 specs 库的升级：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ pod install --verbose --no-repo-update # --verbose 可以查看到内部情况</span><br><span class="line">$ pod update --verbose --no-repo-update</span><br></pre></td></tr></table></figure></p>
+<p>0、<code>$ cd 项目目录</code>,在项目目录下输入 <code>pod init</code> ,快速生成 Podfile 文件</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ pod search YYKit</span><br></pre></td></tr></table></figure>
+
+<p>1、打开 Podfile 文件，在其中输入想要插入的类库，比如: <code>pod &#39;YYKit&#39;, &#39;~&gt; 1.0.1&#39; </code><br>2、第一次使用 <code>pod install</code> 命令进行插入相应的类库，以后输入 <code>pod update</code> 命令即可。</p>
+<p>可参考官方 <a target="_blank" rel="noopener" href="https://guides.cocoapods.org/using/the-podfile.html">Podfile</a> 文件使用说明</p>
+<p>1、输入 <code>pod install</code>，终端无响应, 可以添加相应的参数忽略 specs 库的升级：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ pod install --verbose --no-repo-update # --verbose 可以查看到内部情况</span><br><span class="line">$ pod update --verbose --no-repo-update</span><br></pre></td></tr></table></figure>
+
 <h4 id="更改-Spec-镜像源"><a href="#更改-Spec-镜像源" class="headerlink" title="更改 Spec 镜像源"></a>更改 Spec 镜像源</h4><hr>
-<p>由于 specs 镜像在 <a href="https://github.com/CocoaPods/Specs" target="_blank" rel="noopener">GitHub</a> 上，可能会导致输入 <code>pod install</code> 终端很长时间无响应，假如国内有个 Specs 源且访问比国外快，可进行更换 CocoaPods 镜像地址，比如：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ pod repo remove master //移除本地分支</span><br><span class="line">$ pod repo add master https://blog.imsoeasy.com/CocoaPods/Specs.git //添加镜像源</span><br><span class="line">$ pod repo update //更新本地 pod 类库</span><br></pre></td></tr></table></figure></p>
+<p>由于 specs 镜像在 <a target="_blank" rel="noopener" href="https://github.com/CocoaPods/Specs">GitHub</a> 上，可能会导致输入 <code>pod install</code> 终端很长时间无响应，假如国内有个 Specs 源且访问比国外快，可进行更换 CocoaPods 镜像地址，比如：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ pod repo remove master //移除本地分支</span><br><span class="line">$ pod repo add master https://blog.imsoeasy.com/CocoaPods/Specs.git //添加镜像源</span><br><span class="line">$ pod repo update //更新本地 pod 类库</span><br></pre></td></tr></table></figure>
 <blockquote>
 <p>由于 pod 新版本更新会导致重复 clone 一份 pod 文件下来，解决方法 Podfile 第一行加入 <code>source &#39;https://blog.imsoeasy.com/CocoaPods/Specs.git&#39;</code></p>
 </blockquote>
 <h3 id="更新升级"><a href="#更新升级" class="headerlink" title="更新升级"></a>更新升级</h3><hr>
 <p>更新一般有 2 种方法，第一种方法：先卸载后安装；第二种方法：覆盖安装；第一种方法，请参考卸载和安装方法，第二种方法同样参考安装方法。</p>
 <h3 id="卸载"><a href="#卸载" class="headerlink" title="卸载"></a>卸载</h3><hr>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ pod env //查看本地 Cocoapods 安装情况</span><br><span class="line">$ sudo gem uninstall cocoapods -v 1.6.0 //指定版本号卸载</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ pod env //查看本地 Cocoapods 安装情况</span><br><span class="line">$ sudo gem uninstall cocoapods -v 1.6.0 //指定版本号卸载</span><br></pre></td></tr></table></figure>
+
 <h3 id="FQA"><a href="#FQA" class="headerlink" title="FQA"></a>FQA</h3><hr>
-<p>0、在生成 <code>Podfile</code> 文件时，输入 <code>pod init</code>，报错信息为：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">xcrun: error: active developer path (&quot;/Volumes/Xcode/Xcode.app/Contents/Developer&quot;) does not exist, </span><br><span class="line">use `xcode-select --switch path/to/Xcode.app` to specify the Xcode that you wish to use for command line developer tools (or see `man xcode-select`)</span><br></pre></td></tr></table></figure></p>
-<p>或遇到 <code>pod setup</code> ,提示：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">[!] The `master` repo is not a git repo</span><br></pre></td></tr></table></figure></p>
-<p>解决方法：在终端中输入<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$  sudo  xcode-select -s  /Applications/Xcode.app</span><br></pre></td></tr></table></figure></p>
+<p>0、在生成 <code>Podfile</code> 文件时，输入 <code>pod init</code>，报错信息为：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">xcrun: error: active developer path (&quot;/Volumes/Xcode/Xcode.app/Contents/Developer&quot;) does not exist, </span><br><span class="line">use `xcode-select --switch path/to/Xcode.app` to specify the Xcode that you wish to use for command line developer tools (or see `man xcode-select`)</span><br></pre></td></tr></table></figure>
+<p>或遇到 <code>pod setup</code> ,提示：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">[!] The `master` repo is not a git repo</span><br></pre></td></tr></table></figure>
+<p>解决方法：在终端中输入</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$  sudo  xcode-select -s  /Applications/Xcode.app</span><br></pre></td></tr></table></figure>
+
 <hr>
 <p>3、通过 <code>pod search 类库名</code> 命令搜索出来的仓库版本低于 GitHub 上现有的版本号，或者出现 <code>xxx (~&gt; x.y.z)</code> required by <code>Podfile</code> 错误提示方法，目前我所知的解决方法有 2 种，第一种是重新安装 CocoaPods，进而升级 CocoaPods 版本号；第二种方法是升级本地的 specs 仓库。我们这里介绍一下第二种方法：</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ pod setup //不要添加任何参数，静静的等待，期间可以看个电影什么的</span><br></pre></td></tr></table></figure>
-<p>查看更新进度，新建终端窗口<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ cd ~/.cocoapods  //切换到本地仓库源路径</span><br><span class="line">$ du -sh * //可以查看文件大小的变化</span><br></pre></td></tr></table></figure></p>
-<p>据说，还可以在 GitHub 上下载镜像源进行替换，无聊的小伙伴可以试试。<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">//如果本地存在 cocoapods 文件的话，请将其移除 rm -fr ~/.cocoapods 然后在创建。</span><br><span class="line">$ mkdir -p ~/.cocoapods/repos </span><br><span class="line">$ git init</span><br><span class="line">$ git remote add origin https://github.com/CocoaPods/Specs.git</span><br><span class="line">$ git pull</span><br></pre></td></tr></table></figure></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ pod setup //不要添加任何参数，静静的等待，期间可以看个电影什么的</span><br></pre></td></tr></table></figure>
+<p>查看更新进度，新建终端窗口</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ cd ~/.cocoapods  //切换到本地仓库源路径</span><br><span class="line">$ du -sh * //可以查看文件大小的变化</span><br></pre></td></tr></table></figure>
+<p>据说，还可以在 GitHub 上下载镜像源进行替换，无聊的小伙伴可以试试。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">//如果本地存在 cocoapods 文件的话，请将其移除 rm -fr ~/.cocoapods 然后在创建。</span><br><span class="line">$ mkdir -p ~/.cocoapods/repos </span><br><span class="line">$ git init</span><br><span class="line">$ git remote add origin https://github.com/CocoaPods/Specs.git</span><br><span class="line">$ git pull</span><br></pre></td></tr></table></figure>
+
 <hr>
-<p>4、当我们在安装 or 升级的过程中，遇到类似错误：Operation not permitted - /usr/bin/pod、 Operation not permitted - /usr/bin/xcodeproj，执行 <code>sudo gem install -n /usr/local/bin cocoapods</code> 进行安装即可。eg: 指定版本安装：sudo gem install -n /usr/local/bin cocoapods -v 1.3.0</p>
-<p>Q5: 若在 Apple M1 芯片电脑上通过 gem 进行安装可能会报错，可通过下面命令解决：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"># Did you try:</span><br><span class="line">$ sudo arch -x86_64 gem install ffi</span><br><span class="line"></span><br><span class="line"># And run: arch -x86_64 pod install instead of pod install.</span><br><span class="line">arch -x86_64 pod install</span><br></pre></td></tr></table></figure></p>
+<p>4、当我们在安装 or 升级的过程中，遇到类似错误：Operation not permitted - &#x2F;usr&#x2F;bin&#x2F;pod、 Operation not permitted - &#x2F;usr&#x2F;bin&#x2F;xcodeproj，执行 <code>sudo gem install -n /usr/local/bin cocoapods</code> 进行安装即可。eg: 指定版本安装：sudo gem install -n &#x2F;usr&#x2F;local&#x2F;bin cocoapods -v 1.3.0</p>
+<p>Q5: 若在 Apple M1 芯片电脑上通过 gem 进行安装可能会报错，可通过下面命令解决：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"># Did you try:</span><br><span class="line">$ sudo arch -x86_64 gem install ffi</span><br><span class="line"></span><br><span class="line"># And run: arch -x86_64 pod install instead of pod install.</span><br><span class="line">arch -x86_64 pod install</span><br></pre></td></tr></table></figure>
+
 <h3 id="参考链接"><a href="#参考链接" class="headerlink" title="参考链接"></a>参考链接</h3><hr>
 <ul>
-<li><a href="http://blog.devtang.com/2014/05/25/use-cocoapod-to-manage-ios-lib-dependency/" target="_blank" rel="noopener">用CocoaPods做iOS程序的依赖管理</a></li>
-<li><a href="http://www.exiatian.com/cocoapods%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8%E5%8F%8A%E9%85%8D%E7%BD%AE%E7%A7%81%E6%9C%89%E5%BA%93/" target="_blank" rel="noopener">CocoaPods安装使用及配置私有库</a></li>
-<li><a href="http://code4app.com/article/cocoapods-install-usage#install" target="_blank" rel="noopener">如何下载和安装CocoaPods？</a></li>
-<li><a href="https://www.cocoanetics.com/2012/07/you-dont-need-the-xcode-command-line-tools/" target="_blank" rel="noopener">You Don’t Need The Xcode “Command Line Tools”</a></li>
-<li><a href="https://github.com/CocoaPods/CocoaPods/issues/6223" target="_blank" rel="noopener">pod setup taking a long time #6223</a></li>
+<li><a target="_blank" rel="noopener" href="http://blog.devtang.com/2014/05/25/use-cocoapod-to-manage-ios-lib-dependency/">用CocoaPods做iOS程序的依赖管理</a></li>
+<li><a target="_blank" rel="noopener" href="http://www.exiatian.com/cocoapods%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8%E5%8F%8A%E9%85%8D%E7%BD%AE%E7%A7%81%E6%9C%89%E5%BA%93/">CocoaPods安装使用及配置私有库</a></li>
+<li><a target="_blank" rel="noopener" href="http://code4app.com/article/cocoapods-install-usage#install">如何下载和安装CocoaPods？</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.cocoanetics.com/2012/07/you-dont-need-the-xcode-command-line-tools/">You Don’t Need The Xcode “Command Line Tools”</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/CocoaPods/CocoaPods/issues/6223">pod setup taking a long time #6223</a></li>
 </ul>
 <h3 id="文档信息"><a href="#文档信息" class="headerlink" title="文档信息"></a>文档信息</h3><hr>
 <ul>
-<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="noopener" href="http://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY-NC-ND 4.0</a> )</li>
+<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="license noopener" target="_blank" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> )</li>
 </ul>
   
 	</div>
@@ -176,7 +209,7 @@
 
 <div class="article-categories">
   <span></span>
-  <a class="article-category-link" href="/categories/开发工具/">开发工具</a>
+  <a class="article-category-link" href="/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/">开发工具</a>
 </div>
 
 
@@ -189,7 +222,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2015/02/26/install-use-update-cocoapods-on-mac/" data-title="CocoaPods 安装、使用、更新和卸载 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2015/02/26/install-use-update-cocoapods-on-mac/" data-title="CocoaPods 安装、使用、更新和卸载 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -230,7 +263,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#准备"><span class="toc-number">2.</span> <span class="toc-text">准备</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#升级-Gems"><span class="toc-number">2.1.</span> <span class="toc-text">升级 Gems</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#更改-RubyGems-源"><span class="toc-number">2.2.</span> <span class="toc-text">更改 RubyGems 源</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#安装"><span class="toc-number">3.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#使用"><span class="toc-number">4.</span> <span class="toc-text">使用</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#第三方类库"><span class="toc-number">4.1.</span> <span class="toc-text">第三方类库</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#更改-Spec-镜像源"><span class="toc-number">4.2.</span> <span class="toc-text">更改 Spec 镜像源</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#更新升级"><span class="toc-number">5.</span> <span class="toc-text">更新升级</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#卸载"><span class="toc-number">6.</span> <span class="toc-text">卸载</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FQA"><span class="toc-number">7.</span> <span class="toc-text">FQA</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考链接"><span class="toc-number">8.</span> <span class="toc-text">参考链接</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">9.</span> <span class="toc-text">文档信息</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%87%86%E5%A4%87"><span class="toc-number">2.</span> <span class="toc-text">准备</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8D%87%E7%BA%A7-Gems"><span class="toc-number">2.1.</span> <span class="toc-text">升级 Gems</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9B%B4%E6%94%B9-RubyGems-%E6%BA%90"><span class="toc-number">2.2.</span> <span class="toc-text">更改 RubyGems 源</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85"><span class="toc-number">3.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BD%BF%E7%94%A8"><span class="toc-number">4.</span> <span class="toc-text">使用</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%AC%AC%E4%B8%89%E6%96%B9%E7%B1%BB%E5%BA%93"><span class="toc-number">4.1.</span> <span class="toc-text">第三方类库</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9B%B4%E6%94%B9-Spec-%E9%95%9C%E5%83%8F%E6%BA%90"><span class="toc-number">4.2.</span> <span class="toc-text">更改 Spec 镜像源</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9B%B4%E6%96%B0%E5%8D%87%E7%BA%A7"><span class="toc-number">5.</span> <span class="toc-text">更新升级</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8D%B8%E8%BD%BD"><span class="toc-number">6.</span> <span class="toc-text">卸载</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FQA"><span class="toc-number">7.</span> <span class="toc-text">FQA</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E9%93%BE%E6%8E%A5"><span class="toc-number">8.</span> <span class="toc-text">参考链接</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">9.</span> <span class="toc-text">文档信息</span></a></li></ol>
  
   </div>
 
@@ -304,7 +337,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -351,7 +384,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -495,16 +528,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

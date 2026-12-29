@@ -12,18 +12,18 @@
     
 
     
-    <meta name="description" content="前言 Python 可以通过符合 DBAPI 规范设计的框架(库)可操作 MySQL 数据库。比如：PyMySQL、mysqlclient等 PyMySQL 安装 1pip3 install PyMySQL 卸载 1pip3 uninstall PyMySQL 用法 纯用法：123456self.dbcon = pymysql.connect(host=&amp;apos;localhost&amp;apos;,">
-<meta name="keywords" content="mysql">
+    <meta name="description" content="前言 Python 可以通过符合 DBAPI 规范设计的框架(库)可操作 MySQL 数据库。比如：PyMySQL、mysqlclient等 PyMySQL 安装 1pip3 install PyMySQL  卸载 1pip3 uninstall PyMySQL 用法 纯用法： 123456self.dbcon &#x3D; pymysql.connect(host&#x3D;&#x27;localhost&amp;#x27">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Python 连接 MySQL 数据库及用法">
 <meta property="og:url" content="https://blog.imsoeasy.com/2020/12/26/python-connector-mysql/index.html">
 <meta property="og:site_name" content="郭工笔记">
-<meta property="og:description" content="前言 Python 可以通过符合 DBAPI 规范设计的框架(库)可操作 MySQL 数据库。比如：PyMySQL、mysqlclient等 PyMySQL 安装 1pip3 install PyMySQL 卸载 1pip3 uninstall PyMySQL 用法 纯用法：123456self.dbcon = pymysql.connect(host=&amp;apos;localhost&amp;apos;,">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2020-12-28T13:20:02.000Z">
+<meta property="og:description" content="前言 Python 可以通过符合 DBAPI 规范设计的框架(库)可操作 MySQL 数据库。比如：PyMySQL、mysqlclient等 PyMySQL 安装 1pip3 install PyMySQL  卸载 1pip3 uninstall PyMySQL 用法 纯用法： 123456self.dbcon &#x3D; pymysql.connect(host&#x3D;&#x27;localhost&amp;#x27">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2020-12-26T13:49:25.000Z">
+<meta property="article:modified_time" content="2020-12-28T13:20:02.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="mysql">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Python 连接 MySQL 数据库及用法">
-<meta name="twitter:description" content="前言 Python 可以通过符合 DBAPI 规范设计的框架(库)可操作 MySQL 数据库。比如：PyMySQL、mysqlclient等 PyMySQL 安装 1pip3 install PyMySQL 卸载 1pip3 uninstall PyMySQL 用法 纯用法：123456self.dbcon = pymysql.connect(host=&amp;apos;localhost&amp;apos;,">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,31 +97,38 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#前言"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#PyMySQL"><span class="toc-number">2.</span> <span class="toc-text">PyMySQL</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#安装"><span class="toc-number">2.1.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#卸载"><span class="toc-number">2.2.</span> <span class="toc-text">卸载</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#用法"><span class="toc-number">2.3.</span> <span class="toc-text">用法</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FQA"><span class="toc-number">3.</span> <span class="toc-text">FQA</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考资料"><span class="toc-number">4.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">5.</span> <span class="toc-text">文档信息</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#PyMySQL"><span class="toc-number">2.</span> <span class="toc-text">PyMySQL</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%AE%89%E8%A3%85"><span class="toc-number">2.1.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8D%B8%E8%BD%BD"><span class="toc-number">2.2.</span> <span class="toc-text">卸载</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%94%A8%E6%B3%95"><span class="toc-number">2.3.</span> <span class="toc-text">用法</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FQA"><span class="toc-number">3.</span> <span class="toc-text">FQA</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">4.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">5.</span> <span class="toc-text">文档信息</span></a></li></ol>
 		
 		</div>
 		
 		<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><hr>
-<p>Python 可以通过符合 DBAPI 规范设计的框架(库)可操作 MySQL 数据库。比如：<a href="https://github.com/PyMySQL/PyMySQL" target="_blank" rel="noopener">PyMySQL</a>、<a href="https://github.com/PyMySQL/mysqlclient" target="_blank" rel="noopener">mysqlclient</a>等</p>
+<p>Python 可以通过符合 DBAPI 规范设计的框架(库)可操作 MySQL 数据库。比如：<a target="_blank" rel="noopener" href="https://github.com/PyMySQL/PyMySQL">PyMySQL</a>、<a target="_blank" rel="noopener" href="https://github.com/PyMySQL/mysqlclient">mysqlclient</a>等</p>
 <h3 id="PyMySQL"><a href="#PyMySQL" class="headerlink" title="PyMySQL"></a>PyMySQL</h3><hr>
 <h4 id="安装"><a href="#安装" class="headerlink" title="安装"></a>安装</h4><hr>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip3 install PyMySQL</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip3 install PyMySQL</span><br></pre></td></tr></table></figure>
+
 <h4 id="卸载"><a href="#卸载" class="headerlink" title="卸载"></a>卸载</h4><hr>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip3 uninstall PyMySQL</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pip3 uninstall PyMySQL</span><br></pre></td></tr></table></figure>
 <h4 id="用法"><a href="#用法" class="headerlink" title="用法"></a>用法</h4><hr>
-<p>纯用法：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">self.dbcon = pymysql.connect(host=&apos;localhost&apos;,</span><br><span class="line">                                     user=&apos;root&apos;,</span><br><span class="line">                                     password=&apos;devhitao&apos;,</span><br><span class="line">                                     db=&apos;blog&apos;,</span><br><span class="line">                                     charset=&apos;utf8mb4&apos;,</span><br><span class="line">                                     cursorclass=pymysql.cursors.DictCursor)</span><br></pre></td></tr></table></figure></p>
-<p>SQLAlchemy 配置：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"># dialect+driver://username:password@host:port/database</span><br><span class="line">app = Flask(__name__)</span><br><span class="line">app.config[&quot;SQLALCHEMY_DATABASE_URI&quot;] = &quot;mysql+pymysql://root:devhitao@localhost:3306/blog?charset=utf8mb4&quot;</span><br><span class="line">db = SQLAlchemy(app)</span><br></pre></td></tr></table></figure></p>
+<p>纯用法：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">self.dbcon = pymysql.connect(host=&#x27;localhost&#x27;,</span><br><span class="line">                                     user=&#x27;root&#x27;,</span><br><span class="line">                                     password=&#x27;devhitao&#x27;,</span><br><span class="line">                                     db=&#x27;blog&#x27;,</span><br><span class="line">                                     charset=&#x27;utf8mb4&#x27;,</span><br><span class="line">                                     cursorclass=pymysql.cursors.DictCursor)</span><br></pre></td></tr></table></figure>
+
+<p>SQLAlchemy 配置：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"># dialect+driver://username:password@host:port/database</span><br><span class="line">app = Flask(__name__)</span><br><span class="line">app.config[&quot;SQLALCHEMY_DATABASE_URI&quot;] = &quot;mysql+pymysql://root:devhitao@localhost:3306/blog?charset=utf8mb4&quot;</span><br><span class="line">db = SQLAlchemy(app)</span><br></pre></td></tr></table></figure>
+
 <h3 id="FQA"><a href="#FQA" class="headerlink" title="FQA"></a>FQA</h3><hr>
-<p>Q1：<br>site-packages/pymysql/cursors.py:170: Warning: (3719, “‘utf8’ is currently an alias for the character set UTF8MB3, but will be an alias for UTF8MB4 in a future release. Please consider using UTF8MB4 in order to be unambiguous.”)</p>
-<p>A1：连接数据库时指定编码，比如 ?charset=utf8mb4 ：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">app.config[&quot;SQLALCHEMY_DATABASE_URI&quot;] = &quot;mysql+pymysql://root:devhitao@localhost:3306/sms?charset=utf8mb4&quot;</span><br></pre></td></tr></table></figure></p>
+<p>Q1：<br>site-packages&#x2F;pymysql&#x2F;cursors.py:170: Warning: (3719, “‘utf8’ is currently an alias for the character set UTF8MB3, but will be an alias for UTF8MB4 in a future release. Please consider using UTF8MB4 in order to be unambiguous.”)</p>
+<p>A1：连接数据库时指定编码，比如 ?charset&#x3D;utf8mb4 ：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">app.config[&quot;SQLALCHEMY_DATABASE_URI&quot;] = &quot;mysql+pymysql://root:devhitao@localhost:3306/sms?charset=utf8mb4&quot;</span><br></pre></td></tr></table></figure>
+
 <h3 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h3><hr>
 <ul>
-<li><a href="https://pymysql.readthedocs.io/en/latest/" target="_blank" rel="noopener">Welcome to PyMySQL’s documentation!</a></li>
-<li><a href="https://docs.sqlalchemy.org/en/14/dialects/mysql.html" target="_blank" rel="noopener">MySQL and MariaDB</a></li>
+<li><a target="_blank" rel="noopener" href="https://pymysql.readthedocs.io/en/latest/">Welcome to PyMySQL’s documentation!</a></li>
+<li><a target="_blank" rel="noopener" href="https://docs.sqlalchemy.org/en/14/dialects/mysql.html">MySQL and MariaDB</a></li>
 </ul>
 <h3 id="文档信息"><a href="#文档信息" class="headerlink" title="文档信息"></a>文档信息</h3><hr>
 <ul>
-<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="noopener" href="http://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY-NC-ND 4.0</a> )</li>
+<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="license noopener" target="_blank" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> )</li>
 </ul>
   
 	</div>
@@ -141,7 +150,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2020/12/26/python-connector-mysql/" data-title="Python 连接 MySQL 数据库及用法 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2020/12/26/python-connector-mysql/" data-title="Python 连接 MySQL 数据库及用法 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -182,7 +191,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#前言"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#PyMySQL"><span class="toc-number">2.</span> <span class="toc-text">PyMySQL</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#安装"><span class="toc-number">2.1.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#卸载"><span class="toc-number">2.2.</span> <span class="toc-text">卸载</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#用法"><span class="toc-number">2.3.</span> <span class="toc-text">用法</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FQA"><span class="toc-number">3.</span> <span class="toc-text">FQA</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考资料"><span class="toc-number">4.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">5.</span> <span class="toc-text">文档信息</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#PyMySQL"><span class="toc-number">2.</span> <span class="toc-text">PyMySQL</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%AE%89%E8%A3%85"><span class="toc-number">2.1.</span> <span class="toc-text">安装</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8D%B8%E8%BD%BD"><span class="toc-number">2.2.</span> <span class="toc-text">卸载</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%94%A8%E6%B3%95"><span class="toc-number">2.3.</span> <span class="toc-text">用法</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FQA"><span class="toc-number">3.</span> <span class="toc-text">FQA</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">4.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">5.</span> <span class="toc-text">文档信息</span></a></li></ol>
  
   </div>
 
@@ -256,7 +265,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -303,7 +312,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -447,16 +456,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

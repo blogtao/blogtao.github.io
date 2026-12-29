@@ -12,18 +12,18 @@
     
 
     
-    <meta name="description" content="Mac OS苹果公司专门为苹果电脑设计的操作系统。 iOS系统以坚如磐石的UNIX为基础，既简单易用且功能强大 Mac 下为Dock，上为应用菜单栏。 OS 终端基本命令：路径 / 根路径 ./ 当前路径 ../ 上一级路径 显示当前用户名和清屏 who 和 clear 列出当前目录下的所有内容（文件/文件夹） ls or ls -l or ls -la 显示、新建和更改目录123pwd 显示出当">
-<meta name="keywords" content="Command">
+    <meta name="description" content="Mac OS苹果公司专门为苹果电脑设计的操作系统。 iOS系统以坚如磐石的UNIX为基础，既简单易用且功能强大 Mac 下为Dock，上为应用菜单栏。 OS 终端基本命令：路径 &#x2F; 根路径 .&#x2F; 当前路径 ..&#x2F; 上一级路径 显示当前用户名和清屏 who 和 clear 列出当前目录下的所有内容（文件&#x2F;文件夹） ls or ls -l  or ls -la 显示、新建和更改目录123pw">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Mac Command Line 的基本使用">
 <meta property="og:url" content="https://blog.imsoeasy.com/2014/03/15/command-line/index.html">
 <meta property="og:site_name" content="郭工笔记">
-<meta property="og:description" content="Mac OS苹果公司专门为苹果电脑设计的操作系统。 iOS系统以坚如磐石的UNIX为基础，既简单易用且功能强大 Mac 下为Dock，上为应用菜单栏。 OS 终端基本命令：路径 / 根路径 ./ 当前路径 ../ 上一级路径 显示当前用户名和清屏 who 和 clear 列出当前目录下的所有内容（文件/文件夹） ls or ls -l or ls -la 显示、新建和更改目录123pwd 显示出当">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2019-10-02T11:38:12.000Z">
+<meta property="og:description" content="Mac OS苹果公司专门为苹果电脑设计的操作系统。 iOS系统以坚如磐石的UNIX为基础，既简单易用且功能强大 Mac 下为Dock，上为应用菜单栏。 OS 终端基本命令：路径 &#x2F; 根路径 .&#x2F; 当前路径 ..&#x2F; 上一级路径 显示当前用户名和清屏 who 和 clear 列出当前目录下的所有内容（文件&#x2F;文件夹） ls or ls -l  or ls -la 显示、新建和更改目录123pw">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2014-03-15T02:00:52.000Z">
+<meta property="article:modified_time" content="2019-10-02T11:38:12.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="Command">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Mac Command Line 的基本使用">
-<meta name="twitter:description" content="Mac OS苹果公司专门为苹果电脑设计的操作系统。 iOS系统以坚如磐石的UNIX为基础，既简单易用且功能强大 Mac 下为Dock，上为应用菜单栏。 OS 终端基本命令：路径 / 根路径 ./ 当前路径 ../ 上一级路径 显示当前用户名和清屏 who 和 clear 列出当前目录下的所有内容（文件/文件夹） ls or ls -l or ls -la 显示、新建和更改目录123pwd 显示出当">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,7 +97,7 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Mac-OS"><span class="toc-number">1.</span> <span class="toc-text">Mac OS</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#OS-终端基本命令："><span class="toc-number">2.</span> <span class="toc-text">OS 终端基本命令：</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#路径"><span class="toc-number">2.1.</span> <span class="toc-text">路径</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#显示当前用户名和清屏"><span class="toc-number">2.2.</span> <span class="toc-text">显示当前用户名和清屏</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#列出当前目录下的所有内容（文件-文件夹）"><span class="toc-number">2.3.</span> <span class="toc-text">列出当前目录下的所有内容（文件/文件夹）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#显示、新建和更改目录"><span class="toc-number">2.4.</span> <span class="toc-text">显示、新建和更改目录</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#删除、拷贝和移除文件夹"><span class="toc-number">2.5.</span> <span class="toc-text">删除、拷贝和移除文件夹</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#利用SSH与远程主机进行传输文件"><span class="toc-number">2.6.</span> <span class="toc-text">利用SSH与远程主机进行传输文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#新建文件和打开文件-文件夹"><span class="toc-number">2.7.</span> <span class="toc-text">新建文件和打开文件/文件夹</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#终端"><span class="toc-number">3.</span> <span class="toc-text">终端</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Mac-OS"><span class="toc-number">1.</span> <span class="toc-text">Mac OS</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#OS-%E7%BB%88%E7%AB%AF%E5%9F%BA%E6%9C%AC%E5%91%BD%E4%BB%A4%EF%BC%9A"><span class="toc-number">2.</span> <span class="toc-text">OS 终端基本命令：</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%B7%AF%E5%BE%84"><span class="toc-number">2.1.</span> <span class="toc-text">路径</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%98%BE%E7%A4%BA%E5%BD%93%E5%89%8D%E7%94%A8%E6%88%B7%E5%90%8D%E5%92%8C%E6%B8%85%E5%B1%8F"><span class="toc-number">2.2.</span> <span class="toc-text">显示当前用户名和清屏</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%97%E5%87%BA%E5%BD%93%E5%89%8D%E7%9B%AE%E5%BD%95%E4%B8%8B%E7%9A%84%E6%89%80%E6%9C%89%E5%86%85%E5%AE%B9%EF%BC%88%E6%96%87%E4%BB%B6-%E6%96%87%E4%BB%B6%E5%A4%B9%EF%BC%89"><span class="toc-number">2.3.</span> <span class="toc-text">列出当前目录下的所有内容（文件&#x2F;文件夹）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%98%BE%E7%A4%BA%E3%80%81%E6%96%B0%E5%BB%BA%E5%92%8C%E6%9B%B4%E6%94%B9%E7%9B%AE%E5%BD%95"><span class="toc-number">2.4.</span> <span class="toc-text">显示、新建和更改目录</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%A0%E9%99%A4%E3%80%81%E6%8B%B7%E8%B4%9D%E5%92%8C%E7%A7%BB%E9%99%A4%E6%96%87%E4%BB%B6%E5%A4%B9"><span class="toc-number">2.5.</span> <span class="toc-text">删除、拷贝和移除文件夹</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%A9%E7%94%A8SSH%E4%B8%8E%E8%BF%9C%E7%A8%8B%E4%B8%BB%E6%9C%BA%E8%BF%9B%E8%A1%8C%E4%BC%A0%E8%BE%93%E6%96%87%E4%BB%B6"><span class="toc-number">2.6.</span> <span class="toc-text">利用SSH与远程主机进行传输文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%92%8C%E6%89%93%E5%BC%80%E6%96%87%E4%BB%B6-%E6%96%87%E4%BB%B6%E5%A4%B9"><span class="toc-number">2.7.</span> <span class="toc-text">新建文件和打开文件&#x2F;文件夹</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BB%88%E7%AB%AF"><span class="toc-number">3.</span> <span class="toc-text">终端</span></a></li></ol>
 		
 		</div>
 		
@@ -108,17 +110,21 @@
 <p><code>../</code> 上一级路径</p>
 <h3 id="显示当前用户名和清屏"><a href="#显示当前用户名和清屏" class="headerlink" title="显示当前用户名和清屏"></a>显示当前用户名和清屏</h3><hr>
 <p><code>who</code> 和 <code>clear</code></p>
-<h3 id="列出当前目录下的所有内容（文件-文件夹）"><a href="#列出当前目录下的所有内容（文件-文件夹）" class="headerlink" title="列出当前目录下的所有内容（文件/文件夹）"></a>列出当前目录下的所有内容（文件/文件夹）</h3><hr>
-<p><code>ls</code> or <code>ls -l</code> or <code>ls -la</code></p>
-<h3 id="显示、新建和更改目录"><a href="#显示、新建和更改目录" class="headerlink" title="显示、新建和更改目录"></a>显示、新建和更改目录</h3><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">pwd 显示出当前操作的路径</span><br><span class="line">mkdir 新建一个目录</span><br><span class="line">cd 改变当前操作的目录</span><br></pre></td></tr></table></figure>
-<h3 id="删除、拷贝和移除文件夹"><a href="#删除、拷贝和移除文件夹" class="headerlink" title="删除、拷贝和移除文件夹"></a>删除、拷贝和移除文件夹</h3><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">rm 删除文件</span><br><span class="line">cp 拷贝文件</span><br><span class="line">cp -r /var/divtao/*.* /divtao/me  //将divtao下的所有文件和文件夹，都复制到me目录下</span><br><span class="line">mv 移动文件</span><br></pre></td></tr></table></figure>
-<h3 id="利用SSH与远程主机进行传输文件"><a href="#利用SSH与远程主机进行传输文件" class="headerlink" title="利用SSH与远程主机进行传输文件"></a>利用SSH与远程主机进行传输文件</h3><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">scp -P SSH 端口号 本地文件路径  root:IP地址:远程文件路径</span><br></pre></td></tr></table></figure>
-<h3 id="新建文件和打开文件-文件夹"><a href="#新建文件和打开文件-文件夹" class="headerlink" title="新建文件和打开文件/文件夹"></a>新建文件和打开文件/文件夹</h3><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">touch 新建一个文件(文件不存在才会创建)</span><br><span class="line">open 打开文件/文件夹</span><br></pre></td></tr></table></figure>
+<h3 id="列出当前目录下的所有内容（文件-文件夹）"><a href="#列出当前目录下的所有内容（文件-文件夹）" class="headerlink" title="列出当前目录下的所有内容（文件&#x2F;文件夹）"></a>列出当前目录下的所有内容（文件&#x2F;文件夹）</h3><hr>
+<p><code>ls</code> or <code>ls -l </code> or <code>ls -la</code></p>
+<h3 id="显示、新建和更改目录"><a href="#显示、新建和更改目录" class="headerlink" title="显示、新建和更改目录"></a>显示、新建和更改目录</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">pwd 显示出当前操作的路径</span><br><span class="line">mkdir 新建一个目录</span><br><span class="line">cd 改变当前操作的目录</span><br></pre></td></tr></table></figure>
+<h3 id="删除、拷贝和移除文件夹"><a href="#删除、拷贝和移除文件夹" class="headerlink" title="删除、拷贝和移除文件夹"></a>删除、拷贝和移除文件夹</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">rm 删除文件</span><br><span class="line">cp 拷贝文件</span><br><span class="line">cp -r /var/divtao/*.* /divtao/me  //将divtao下的所有文件和文件夹，都复制到me目录下</span><br><span class="line">mv 移动文件</span><br></pre></td></tr></table></figure>
+
+<h3 id="利用SSH与远程主机进行传输文件"><a href="#利用SSH与远程主机进行传输文件" class="headerlink" title="利用SSH与远程主机进行传输文件"></a>利用SSH与远程主机进行传输文件</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">scp -P SSH 端口号 本地文件路径  root:IP地址:远程文件路径</span><br></pre></td></tr></table></figure>
+
+<h3 id="新建文件和打开文件-文件夹"><a href="#新建文件和打开文件-文件夹" class="headerlink" title="新建文件和打开文件&#x2F;文件夹"></a>新建文件和打开文件&#x2F;文件夹</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">touch 新建一个文件(文件不存在才会创建)</span><br><span class="line">open 打开文件/文件夹</span><br></pre></td></tr></table></figure>
+
+
 <p>按一下tab键，可以自动补齐指令名称、文件名、文件夹名等。</p>
 <h2 id="终端"><a href="#终端" class="headerlink" title="终端"></a>终端</h2><p>开机的时候遇到文件夹上有问号，一般是因为无法找到启动所需的系统软件。</p>
 <p>参考资料</p>
 <hr>
-<p><a href="https://www.renfei.org/blog/mac-os-x-terminal-101.html" target="_blank" rel="noopener">Mac OS X Terminal 101：终端使用初级教程</a></p>
+<p><a target="_blank" rel="noopener" href="https://www.renfei.org/blog/mac-os-x-terminal-101.html">Mac OS X Terminal 101：终端使用初级教程</a></p>
   
 	</div>
 		<footer class="article-footer clearfix">
@@ -139,7 +145,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2014/03/15/command-line/" data-title="Mac Command Line 的基本使用 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2014/03/15/command-line/" data-title="Mac Command Line 的基本使用 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -180,7 +186,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Mac-OS"><span class="toc-number">1.</span> <span class="toc-text">Mac OS</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#OS-终端基本命令："><span class="toc-number">2.</span> <span class="toc-text">OS 终端基本命令：</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#路径"><span class="toc-number">2.1.</span> <span class="toc-text">路径</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#显示当前用户名和清屏"><span class="toc-number">2.2.</span> <span class="toc-text">显示当前用户名和清屏</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#列出当前目录下的所有内容（文件-文件夹）"><span class="toc-number">2.3.</span> <span class="toc-text">列出当前目录下的所有内容（文件/文件夹）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#显示、新建和更改目录"><span class="toc-number">2.4.</span> <span class="toc-text">显示、新建和更改目录</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#删除、拷贝和移除文件夹"><span class="toc-number">2.5.</span> <span class="toc-text">删除、拷贝和移除文件夹</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#利用SSH与远程主机进行传输文件"><span class="toc-number">2.6.</span> <span class="toc-text">利用SSH与远程主机进行传输文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#新建文件和打开文件-文件夹"><span class="toc-number">2.7.</span> <span class="toc-text">新建文件和打开文件/文件夹</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#终端"><span class="toc-number">3.</span> <span class="toc-text">终端</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Mac-OS"><span class="toc-number">1.</span> <span class="toc-text">Mac OS</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#OS-%E7%BB%88%E7%AB%AF%E5%9F%BA%E6%9C%AC%E5%91%BD%E4%BB%A4%EF%BC%9A"><span class="toc-number">2.</span> <span class="toc-text">OS 终端基本命令：</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%B7%AF%E5%BE%84"><span class="toc-number">2.1.</span> <span class="toc-text">路径</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%98%BE%E7%A4%BA%E5%BD%93%E5%89%8D%E7%94%A8%E6%88%B7%E5%90%8D%E5%92%8C%E6%B8%85%E5%B1%8F"><span class="toc-number">2.2.</span> <span class="toc-text">显示当前用户名和清屏</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%97%E5%87%BA%E5%BD%93%E5%89%8D%E7%9B%AE%E5%BD%95%E4%B8%8B%E7%9A%84%E6%89%80%E6%9C%89%E5%86%85%E5%AE%B9%EF%BC%88%E6%96%87%E4%BB%B6-%E6%96%87%E4%BB%B6%E5%A4%B9%EF%BC%89"><span class="toc-number">2.3.</span> <span class="toc-text">列出当前目录下的所有内容（文件&#x2F;文件夹）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%98%BE%E7%A4%BA%E3%80%81%E6%96%B0%E5%BB%BA%E5%92%8C%E6%9B%B4%E6%94%B9%E7%9B%AE%E5%BD%95"><span class="toc-number">2.4.</span> <span class="toc-text">显示、新建和更改目录</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%A0%E9%99%A4%E3%80%81%E6%8B%B7%E8%B4%9D%E5%92%8C%E7%A7%BB%E9%99%A4%E6%96%87%E4%BB%B6%E5%A4%B9"><span class="toc-number">2.5.</span> <span class="toc-text">删除、拷贝和移除文件夹</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%A9%E7%94%A8SSH%E4%B8%8E%E8%BF%9C%E7%A8%8B%E4%B8%BB%E6%9C%BA%E8%BF%9B%E8%A1%8C%E4%BC%A0%E8%BE%93%E6%96%87%E4%BB%B6"><span class="toc-number">2.6.</span> <span class="toc-text">利用SSH与远程主机进行传输文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%92%8C%E6%89%93%E5%BC%80%E6%96%87%E4%BB%B6-%E6%96%87%E4%BB%B6%E5%A4%B9"><span class="toc-number">2.7.</span> <span class="toc-text">新建文件和打开文件&#x2F;文件夹</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BB%88%E7%AB%AF"><span class="toc-number">3.</span> <span class="toc-text">终端</span></a></li></ol>
  
   </div>
 
@@ -254,7 +260,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -301,7 +307,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -445,16 +451,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

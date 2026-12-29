@@ -12,18 +12,18 @@
     
 
     
-    <meta name="description" content="引言 报文和API 加解密 类似API：http://iP地址:port/目标路径?key0=value0&amp;amp;key1=value1&amp;amp;stamp=1473648649&amp;amp;sign=(32位md5加密后的字符) 对称加密:AES 非对称加密：RSA:公钥加密，私钥解密；私钥加签，公钥验签。 App端需要上传stamp，sign字段 加密规则：取最后一个key=value, 也可以">
-<meta name="keywords" content="MD5">
+    <meta name="description" content="引言 报文和API 加解密 类似API：http:&#x2F;&#x2F;iP地址:port&#x2F;目标路径?key0&#x3D;value0&amp;key1&#x3D;value1&amp;stamp&#x3D;1473648649&amp;sign&#x3D;(32位md5加密后的字符) 对称加密:AES 非对称加密：RSA:公钥加密，私钥解密；私钥加签，公钥验签。 App端需要上传stamp，sign字段 加密规则：取最后一个key&#x3D;value">
 <meta property="og:type" content="article">
 <meta property="og:title" content="报文加解密">
 <meta property="og:url" content="https://blog.imsoeasy.com/2015/11/10/api-body-encrypt/index.html">
 <meta property="og:site_name" content="郭工笔记">
-<meta property="og:description" content="引言 报文和API 加解密 类似API：http://iP地址:port/目标路径?key0=value0&amp;amp;key1=value1&amp;amp;stamp=1473648649&amp;amp;sign=(32位md5加密后的字符) 对称加密:AES 非对称加密：RSA:公钥加密，私钥解密；私钥加签，公钥验签。 App端需要上传stamp，sign字段 加密规则：取最后一个key=value, 也可以">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2019-09-08T15:15:23.000Z">
+<meta property="og:description" content="引言 报文和API 加解密 类似API：http:&#x2F;&#x2F;iP地址:port&#x2F;目标路径?key0&#x3D;value0&amp;key1&#x3D;value1&amp;stamp&#x3D;1473648649&amp;sign&#x3D;(32位md5加密后的字符) 对称加密:AES 非对称加密：RSA:公钥加密，私钥解密；私钥加签，公钥验签。 App端需要上传stamp，sign字段 加密规则：取最后一个key&#x3D;value">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2015-11-10T11:35:40.000Z">
+<meta property="article:modified_time" content="2019-09-08T15:15:23.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="MD5">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="报文加解密">
-<meta name="twitter:description" content="引言 报文和API 加解密 类似API：http://iP地址:port/目标路径?key0=value0&amp;amp;key1=value1&amp;amp;stamp=1473648649&amp;amp;sign=(32位md5加密后的字符) 对称加密:AES 非对称加密：RSA:公钥加密，私钥解密；私钥加签，公钥验签。 App端需要上传stamp，sign字段 加密规则：取最后一个key=value, 也可以">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,17 +97,17 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#App端"><span class="toc-number">2.</span> <span class="toc-text">App端</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#server端"><span class="toc-number">3.</span> <span class="toc-text">server端</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#App%E7%AB%AF"><span class="toc-number">2.</span> <span class="toc-text">App端</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#server%E7%AB%AF"><span class="toc-number">3.</span> <span class="toc-text">server端</span></a></li></ol>
 		
 		</div>
 		
 		<h3 id="引言"><a href="#引言" class="headerlink" title="引言"></a>引言</h3><hr>
 <p>报文和API 加解密</p>
-<p>类似API：<br><a href="http://iP地址:port/目标路径?key0=value0&amp;key1=value1&amp;stamp=1473648649&amp;sign=(32位md5加密后的字符)" target="_blank" rel="noopener">http://iP地址:port/目标路径?key0=value0&amp;key1=value1&amp;stamp=1473648649&amp;sign=(32位md5加密后的字符)</a></p>
+<p>类似API：<br><a href="http://iP地址:port/目标路径?key0=value0&key1=value1&stamp=1473648649&sign=(32位md5加密后的字符)">http://iP地址:port/目标路径?key0=value0&amp;key1=value1&amp;stamp=1473648649&amp;sign=(32位md5加密后的字符)</a></p>
 <p>对称加密:<br>AES</p>
 <p>非对称加密：<br>RSA:公钥加密，私钥解密；私钥加签，公钥验签。</p>
 <h3 id="App端"><a href="#App端" class="headerlink" title="App端"></a>App端</h3><p>需要上传stamp，sign字段</p>
-<p>加密规则：<br>取最后一个key=value, 也可以具体对某些key进行加密，注：所有的key，value也可以参与加密，具体要与后台商议好<br>sign = MD5（Key+Value+Stamp+与后台协商的字符）；&lt;!—对key、value、stamp时间戳、与后台协商的字符 进行MD5加密—&gt;</p>
+<p>加密规则：<br>取最后一个key&#x3D;value, 也可以具体对某些key进行加密，注：所有的key，value也可以参与加密，具体要与后台商议好<br>sign &#x3D; MD5（Key+Value+Stamp+与后台协商的字符）；&lt;!—对key、value、stamp时间戳、与后台协商的字符 进行MD5加密—&gt;</p>
 <h3 id="server端"><a href="#server端" class="headerlink" title="server端"></a>server端</h3><p>同样server取App上传的字段（Key+Value+Stamp+与后台协商的字符，协商好的）进行MD5加密，然后与上传的sign进行比对，相等，返回真实数据，反之，无效访问</p>
   
 	</div>
@@ -127,7 +129,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2015/11/10/api-body-encrypt/" data-title="报文加解密 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2015/11/10/api-body-encrypt/" data-title="报文加解密 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -168,7 +170,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#App端"><span class="toc-number">2.</span> <span class="toc-text">App端</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#server端"><span class="toc-number">3.</span> <span class="toc-text">server端</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#App%E7%AB%AF"><span class="toc-number">2.</span> <span class="toc-text">App端</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#server%E7%AB%AF"><span class="toc-number">3.</span> <span class="toc-text">server端</span></a></li></ol>
  
   </div>
 
@@ -242,7 +244,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -289,7 +291,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -433,16 +435,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

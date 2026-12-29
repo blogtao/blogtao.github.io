@@ -13,18 +13,19 @@
 
     
     <meta name="description" content="当 Xcode 遇上 Git，迸发出爱的火花当使用 Xcode 自带的 Git 进行版本控制，我们可能会遇到 The working copy “（工程名）” has uncommitted changes. Try committing or discarding the changes.  分析原因：可能是 Git 追踪了与系统用户相关的某个文件，而这个文件时刻在变化。 三种解决方法： 0、C">
-<meta name="keywords" content="Xcode,Git">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Xcode 项目常见问题及解决方法">
 <meta property="og:url" content="https://blog.imsoeasy.com/2015/03/23/xcode-project-pbxproj-fqa/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="当 Xcode 遇上 Git，迸发出爱的火花当使用 Xcode 自带的 Git 进行版本控制，我们可能会遇到 The working copy “（工程名）” has uncommitted changes. Try committing or discarding the changes.  分析原因：可能是 Git 追踪了与系统用户相关的某个文件，而这个文件时刻在变化。 三种解决方法： 0、C">
-<meta property="og:locale" content="zh-CN">
+<meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://blog.imsoeasy.com/images/uncommitted-changes.png">
-<meta property="og:updated_time" content="2020-12-03T13:56:18.000Z">
+<meta property="article:published_time" content="2015-03-23T14:42:02.000Z">
+<meta property="article:modified_time" content="2020-12-03T13:56:18.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="Git">
+<meta property="article:tag" content="Xcode">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Xcode 项目常见问题及解决方法">
-<meta name="twitter:description" content="当 Xcode 遇上 Git，迸发出爱的火花当使用 Xcode 自带的 Git 进行版本控制，我们可能会遇到 The working copy “（工程名）” has uncommitted changes. Try committing or discarding the changes.  分析原因：可能是 Git 追踪了与系统用户相关的某个文件，而这个文件时刻在变化。 三种解决方法： 0、C">
 <meta name="twitter:image" content="https://blog.imsoeasy.com/images/uncommitted-changes.png">
 
     
@@ -34,7 +35,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -43,7 +46,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -97,22 +100,24 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#当-Xcode-遇上-Git，迸发出爱的火花"><span class="toc-number">1.</span> <span class="toc-text">当 Xcode 遇上 Git，迸发出爱的火花</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#三种解决方法："><span class="toc-number">1.1.</span> <span class="toc-text">三种解决方法：</span></a></li></ol></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BD%93-Xcode-%E9%81%87%E4%B8%8A-Git%EF%BC%8C%E8%BF%B8%E5%8F%91%E5%87%BA%E7%88%B1%E7%9A%84%E7%81%AB%E8%8A%B1"><span class="toc-number">1.</span> <span class="toc-text">当 Xcode 遇上 Git，迸发出爱的火花</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%89%E7%A7%8D%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95%EF%BC%9A"><span class="toc-number">1.1.</span> <span class="toc-text">三种解决方法：</span></a></li></ol></li></ol>
 		
 		</div>
 		
 		<h3 id="当-Xcode-遇上-Git，迸发出爱的火花"><a href="#当-Xcode-遇上-Git，迸发出爱的火花" class="headerlink" title="当 Xcode 遇上 Git，迸发出爱的火花"></a>当 Xcode 遇上 Git，迸发出爱的火花</h3><p>当使用 Xcode 自带的 Git 进行版本控制，我们可能会遇到 <code>The working copy “（工程名）” has uncommitted changes. Try committing or discarding the changes.</code></p>
 <p><img src="/images/uncommitted-changes.png" alt="image"></p>
 <p>分析原因：可能是 Git 追踪了与系统用户相关的某个文件，而这个文件时刻在变化。</p>
-<h4 id="三种解决方法："><a href="#三种解决方法：" class="headerlink" title="三种解决方法："></a>三种解决方法：</h4><p> 0、<a href="http://stackoverflow.com/questions/11910228/cannot-push-pull-or-merge-git-working-copy-has-uncommited-changes" target="_blank" rel="noopener">Cannot pull、merge、swtich branch</a>，在项目目录下执行以下命令：</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ git rm --cached *.xcuserstate //移除索引or代码库中的文件</span><br><span class="line">$ git rm --cached *.xcuserdata  //从代码库中移除相应的跟踪文件</span><br><span class="line">$ git commit -m &quot;提交&quot; //一定要进行提交，提交到仓库。</span><br></pre></td></tr></table></figure>
-<p>1、<a href="http://stackoverflow.com/questions/20961822/xcode-the-working-copy-has-uncommitted-changes-vs-git-status-nothing" target="_blank" rel="noopener">Uncommited changes vs nothing to commit</a>，<code>cd</code> 到项目目录下(这个方法，有风险！！！)：</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">$ git reset --hard</span><br><span class="line">$ git status</span><br><span class="line">$ git commit -m &quot;此方法有风险，请慎重。&quot;</span><br><span class="line">  重启Xcode</span><br></pre></td></tr></table></figure>
+<h4 id="三种解决方法："><a href="#三种解决方法：" class="headerlink" title="三种解决方法："></a>三种解决方法：</h4><p> 0、<a target="_blank" rel="noopener" href="http://stackoverflow.com/questions/11910228/cannot-push-pull-or-merge-git-working-copy-has-uncommited-changes">Cannot pull、merge、swtich branch</a>，在项目目录下执行以下命令：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ git rm --cached *.xcuserstate //移除索引or代码库中的文件</span><br><span class="line">$ git rm --cached *.xcuserdata  //从代码库中移除相应的跟踪文件</span><br><span class="line">$ git commit -m &quot;提交&quot; //一定要进行提交，提交到仓库。</span><br></pre></td></tr></table></figure>
+
+<p>1、<a target="_blank" rel="noopener" href="http://stackoverflow.com/questions/20961822/xcode-the-working-copy-has-uncommitted-changes-vs-git-status-nothing">Uncommited changes vs nothing to commit</a>，<code>cd</code> 到项目目录下(这个方法，有风险！！！)：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">$ git reset --hard</span><br><span class="line">$ git status</span><br><span class="line">$ git commit -m &quot;此方法有风险，请慎重。&quot;</span><br><span class="line">  重启Xcode</span><br></pre></td></tr></table></figure>
+
 <p>原文回答：</p>
 <blockquote>
 <p>Okay, so I fixed my issue.</p>
 <p>With Xcode open:</p>
-<p>Open terminal - cd / to your project directory.</p>
+<p>Open terminal - cd &#x2F; to your project directory.</p>
 <p>Type in: “git reset –hard”</p>
 <p>Type in git status</p>
 <p>Restart Xcode and make a commit (Just a comment or something )</p>
@@ -123,11 +128,13 @@
 <p>　　０、在 Git 中，有一个 <code>.gitignore</code> 配置文件，这个隐藏的文件在<code>代码库目录</code>下，其中可以设置被忽略追踪的文件。
 　　</p>
 <p>　　１、打开终端 <code>cd</code> 到<code>工程代码库目录</code> ，<code>vim .gitignore</code> 输入以下命令，退出保存：</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"># Exclue the build directory</span><br><span class="line">build/*</span><br><span class="line"></span><br><span class="line"># Exclue temp nibs and swap files</span><br><span class="line">*~.nib</span><br><span class="line">*.swp</span><br><span class="line"></span><br><span class="line"># Exclue OS X folder attributes</span><br><span class="line">.DS_Store</span><br><span class="line"></span><br><span class="line"># Exclue user-specific Xcode 3 and 5 files</span><br><span class="line">*.mode1</span><br><span class="line">*.mode1v3</span><br><span class="line">*.mode2v3</span><br><span class="line">*.perspectivev3</span><br><span class="line">*.pbxuser</span><br><span class="line">*.xcworkspace</span><br><span class="line"></span><br><span class="line">xcuserstate </span><br><span class="line">xcuserdata</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"># Exclue the build directory</span><br><span class="line">build/*</span><br><span class="line"></span><br><span class="line"># Exclue temp nibs and swap files</span><br><span class="line">*~.nib</span><br><span class="line">*.swp</span><br><span class="line"></span><br><span class="line"># Exclue OS X folder attributes</span><br><span class="line">.DS_Store</span><br><span class="line"></span><br><span class="line"># Exclue user-specific Xcode 3 and 5 files</span><br><span class="line">*.mode1</span><br><span class="line">*.mode1v3</span><br><span class="line">*.mode2v3</span><br><span class="line">*.perspectivev3</span><br><span class="line">*.pbxuser</span><br><span class="line">*.xcworkspace</span><br><span class="line"></span><br><span class="line">xcuserstate </span><br><span class="line">xcuserdata  </span><br></pre></td></tr></table></figure>
+
 <p>　　２、如果考虑适用于所有的 Xcode 工程，则需要使用 git config 命令配置 Git，执行命令如下：</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">//进行全局配置，并将配置写入~/.gitignore文件</span><br><span class="line">$ git config --global core.excludesfile ~/.gitignore</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">//进行全局配置，并将配置写入~/.gitignore文件</span><br><span class="line">$ git config --global core.excludesfile ~/.gitignore </span><br></pre></td></tr></table></figure>
+
 <p>　　３、使本机上的所有代码库都默认使用 Git 用户，执行命令如下：</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ git config --global user.name userName</span><br><span class="line">$ git config --global user.email userEmail</span><br></pre></td></tr></table></figure>  
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ git config --global user.name userName</span><br><span class="line">$ git config --global user.email userEmail</span><br></pre></td></tr></table></figure>  
 	</div>
 		<footer class="article-footer clearfix">
 <div class="article-catetags">
@@ -147,7 +154,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2015/03/23/xcode-project-pbxproj-fqa/" data-title="Xcode 项目常见问题及解决方法 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2015/03/23/xcode-project-pbxproj-fqa/" data-title="Xcode 项目常见问题及解决方法 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -188,7 +195,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#当-Xcode-遇上-Git，迸发出爱的火花"><span class="toc-number">1.</span> <span class="toc-text">当 Xcode 遇上 Git，迸发出爱的火花</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#三种解决方法："><span class="toc-number">1.1.</span> <span class="toc-text">三种解决方法：</span></a></li></ol></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BD%93-Xcode-%E9%81%87%E4%B8%8A-Git%EF%BC%8C%E8%BF%B8%E5%8F%91%E5%87%BA%E7%88%B1%E7%9A%84%E7%81%AB%E8%8A%B1"><span class="toc-number">1.</span> <span class="toc-text">当 Xcode 遇上 Git，迸发出爱的火花</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%89%E7%A7%8D%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95%EF%BC%9A"><span class="toc-number">1.1.</span> <span class="toc-text">三种解决方法：</span></a></li></ol></li></ol>
  
   </div>
 
@@ -262,7 +269,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -309,7 +316,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -453,16 +460,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

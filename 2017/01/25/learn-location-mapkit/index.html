@@ -13,17 +13,18 @@
 
     
     <meta name="description" content="前言 大家对于地图并不陌生，在迷路的时候，地图指引着我们前进的方向，为我们增加动力。 地理编码 地理编码是指将地址信息建立空间坐标关系的过程，可分为正向地理编码和反向地理编码。 正向地理编码指的是由地址信息转换为坐标点的过程。 反向地理编码实现了将地球表面的地址坐标转换为标准地址(所处行政区域、所处街道、门牌号等)的过程。 地球坐标：一般全球坐标指的就是 GPS 所用的 WGS84 坐标系统；火星">
-<meta name="keywords" content="CLLocation,MapKit">
 <meta property="og:type" content="article">
 <meta property="og:title" content="定位 CLLocation 和地图 MapKit">
 <meta property="og:url" content="https://blog.imsoeasy.com/2017/01/25/learn-location-mapkit/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="前言 大家对于地图并不陌生，在迷路的时候，地图指引着我们前进的方向，为我们增加动力。 地理编码 地理编码是指将地址信息建立空间坐标关系的过程，可分为正向地理编码和反向地理编码。 正向地理编码指的是由地址信息转换为坐标点的过程。 反向地理编码实现了将地球表面的地址坐标转换为标准地址(所处行政区域、所处街道、门牌号等)的过程。 地球坐标：一般全球坐标指的就是 GPS 所用的 WGS84 坐标系统；火星">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2017-03-07T01:24:19.000Z">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2017-01-25T12:12:54.000Z">
+<meta property="article:modified_time" content="2017-03-07T01:24:19.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="CLLocation">
+<meta property="article:tag" content="MapKit">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="定位 CLLocation 和地图 MapKit">
-<meta name="twitter:description" content="前言 大家对于地图并不陌生，在迷路的时候，地图指引着我们前进的方向，为我们增加动力。 地理编码 地理编码是指将地址信息建立空间坐标关系的过程，可分为正向地理编码和反向地理编码。 正向地理编码指的是由地址信息转换为坐标点的过程。 反向地理编码实现了将地球表面的地址坐标转换为标准地址(所处行政区域、所处街道、门牌号等)的过程。 地球坐标：一般全球坐标指的就是 GPS 所用的 WGS84 坐标系统；火星">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +33,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +44,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,7 +98,7 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#前言"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#地理编码"><span class="toc-number">1.1.</span> <span class="toc-text">地理编码</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#系统地图"><span class="toc-number">2.</span> <span class="toc-text">系统地图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#高德地图"><span class="toc-number">3.</span> <span class="toc-text">高德地图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#百度地图"><span class="toc-number">4.</span> <span class="toc-text">百度地图</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#标注"><span class="toc-number">4.1.</span> <span class="toc-text">标注</span></a></li></ol></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9C%B0%E7%90%86%E7%BC%96%E7%A0%81"><span class="toc-number">1.1.</span> <span class="toc-text">地理编码</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%B3%BB%E7%BB%9F%E5%9C%B0%E5%9B%BE"><span class="toc-number">2.</span> <span class="toc-text">系统地图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE"><span class="toc-number">3.</span> <span class="toc-text">高德地图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE"><span class="toc-number">4.</span> <span class="toc-text">百度地图</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A0%87%E6%B3%A8"><span class="toc-number">4.1.</span> <span class="toc-text">标注</span></a></li></ol></li></ol>
 		
 		</div>
 		
@@ -111,9 +114,13 @@
 <!--MBKPointAnnotation 大头针-->
 <p>地图上自定义的标注点和覆盖物我们统称为地图覆盖物。您可以通过定制 BMKAnnotation 和 BMKOverlay 来添加对应的标注点和覆盖物。地图覆盖物的设计遵循数据与 View 分离的原则，BMKAnnotation 和 BMKOverlay 系列的类主要用来存放覆盖物相关的数据，BMKAnnotaionView 和 BMKOverlayView 系列类为覆盖物对应的 View。</p>
 <h4 id="标注"><a href="#标注" class="headerlink" title="标注"></a>标注</h4><hr>
-<p>BMKAnnotation为标注对应的protocal，您可以自定义标注类实现该protocal。百度地图SDK也预置了基本的标注点（BMKPointAnnotation）和一个大头针标注View（BMKPinAnnotationView），您可以直接使用来显示标注。方法如下：<br>第一步，修改您的ViewController.h文件，添加以下代码，使您的ViewController实现BMKMapViewDelegate协议：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">@interface AnnotationDemoViewController : UIViewController &lt;bmkmapviewdelegate&gt; &#123;     </span><br><span class="line">    IBOutlet BMKMapView* _mapView;      </span><br><span class="line">&#125;      </span><br><span class="line">@end</span><br></pre></td></tr></table></figure></p>
-<p>第二步，修改您的ViewController.m文件，实现BMKMapViewDelegate的_mapView:viewForAnnotation:函数，并在viewDidAppear添加标注数据对象，核心代码如下：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">- (void) viewDidAppear:(BOOL)animated &#123;    </span><br><span class="line">        // 添加一个PointAnnotation    </span><br><span class="line">        BMKPointAnnotation* annotation = [[BMKPointAnnotation alloc]init];    </span><br><span class="line">        CLLocationCoordinate2D coor; </span><br><span class="line">        coor.latitude = 39.915;   </span><br><span class="line">        coor.longitude = 116.404;</span><br><span class="line">        annotation.coordinate = coor;    </span><br><span class="line">        annotation.title = @&quot;这里是北京&quot;;    </span><br><span class="line">        [_mapView addAnnotation:annotation];    </span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure></p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">// Override  </span><br><span class="line">- (BMKAnnotationView *)mapView:(BMKMapView *)mapView viewForAnnotation:(id &lt;BMKAnnotation&gt;)annotation  </span><br><span class="line">    &#123;  </span><br><span class="line">        if ([annotation isKindOfClass:[BMKPointAnnotation class]]) &#123;  </span><br><span class="line">            BMKPinAnnotationView *newAnnotationView = [[BMKPinAnnotationView alloc] initWithAnnotation:annotation reuseIdentifier:@&quot;myAnnotation&quot;];     </span><br><span class="line">            newAnnotationView.pinColor = BMKPinAnnotationColorPurple;     </span><br><span class="line">            newAnnotationView.animatesDrop = YES;// 设置该标注点动画显示  </span><br><span class="line">            return newAnnotationView;     </span><br><span class="line">        &#125;  </span><br><span class="line">        return nil;  </span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
+<p>BMKAnnotation为标注对应的protocal，您可以自定义标注类实现该protocal。百度地图SDK也预置了基本的标注点（BMKPointAnnotation）和一个大头针标注View（BMKPinAnnotationView），您可以直接使用来显示标注。方法如下：<br>第一步，修改您的ViewController.h文件，添加以下代码，使您的ViewController实现BMKMapViewDelegate协议：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">@interface AnnotationDemoViewController : UIViewController &lt;bmkmapviewdelegate&gt; &#123;     </span><br><span class="line">    IBOutlet BMKMapView* _mapView;      </span><br><span class="line">&#125;      </span><br><span class="line">@end</span><br></pre></td></tr></table></figure>
+<p>第二步，修改您的ViewController.m文件，实现BMKMapViewDelegate的_mapView:viewForAnnotation:函数，并在viewDidAppear添加标注数据对象，核心代码如下：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">- (void) viewDidAppear:(BOOL)animated &#123;    </span><br><span class="line">        // 添加一个PointAnnotation    </span><br><span class="line">        BMKPointAnnotation* annotation = [[BMKPointAnnotation alloc]init];    </span><br><span class="line">        CLLocationCoordinate2D coor; </span><br><span class="line">        coor.latitude = 39.915;   </span><br><span class="line">        coor.longitude = 116.404;</span><br><span class="line">        annotation.coordinate = coor;    </span><br><span class="line">        annotation.title = @&quot;这里是北京&quot;;    </span><br><span class="line">        [_mapView addAnnotation:annotation];    </span><br><span class="line">    &#125;    </span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">// Override  </span><br><span class="line">- (BMKAnnotationView *)mapView:(BMKMapView *)mapView viewForAnnotation:(id &lt;BMKAnnotation&gt;)annotation  </span><br><span class="line">    &#123;  </span><br><span class="line">        if ([annotation isKindOfClass:[BMKPointAnnotation class]]) &#123;  </span><br><span class="line">            BMKPinAnnotationView *newAnnotationView = [[BMKPinAnnotationView alloc] initWithAnnotation:annotation reuseIdentifier:@&quot;myAnnotation&quot;];     </span><br><span class="line">            newAnnotationView.pinColor = BMKPinAnnotationColorPurple;     </span><br><span class="line">            newAnnotationView.animatesDrop = YES;// 设置该标注点动画显示  </span><br><span class="line">            return newAnnotationView;     </span><br><span class="line">        &#125;  </span><br><span class="line">        return nil;  </span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
+
+
 <p>参考资料</p>
 <hr>
   
@@ -136,7 +143,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2017/01/25/learn-location-mapkit/" data-title="定位 CLLocation 和地图 MapKit | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2017/01/25/learn-location-mapkit/" data-title="定位 CLLocation 和地图 MapKit | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -177,7 +184,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#前言"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#地理编码"><span class="toc-number">1.1.</span> <span class="toc-text">地理编码</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#系统地图"><span class="toc-number">2.</span> <span class="toc-text">系统地图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#高德地图"><span class="toc-number">3.</span> <span class="toc-text">高德地图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#百度地图"><span class="toc-number">4.</span> <span class="toc-text">百度地图</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#标注"><span class="toc-number">4.1.</span> <span class="toc-text">标注</span></a></li></ol></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9C%B0%E7%90%86%E7%BC%96%E7%A0%81"><span class="toc-number">1.1.</span> <span class="toc-text">地理编码</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%B3%BB%E7%BB%9F%E5%9C%B0%E5%9B%BE"><span class="toc-number">2.</span> <span class="toc-text">系统地图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE"><span class="toc-number">3.</span> <span class="toc-text">高德地图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE"><span class="toc-number">4.</span> <span class="toc-text">百度地图</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A0%87%E6%B3%A8"><span class="toc-number">4.1.</span> <span class="toc-text">标注</span></a></li></ol></li></ol>
  
   </div>
 
@@ -251,7 +258,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -298,7 +305,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -442,16 +449,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

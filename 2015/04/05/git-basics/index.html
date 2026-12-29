@@ -12,18 +12,18 @@
     
 
     
-    <meta name="description" content="基础知识 Git 基础知识：初始化、配置、推送仓库等 远程仓库 添加远程仓库链接:12git remote add &amp;lt;shortname&amp;gt; &amp;lt;url&amp;gt; #格式$ git remote add origin https://blog.imsoeasy.com/git/blog.git 重新添加远程仓库链接：12git remote set-url &amp;lt;shortname&amp;">
-<meta name="keywords" content="git">
+    <meta name="description" content="基础知识 Git 基础知识：初始化、配置、推送仓库等 远程仓库 添加远程仓库链接: 12git remote add &lt;shortname&gt; &lt;url&gt; #格式$ git remote add origin https:&#x2F;&#x2F;blog.imsoeasy.com&#x2F;git&#x2F;blog.git 重新添加远程仓库链接： 12git remote set-url &lt;shortnam">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Git 基础操作">
 <meta property="og:url" content="https://blog.imsoeasy.com/2015/04/05/git-basics/index.html">
 <meta property="og:site_name" content="郭工笔记">
-<meta property="og:description" content="基础知识 Git 基础知识：初始化、配置、推送仓库等 远程仓库 添加远程仓库链接:12git remote add &amp;lt;shortname&amp;gt; &amp;lt;url&amp;gt; #格式$ git remote add origin https://blog.imsoeasy.com/git/blog.git 重新添加远程仓库链接：12git remote set-url &amp;lt;shortname&amp;">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2020-12-04T15:15:31.000Z">
+<meta property="og:description" content="基础知识 Git 基础知识：初始化、配置、推送仓库等 远程仓库 添加远程仓库链接: 12git remote add &lt;shortname&gt; &lt;url&gt; #格式$ git remote add origin https:&#x2F;&#x2F;blog.imsoeasy.com&#x2F;git&#x2F;blog.git 重新添加远程仓库链接： 12git remote set-url &lt;shortnam">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2015-04-05T14:42:02.000Z">
+<meta property="article:modified_time" content="2026-11-22T02:43:15.111Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="git">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Git 基础操作">
-<meta name="twitter:description" content="基础知识 Git 基础知识：初始化、配置、推送仓库等 远程仓库 添加远程仓库链接:12git remote add &amp;lt;shortname&amp;gt; &amp;lt;url&amp;gt; #格式$ git remote add origin https://blog.imsoeasy.com/git/blog.git 重新添加远程仓库链接：12git remote set-url &amp;lt;shortname&amp;">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,22 +97,26 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#基础知识"><span class="toc-number">1.</span> <span class="toc-text">基础知识</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#远程仓库"><span class="toc-number">1.1.</span> <span class="toc-text">远程仓库</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考资料"><span class="toc-number">2.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">3.</span> <span class="toc-text">文档信息</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86"><span class="toc-number">1.</span> <span class="toc-text">基础知识</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%BF%9C%E7%A8%8B%E4%BB%93%E5%BA%93"><span class="toc-number">1.1.</span> <span class="toc-text">远程仓库</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">2.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">3.</span> <span class="toc-text">文档信息</span></a></li></ol>
 		
 		</div>
 		
 		<h3 id="基础知识"><a href="#基础知识" class="headerlink" title="基础知识"></a>基础知识</h3><hr>
 <p>Git 基础知识：初始化、配置、推送仓库等</p>
 <h4 id="远程仓库"><a href="#远程仓库" class="headerlink" title="远程仓库"></a>远程仓库</h4><hr>
-<p>添加远程仓库链接:<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git remote add &lt;shortname&gt; &lt;url&gt; #格式</span><br><span class="line">$ git remote add origin https://blog.imsoeasy.com/git/blog.git</span><br></pre></td></tr></table></figure></p>
-<p>重新添加远程仓库链接：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git remote set-url &lt;shortname&gt; &lt;url&gt; #格式</span><br><span class="line">$ git remote set-url origin https://blog.imsoeasy.com/git/dev.git</span><br></pre></td></tr></table></figure></p>
+<p>添加远程仓库链接:</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git remote add &lt;shortname&gt; &lt;url&gt; #格式</span><br><span class="line">$ git remote add origin https://blog.imsoeasy.com/git/blog.git</span><br></pre></td></tr></table></figure>
+<p>重新添加远程仓库链接：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git remote set-url &lt;shortname&gt; &lt;url&gt; #格式</span><br><span class="line">$ git remote set-url origin https://blog.imsoeasy.com/git/dev.git</span><br></pre></td></tr></table></figure>
+
+
 <h3 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h3><hr>
 <ul>
-<li><a href="https://git-scm.com/book/zh/v2" target="_blank" rel="noopener">Git 基础</a></li>
+<li><a target="_blank" rel="noopener" href="https://git-scm.com/book/zh/v2">Git 基础</a></li>
 </ul>
 <h3 id="文档信息"><a href="#文档信息" class="headerlink" title="文档信息"></a>文档信息</h3><hr>
 <ul>
-<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="noopener" href="http://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY-NC-ND 4.0</a> )</li>
+<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="license noopener" target="_blank" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> )</li>
 </ul>
   
 	</div>
@@ -132,7 +138,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2015/04/05/git-basics/" data-title="Git 基础操作 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2015/04/05/git-basics/" data-title="Git 基础操作 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -173,7 +179,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#基础知识"><span class="toc-number">1.</span> <span class="toc-text">基础知识</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#远程仓库"><span class="toc-number">1.1.</span> <span class="toc-text">远程仓库</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考资料"><span class="toc-number">2.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">3.</span> <span class="toc-text">文档信息</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86"><span class="toc-number">1.</span> <span class="toc-text">基础知识</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%BF%9C%E7%A8%8B%E4%BB%93%E5%BA%93"><span class="toc-number">1.1.</span> <span class="toc-text">远程仓库</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">2.</span> <span class="toc-text">参考资料</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">3.</span> <span class="toc-text">文档信息</span></a></li></ol>
  
   </div>
 
@@ -247,7 +253,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -294,7 +300,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -438,16 +444,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

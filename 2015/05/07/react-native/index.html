@@ -13,17 +13,17 @@
 
     
     <meta name="description" content="0、下载安装nodejs，将在安装过程中会安装node和npm 　　国内下载nodejs-V4.1.0.pkg　　国外请自行选择版本 1、安装React Native 　　１、未安装 Homebrew ，请进行安装。 　　2、通过 Homebrew 安装 watchman 和 flow 12$ brew install watchman$ brew install flow 解决 Installi">
-<meta name="keywords" content="nodejs">
 <meta property="og:type" content="article">
 <meta property="og:title" content="安装 React Native 组件">
 <meta property="og:url" content="https://blog.imsoeasy.com/2015/05/07/react-native/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="0、下载安装nodejs，将在安装过程中会安装node和npm 　　国内下载nodejs-V4.1.0.pkg　　国外请自行选择版本 1、安装React Native 　　１、未安装 Homebrew ，请进行安装。 　　2、通过 Homebrew 安装 watchman 和 flow 12$ brew install watchman$ brew install flow 解决 Installi">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2019-10-02T11:39:17.000Z">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2015-05-07T05:34:36.000Z">
+<meta property="article:modified_time" content="2019-10-02T11:39:17.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="nodejs">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="安装 React Native 组件">
-<meta name="twitter:description" content="0、下载安装nodejs，将在安装过程中会安装node和npm 　　国内下载nodejs-V4.1.0.pkg　　国外请自行选择版本 1、安装React Native 　　１、未安装 Homebrew ，请进行安装。 　　2、通过 Homebrew 安装 watchman 和 flow 12$ brew install watchman$ brew install flow 解决 Installi">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -100,19 +102,22 @@
 		</div>
 		
 		<p>0、下载安装nodejs，将在安装过程中会安装node和npm</p>
-<p>　　<a href="http://cnpm-sz.oss-cn-shenzhen.aliyuncs.com/dist/node/v4.1.0/node-v4.1.0.pkg" target="_blank" rel="noopener">国内下载nodejs-V4.1.0.pkg</a>　　<a href="https://nodejs.org/en/download/" target="_blank" rel="noopener">国外请自行选择版本</a></p>
+<p>　　<a target="_blank" rel="noopener" href="http://cnpm-sz.oss-cn-shenzhen.aliyuncs.com/dist/node/v4.1.0/node-v4.1.0.pkg">国内下载nodejs-V4.1.0.pkg</a>　　<a target="_blank" rel="noopener" href="https://nodejs.org/en/download/">国外请自行选择版本</a></p>
 <p>1、安装React Native</p>
-<p>　　１、未安装 <a href="http://brew.sh/" target="_blank" rel="noopener">Homebrew</a> ，请进行安装。</p>
+<p>　　１、未安装 <a target="_blank" rel="noopener" href="http://brew.sh/">Homebrew</a> ，请进行安装。</p>
 <p>　　2、通过 Homebrew 安装 watchman 和 flow</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ brew install watchman</span><br><span class="line">$ brew install flow</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ brew install watchman</span><br><span class="line">$ brew install flow</span><br></pre></td></tr></table></figure>
 <p>解决 <code>Installing react-native package from npm...</code> 问题</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">npm config set registry https://registry.npm.taobao.org</span><br><span class="line">npm config set disturl https://npm.taobao.org/dist</span><br></pre></td></tr></table></figure>
-<p>react 安装<br>首先安装 nodejs , 然后再进行安装<br>$ npm install -g create-react-app //<br>$ create-react-app my-app //创建项目</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">npm config set registry https://registry.npm.taobao.org</span><br><span class="line">npm config set disturl https://npm.taobao.org/dist</span><br></pre></td></tr></table></figure>
+
+
+
+<p>react 安装<br>首先安装 nodejs , 然后再进行安装<br>$ npm install -g create-react-app &#x2F;&#x2F;<br>$ create-react-app my-app &#x2F;&#x2F;创建项目</p>
 <p>go2Shell: Mac 上的 finder 命令行工具</p>
 <p>package.json 第三方相关的库  安装在 node_modules, 里面的内容由此文件决定。</p>
-<p>$ npm install // 安装 node_modules</p>
-<p>npm install –save redux // 往项目中安装 redux  </p>
-<p>npm uninstall –save redux // 从项目中移除 redux  </p>
+<p>$ npm install &#x2F;&#x2F; 安装 node_modules</p>
+<p>npm install –save redux &#x2F;&#x2F; 往项目中安装 redux  </p>
+<p>npm uninstall –save redux &#x2F;&#x2F; 从项目中移除 redux  </p>
 <p>如何开发自己 npm 模块</p>
 <p>public 里面的 index 是入口文件</p>
   
@@ -135,7 +140,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2015/05/07/react-native/" data-title="安装 React Native 组件 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2015/05/07/react-native/" data-title="安装 React Native 组件 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -250,7 +255,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -297,7 +302,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -441,16 +446,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

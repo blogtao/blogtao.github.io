@@ -12,21 +12,21 @@
     
 
     
-    <meta name="description" content="查看JDK的安装路径0、which java 用来定位Java程序的执行路径，whereis java 用来查看含有java的文件的路径。 1、通过 $JAVA_HOME，查看JDK的安装路径 如果提前配置了环境变量 $JAVA_HOME，可以通过 $ echo $JAVA_HOME，$ echo $PATH获取。若未配置环境变量，则输出为空。 　　也可以通过系统配置文件进行查看：1$ cat /">
-<meta name="keywords" content="Java">
+    <meta name="description" content="查看JDK的安装路径0、which java 用来定位Java程序的执行路径，whereis java 用来查看含有java的文件的路径。 1、通过 $JAVA_HOME，查看JDK的安装路径 如果提前配置了环境变量 $JAVA_HOME，可以通过 $ echo $JAVA_HOME，$ echo $PATH获取。若未配置环境变量，则输出为空。 　　也可以通过系统配置文件进行查看： 1$ cat">
 <meta property="og:type" content="article">
 <meta property="og:title" content="关于 JDK">
 <meta property="og:url" content="https://blog.imsoeasy.com/2014/06/15/about-java/index.html">
 <meta property="og:site_name" content="郭工笔记">
-<meta property="og:description" content="查看JDK的安装路径0、which java 用来定位Java程序的执行路径，whereis java 用来查看含有java的文件的路径。 1、通过 $JAVA_HOME，查看JDK的安装路径 如果提前配置了环境变量 $JAVA_HOME，可以通过 $ echo $JAVA_HOME，$ echo $PATH获取。若未配置环境变量，则输出为空。 　　也可以通过系统配置文件进行查看：1$ cat /">
-<meta property="og:locale" content="zh-CN">
+<meta property="og:description" content="查看JDK的安装路径0、which java 用来定位Java程序的执行路径，whereis java 用来查看含有java的文件的路径。 1、通过 $JAVA_HOME，查看JDK的安装路径 如果提前配置了环境变量 $JAVA_HOME，可以通过 $ echo $JAVA_HOME，$ echo $PATH获取。若未配置环境变量，则输出为空。 　　也可以通过系统配置文件进行查看： 1$ cat">
+<meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://blog.imsoeasy.com/images/Java/JAVA_HOME.png">
 <meta property="og:image" content="https://blog.imsoeasy.com/images/Java/JAVA_PATH.png">
 <meta property="og:image" content="https://blog.imsoeasy.com/images/Java/JAVA_PATH_1.png">
-<meta property="og:updated_time" content="2016-06-10T03:42:58.000Z">
+<meta property="article:published_time" content="2014-06-15T02:29:40.000Z">
+<meta property="article:modified_time" content="2016-06-10T03:42:58.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="Java">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="关于 JDK">
-<meta name="twitter:description" content="查看JDK的安装路径0、which java 用来定位Java程序的执行路径，whereis java 用来查看含有java的文件的路径。 1、通过 $JAVA_HOME，查看JDK的安装路径 如果提前配置了环境变量 $JAVA_HOME，可以通过 $ echo $JAVA_HOME，$ echo $PATH获取。若未配置环境变量，则输出为空。 　　也可以通过系统配置文件进行查看：1$ cat /">
 <meta name="twitter:image" content="https://blog.imsoeasy.com/images/Java/JAVA_HOME.png">
 
     
@@ -36,7 +36,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -45,7 +47,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -99,28 +101,31 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#查看JDK的安装路径"><span class="toc-number">1.</span> <span class="toc-text">查看JDK的安装路径</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#安装JDK"><span class="toc-number">2.</span> <span class="toc-text">安装JDK</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8BJDK%E7%9A%84%E5%AE%89%E8%A3%85%E8%B7%AF%E5%BE%84"><span class="toc-number">1.</span> <span class="toc-text">查看JDK的安装路径</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85JDK"><span class="toc-number">2.</span> <span class="toc-text">安装JDK</span></a></li></ol>
 		
 		</div>
 		
 		<h3 id="查看JDK的安装路径"><a href="#查看JDK的安装路径" class="headerlink" title="查看JDK的安装路径"></a>查看JDK的安装路径</h3><p>0、<code>which java</code> 用来定位Java程序的执行路径，<code>whereis java</code> 用来查看含有java的文件的路径。</p>
 <p>1、通过 <code>$JAVA_HOME</code>，查看JDK的安装路径</p>
 <p>如果提前配置了环境变量 <code>$JAVA_HOME</code>，可以通过 <code>$ echo $JAVA_HOME</code>，<code>$ echo $PATH</code>获取。<br>若未配置环境变量，则输出为空。<br><img src="/images/Java/JAVA_HOME.png" alt="echo $JAVA_HOME"></p>
-<p>　　也可以通过系统配置文件进行查看：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ cat /etc/profile</span><br></pre></td></tr></table></figure></p>
+<p>　　也可以通过系统配置文件进行查看：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ cat /etc/profile</span><br></pre></td></tr></table></figure>
+
 <p>2、通过 <code>which java</code>，查看JDK的安装路径</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">[root@localhost /]# java -version  //查看版本号</span><br><span class="line">openjdk version &quot;1.8.0_71&quot;</span><br><span class="line">OpenJDK Runtime Environment (build 1.8.0_71-b15)</span><br><span class="line">OpenJDK Server VM (build 25.71-b15, mixed mode)</span><br><span class="line">[root@localhost /]# which java  //Java的执行路径</span><br><span class="line">/usr/bin/java</span><br><span class="line">[root@localhost /]# ls -lrt /usr/bin/java  //列出目录文件</span><br><span class="line">lrwxrwxrwx 1 root root 22  3月 21 07:43 /usr/bin/java -&gt; /etc/alternatives/java</span><br><span class="line">[root@localhost /]# ls -lrt /etc/alternatives/java </span><br><span class="line">lrwxrwxrwx 1 root root 44  3月 21 07:43 /etc/alternatives/java -&gt; /usr/lib/jvm/jre-1.8.0-openjdk.i386/bin/java   // /usr/lib/jvm/jre-1.8.0-openjdk.i386/bin/java 为java的执行目录， /usr/bin/jvm目录为安装路径，里面包含jre和java。</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">[root@localhost /]# java -version  //查看版本号</span><br><span class="line">openjdk version &quot;1.8.0_71&quot;</span><br><span class="line">OpenJDK Runtime Environment (build 1.8.0_71-b15)</span><br><span class="line">OpenJDK Server VM (build 25.71-b15, mixed mode)</span><br><span class="line">[root@localhost /]# which java  //Java的执行路径</span><br><span class="line">/usr/bin/java</span><br><span class="line">[root@localhost /]# ls -lrt /usr/bin/java  //列出目录文件</span><br><span class="line">lrwxrwxrwx 1 root root 22  3月 21 07:43 /usr/bin/java -&gt; /etc/alternatives/java</span><br><span class="line">[root@localhost /]# ls -lrt /etc/alternatives/java </span><br><span class="line">lrwxrwxrwx 1 root root 44  3月 21 07:43 /etc/alternatives/java -&gt; /usr/lib/jvm/jre-1.8.0-openjdk.i386/bin/java   // /usr/lib/jvm/jre-1.8.0-openjdk.i386/bin/java 为java的执行目录， /usr/bin/jvm目录为安装路径，里面包含jre和java。</span><br></pre></td></tr></table></figure>
 <p>例如：<br><img src="/images/Java/JAVA_PATH.png" alt="Java 路径"></p>
 <p>3、通过 <code>update-alternatives --config java</code>，查看JDK安装路径</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ update-alternatives --config java //直接获得Java执行路径，依次类推，获得JDK的安装路径</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ update-alternatives --config java //直接获得Java执行路径，依次类推，获得JDK的安装路径</span><br></pre></td></tr></table></figure>
 <p><img src="/images/Java/JAVA_PATH_1.png" alt="Java 路径"></p>
 <h3 id="安装JDK"><a href="#安装JDK" class="headerlink" title="安装JDK"></a>安装JDK</h3><p>0、下载rpm包</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">wget --no-cookies --no-check-certificate \</span><br><span class="line">--header &quot;Cookie:oraclelicense=accept-securebackup-cookie&quot; \</span><br><span class="line">&quot;http://download.oracle.com/otn-pub/java/jdk/8u92-b14/jdk-8u92-linux-x64.rpm&quot; \</span><br><span class="line">-o jdk-8u92-linux-x64.rpm</span><br></pre></td></tr></table></figure>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">wget --no-cookies --no-check-certificate --header &quot;Cookie:oraclelicense=accept-securebackup-cookie&quot; &quot;http://download.oracle.com/otn-pub/java/jdk/8u92-b14/jdk-8u92-linux-x64.rpm&quot; -o jdk-8u92-linux-x64.rp</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">wget --no-cookies --no-check-certificate \</span><br><span class="line">--header &quot;Cookie:oraclelicense=accept-securebackup-cookie&quot; \</span><br><span class="line">&quot;http://download.oracle.com/otn-pub/java/jdk/8u92-b14/jdk-8u92-linux-x64.rpm&quot; \</span><br><span class="line">-o jdk-8u92-linux-x64.rpm</span><br></pre></td></tr></table></figure>
+
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">wget --no-cookies --no-check-certificate --header &quot;Cookie:oraclelicense=accept-securebackup-cookie&quot; &quot;http://download.oracle.com/otn-pub/java/jdk/8u92-b14/jdk-8u92-linux-x64.rpm&quot; -o jdk-8u92-linux-x64.rp</span><br></pre></td></tr></table></figure>
 <p>参考资料</p>
 <hr>
-<p>0、<a href="http://www.cnblogs.com/kerrycode/p/4762921.html" target="_blank" rel="noopener">Linux如何查看JDK的安装路径</a></p>
-<p>1、<a href="http://my.oschina.net/zarger/blog/120048" target="_blank" rel="noopener">ubuntu 察看 java安装路径</a></p>
-<p>2、<a href="https://www.ianisme.com/ios/2255.html" target="_blank" rel="noopener">参考JDK的安装</a></p>
+<p>0、<a target="_blank" rel="noopener" href="http://www.cnblogs.com/kerrycode/p/4762921.html">Linux如何查看JDK的安装路径</a></p>
+<p>1、<a target="_blank" rel="noopener" href="http://my.oschina.net/zarger/blog/120048">ubuntu 察看 java安装路径</a></p>
+<p>2、<a target="_blank" rel="noopener" href="https://www.ianisme.com/ios/2255.html">参考JDK的安装</a></p>
   
 	</div>
 		<footer class="article-footer clearfix">
@@ -141,7 +146,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2014/06/15/about-java/" data-title="关于 JDK | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2014/06/15/about-java/" data-title="关于 JDK | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -182,7 +187,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#查看JDK的安装路径"><span class="toc-number">1.</span> <span class="toc-text">查看JDK的安装路径</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#安装JDK"><span class="toc-number">2.</span> <span class="toc-text">安装JDK</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8BJDK%E7%9A%84%E5%AE%89%E8%A3%85%E8%B7%AF%E5%BE%84"><span class="toc-number">1.</span> <span class="toc-text">查看JDK的安装路径</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85JDK"><span class="toc-number">2.</span> <span class="toc-text">安装JDK</span></a></li></ol>
  
   </div>
 
@@ -256,7 +261,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -303,7 +308,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -447,16 +452,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

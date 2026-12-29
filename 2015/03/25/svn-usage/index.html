@@ -13,18 +13,18 @@
 
     
     <meta name="description" content="引言 版本控制源代码管理工具：CVS 、 SVN（集中式） 、Git（分布式）, .svn 文件被隐藏。  Subversion  is  a version control system, which allows you to keep old versions of files and directories (usually source code), keep a log of who,">
-<meta name="keywords" content="svn">
 <meta property="og:type" content="article">
 <meta property="og:title" content="SVN 版本控制">
 <meta property="og:url" content="https://blog.imsoeasy.com/2015/03/25/svn-usage/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="引言 版本控制源代码管理工具：CVS 、 SVN（集中式） 、Git（分布式）, .svn 文件被隐藏。  Subversion  is  a version control system, which allows you to keep old versions of files and directories (usually source code), keep a log of who,">
-<meta property="og:locale" content="zh-CN">
+<meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://blog.imsoeasy.com/images/SVN/cornerstone-set-ignore-file.png">
-<meta property="og:updated_time" content="2020-12-04T15:36:56.000Z">
+<meta property="article:published_time" content="2015-03-25T03:00:00.000Z">
+<meta property="article:modified_time" content="2020-12-04T15:36:56.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="svn">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="SVN 版本控制">
-<meta name="twitter:description" content="引言 版本控制源代码管理工具：CVS 、 SVN（集中式） 、Git（分布式）, .svn 文件被隐藏。  Subversion  is  a version control system, which allows you to keep old versions of files and directories (usually source code), keep a log of who,">
 <meta name="twitter:image" content="https://blog.imsoeasy.com/images/SVN/cornerstone-set-ignore-file.png">
 
     
@@ -34,7 +34,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -43,7 +45,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -97,20 +99,20 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#仓库结构"><span class="toc-number">2.</span> <span class="toc-text">仓库结构</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Server"><span class="toc-number">3.</span> <span class="toc-text">Server</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Windows"><span class="toc-number">3.1.</span> <span class="toc-text">Windows</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Mac"><span class="toc-number">3.2.</span> <span class="toc-text">Mac</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#命令行"><span class="toc-number">4.</span> <span class="toc-text">命令行</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#仓库地址"><span class="toc-number">5.</span> <span class="toc-text">仓库地址</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#图形化工具"><span class="toc-number">6.</span> <span class="toc-text">图形化工具</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Cornerstone"><span class="toc-number">6.1.</span> <span class="toc-text">Cornerstone</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#忽略配置"><span class="toc-number">6.1.1.</span> <span class="toc-text">忽略配置</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#代码冲突"><span class="toc-number">7.</span> <span class="toc-text">代码冲突</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文件状态"><span class="toc-number">8.</span> <span class="toc-text">文件状态</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#命令解释"><span class="toc-number">9.</span> <span class="toc-text">命令解释</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FAQ"><span class="toc-number">10.</span> <span class="toc-text">FAQ</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考资料"><span class="toc-number">11.</span> <span class="toc-text">参考资料</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%93%E5%BA%93%E7%BB%93%E6%9E%84"><span class="toc-number">2.</span> <span class="toc-text">仓库结构</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Server"><span class="toc-number">3.</span> <span class="toc-text">Server</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Windows"><span class="toc-number">3.1.</span> <span class="toc-text">Windows</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Mac"><span class="toc-number">3.2.</span> <span class="toc-text">Mac</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%91%BD%E4%BB%A4%E8%A1%8C"><span class="toc-number">4.</span> <span class="toc-text">命令行</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%93%E5%BA%93%E5%9C%B0%E5%9D%80"><span class="toc-number">5.</span> <span class="toc-text">仓库地址</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9B%BE%E5%BD%A2%E5%8C%96%E5%B7%A5%E5%85%B7"><span class="toc-number">6.</span> <span class="toc-text">图形化工具</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Cornerstone"><span class="toc-number">6.1.</span> <span class="toc-text">Cornerstone</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%BF%BD%E7%95%A5%E9%85%8D%E7%BD%AE"><span class="toc-number">6.1.1.</span> <span class="toc-text">忽略配置</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81%E5%86%B2%E7%AA%81"><span class="toc-number">7.</span> <span class="toc-text">代码冲突</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E4%BB%B6%E7%8A%B6%E6%80%81"><span class="toc-number">8.</span> <span class="toc-text">文件状态</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%91%BD%E4%BB%A4%E8%A7%A3%E9%87%8A"><span class="toc-number">9.</span> <span class="toc-text">命令解释</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FAQ"><span class="toc-number">10.</span> <span class="toc-text">FAQ</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">11.</span> <span class="toc-text">参考资料</span></a></li></ol>
 		
 		</div>
 		
 		<h3 id="引言"><a href="#引言" class="headerlink" title="引言"></a>引言</h3><hr>
 <p>版本控制源代码管理工具：CVS 、 SVN（集中式） 、Git（分布式）, .svn 文件被隐藏。</p>
 <blockquote>
-<p>Subversion  is  a version control system, which allows you to keep old versions of files and directories (usually source code), keep a log of who, when, and why changes occurred, etc., like CVS, RCS or SCCS.  Subversion keeps a single copy of the master  sources.   This  copy  is  called  the source <code></code>repository’’; it contains all the information to permit extracting previous versions of those files at any time. For more information about the Subversion project, visit <a href="http://subversion.apache.org" target="_blank" rel="noopener">http://subversion.apache.org</a>.</p>
+<p>Subversion  is  a version control system, which allows you to keep old versions of files and directories (usually source code), keep a log of who, when, and why changes occurred, etc., like CVS, RCS or SCCS.  Subversion keeps a single copy of the master  sources.   This  copy  is  called  the source &#96;&#96;repository’’; it contains all the information to permit extracting previous versions of those files at any time. For more information about the Subversion project, visit <a target="_blank" rel="noopener" href="http://subversion.apache.org/">http://subversion.apache.org</a>.</p>
 </blockquote>
 <blockquote>
-<p>Documentation  for Subversion and its tools, including detailed usage explanations of the svn, svnadmin, svnserve and svnlook programs, historical background, philosophical approaches and reasonings, etc., can be found at <a href="http://svnbook.red-bean.com/" target="_blank" rel="noopener">http://svnbook.red-bean.com/</a>.</p>
+<p>Documentation  for Subversion and its tools, including detailed usage explanations of the svn, svnadmin, svnserve and svnlook programs, historical background, philosophical approaches and reasonings, etc., can be found at <a target="_blank" rel="noopener" href="http://svnbook.red-bean.com/">http://svnbook.red-bean.com/</a>.</p>
 </blockquote>
 <blockquote>
-<p>Run `svn help’ to access the built-in tool documentation.</p>
+<p>Run &#96;svn help’ to access the built-in tool documentation.</p>
 </blockquote>
 <h3 id="仓库结构"><a href="#仓库结构" class="headerlink" title="仓库结构"></a>仓库结构</h3><hr>
 <p>一般的项目中有 3 个文件夹(trunk、branches、tags)，每个文件夹都有自己的分工。</p>
@@ -118,40 +120,55 @@
 <h3 id="Server"><a href="#Server" class="headerlink" title="Server"></a>Server</h3><hr>
 <p>请在自己熟练的平台上搭建 SVN 服务器，能够轻松上手。</p>
 <h4 id="Windows"><a href="#Windows" class="headerlink" title="Windows"></a>Windows</h4><hr>
-<p>在 Windows 上使用最多的 SVN 服务器软件：<a href="https://www.visualsvn.com/server/" target="_blank" rel="noopener">Visual SVN Server</a></p>
+<p>在 Windows 上使用最多的 SVN 服务器软件：<a target="_blank" rel="noopener" href="https://www.visualsvn.com/server/">Visual SVN Server</a></p>
 <h4 id="Mac"><a href="#Mac" class="headerlink" title="Mac"></a>Mac</h4><hr>
-<p>0、创建一个名为 project 的文件夹<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ mkdir project</span><br></pre></td></tr></table></figure></p>
-<p>1、接着在 project 目录下创建一个名为 myproject 的仓库，project 文件夹可存储多个仓库<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svnadmin create ~/路径/project/myproject</span><br></pre></td></tr></table></figure></p>
-<p>2、国内为开发者提供代码托管仓库的网站 <a href="https://coding.net/" target="_blank" rel="noopener">Coding.net</a> 、<a href="https://git.oschina.net/" target="_blank" rel="noopener">OSChina码云</a>、<a href="https://code.csdn.net/" target="_blank" rel="noopener">CODE CSDN</a></p>
+<p>0、创建一个名为 project 的文件夹</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ mkdir project</span><br></pre></td></tr></table></figure>
+<p>1、接着在 project 目录下创建一个名为 myproject 的仓库，project 文件夹可存储多个仓库</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svnadmin create ~/路径/project/myproject</span><br></pre></td></tr></table></figure>
+<p>2、国内为开发者提供代码托管仓库的网站 <a target="_blank" rel="noopener" href="https://coding.net/">Coding.net</a> 、<a target="_blank" rel="noopener" href="https://git.oschina.net/">OSChina码云</a>、<a target="_blank" rel="noopener" href="https://code.csdn.net/">CODE CSDN</a></p>
 <h3 id="命令行"><a href="#命令行" class="headerlink" title="命令行"></a>命令行</h3><hr>
-<p>命令心法：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">$ svn command [options] [args] // 命令样式</span><br><span class="line">$ svn --help // 查看所有命令</span><br><span class="line">$ svn help update //获取特定命令的用法</span><br><span class="line">$ svn log [特定文件名] // svn log fileName@version</span><br><span class="line">$ svn status</span><br></pre></td></tr></table></figure></p>
-<p>0、从本地导入代码到 Server 端（注：第一次导入为初始化）<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svn import 路径/myproject svn://IP(domain)/project/myproject --username=itao --password=itao -m &quot;初始化导入(注释)&quot;</span><br></pre></td></tr></table></figure></p>
-<p>1、使用 SVN 下载代码<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">//svn checkout (repo) --username=userName --password=passwd</span><br><span class="line">$ svn checkout svn服务器上文件路径 账号名 密码 [本地存储路径]</span><br></pre></td></tr></table></figure></p>
-<p>2、提交代码(先定位到修改代码的位置)<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ svn add devhitao.m //文件名 or add .</span><br><span class="line">$ svn commit -m &quot;提交信息&quot; [文件路径]</span><br></pre></td></tr></table></figure></p>
-<p>3、更新(先定位到本地路径，也就是checkout代码存放的位置)<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svn update //将最新服务器版本更新到本地</span><br></pre></td></tr></table></figure></p>
-<p>4、出现代码冲突，开发者需要协商，合并，还是保留某一方的代码，冲突解决完，告诉 svn 已经解决冲突后，进行 ci。<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svn resolved devhitao.m // svn resolved + 解决冲突后的文件名</span><br></pre></td></tr></table></figure></p>
-<p>5、回退以前的版本<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ svn revert devhitao.m //文件名 （仅适用于未提交到服务器上）</span><br><span class="line">$ svn update -r 1314 //版本号，已经提交到服务器根据版本号回退</span><br></pre></td></tr></table></figure></p>
-<p>6、删除文件，删除项目文件，不能直接在文件中删除，要通过命令行方式<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svn delete devhitao.m //删除文件 delete(del, remove, rm)</span><br></pre></td></tr></table></figure></p>
+<p>命令心法：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">$ svn command [options] [args] // 命令样式</span><br><span class="line">$ svn --help // 查看所有命令</span><br><span class="line">$ svn help update //获取特定命令的用法</span><br><span class="line">$ svn log [特定文件名] // svn log fileName@version</span><br><span class="line">$ svn status </span><br></pre></td></tr></table></figure>
+<p>0、从本地导入代码到 Server 端（注：第一次导入为初始化）</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svn import 路径/myproject svn://IP(domain)/project/myproject --username=itao --password=itao -m &quot;初始化导入(注释)&quot;</span><br></pre></td></tr></table></figure>
+<p>1、使用 SVN 下载代码</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">//svn checkout (repo) --username=userName --password=passwd</span><br><span class="line">$ svn checkout svn服务器上文件路径 账号名 密码 [本地存储路径]</span><br></pre></td></tr></table></figure>
+<p>2、提交代码(先定位到修改代码的位置)</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ svn add devhitao.m //文件名 or add .</span><br><span class="line">$ svn commit -m &quot;提交信息&quot; [文件路径]</span><br></pre></td></tr></table></figure>
+<p>3、更新(先定位到本地路径，也就是checkout代码存放的位置)</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svn update //将最新服务器版本更新到本地</span><br></pre></td></tr></table></figure>
+<p>4、出现代码冲突，开发者需要协商，合并，还是保留某一方的代码，冲突解决完，告诉 svn 已经解决冲突后，进行 ci。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svn resolved devhitao.m // svn resolved + 解决冲突后的文件名</span><br></pre></td></tr></table></figure>
+<p>5、回退以前的版本</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ svn revert devhitao.m //文件名 （仅适用于未提交到服务器上）</span><br><span class="line">$ svn update -r 1314 //版本号，已经提交到服务器根据版本号回退</span><br></pre></td></tr></table></figure>
+<p>6、删除文件，删除项目文件，不能直接在文件中删除，要通过命令行方式</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ svn delete devhitao.m //删除文件 delete(del, remove, rm)</span><br></pre></td></tr></table></figure>
+
 <h3 id="仓库地址"><a href="#仓库地址" class="headerlink" title="仓库地址"></a>仓库地址</h3><hr>
-<p>由于某些原因，我们可能需要变更项目中的远程仓库地址。首先需要将终端中切换到 svn 项目仓库目录，执行命令 <code>svn relocate &lt;new_url&gt;</code> 来修改本地仓库所对应的新远程仓库地址，修改过程中可能需要用户认证。eg:<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">svn relocate https://admin@svn.imsoeasy.com:12306/blog/trunk</span><br><span class="line">...</span><br><span class="line">(R)eject, accept (t)emporarily or accept (p)ermanently? t</span><br><span class="line">Authentication realm: &lt;https://svn.imsoeasy.com:12306&gt; Authorization SVN</span><br><span class="line">Password for &apos;hitao&apos;: **********</span><br><span class="line"></span><br><span class="line">Authentication realm: &lt;https://svn.imsoeasy.com:12306&gt; Authorization SVN</span><br><span class="line">Username: guohaitao</span><br><span class="line">Password for &apos;hitao&apos;: ******</span><br></pre></td></tr></table></figure></p>
+<p>由于某些原因，我们可能需要变更项目中的远程仓库地址。首先需要将终端中切换到 svn 项目仓库目录，执行命令 <code>svn relocate &lt;new_url&gt;</code> 来修改本地仓库所对应的新远程仓库地址，修改过程中可能需要用户认证。eg:</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">svn relocate https://admin@svn.devhitao.com:12306/blog/trunk</span><br><span class="line">...</span><br><span class="line">(R)eject, accept (t)emporarily or accept (p)ermanently? t</span><br><span class="line">Authentication realm: &lt;https://svn.devhitao.com:12306&gt; Authorization SVN</span><br><span class="line">Password for &#x27;hitao&#x27;: **********</span><br><span class="line"></span><br><span class="line">Authentication realm: &lt;https://svn.devhitao.com:12306&gt; Authorization SVN</span><br><span class="line">Username: guohaitao</span><br><span class="line">Password for &#x27;hitao&#x27;: ******</span><br></pre></td></tr></table></figure>
 <p>在当前 svn 项目仓库下，可通过 <code>svn info</code> 查看 svn 仓库信息。</p>
 <h3 id="图形化工具"><a href="#图形化工具" class="headerlink" title="图形化工具"></a>图形化工具</h3><hr>
 <ul>
-<li><a href="https://cornerstone.assembla.com/" target="_blank" rel="noopener">Cornerstone</a> 推荐</li>
-<li><a href="https://www.smartsvn.com/" target="_blank" rel="noopener">SmartSVN</a></li>
-<li><a href="https://www.ikoder.com/" target="_blank" rel="noopener">Xversion</a></li>
-<li><a href="https://versionsapp.com/" target="_blank" rel="noopener">Versions</a></li>
-<li><a href="https://tortoisesvn.net/" target="_blank" rel="noopener">TortoiseSVN</a></li>
+<li><a target="_blank" rel="noopener" href="https://cornerstone.assembla.com/">Cornerstone</a> 推荐</li>
+<li><a target="_blank" rel="noopener" href="https://www.smartsvn.com/">SmartSVN</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.ikoder.com/">Xversion</a></li>
+<li><a target="_blank" rel="noopener" href="https://versionsapp.com/">Versions</a></li>
+<li><a target="_blank" rel="noopener" href="https://tortoisesvn.net/">TortoiseSVN</a></li>
 <li>Xcode SVN (Xcode 10.0 以后不再支持)</li>
-<li><a href="https://pan.baidu.com/s/1bpdUKiV" target="_blank" rel="noopener">自己珍藏工具集</a> 密码: <code>u7td</code></li>
+<li><a target="_blank" rel="noopener" href="https://pan.baidu.com/s/1bpdUKiV">自己珍藏工具集</a> 密码: <code>u7td</code></li>
 </ul>
 <h4 id="Cornerstone"><a href="#Cornerstone" class="headerlink" title="Cornerstone"></a>Cornerstone</h4><hr>
 <p>不要删除xcuserdata文件夹.只需要删除内部文件 or 将其忽略即可.</p>
-<center><img src="/images/SVN/cornerstone-set-ignore-file.png" width="50%" height="50%" alt="cornerstone-set-ignore-file"><br>设置全局忽略的文件<br></center>
+<center><img src="/images/SVN/cornerstone-set-ignore-file.png" width="50%" height="50%" alt="cornerstone-set-ignore-file"/>
+设置全局忽略的文件
+</center>
 
 <p>回退版本：点击 discard 放弃修改，未提交 server，revert 本地信息消失。</p>
 <h5 id="忽略配置"><a href="#忽略配置" class="headerlink" title="忽略配置"></a>忽略配置</h5><hr>
-<p>iOS 开发<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">*.o,*.lo,*.la,*.al,.libs,*.so,*.so.[0-9]*,*.pyc,*.pyo,*.rej,*~,#*#,.#*,.*.swp,.DS_Store,.git,.gitignore,build,DerivedData,*.pbxuser,!default.pbxuser,*.mode1v3,!default.mode1v3,*.mode2v3,!default.mode2v3,*.perspectivev3,!default.perspectivev3,xcuserdata,*.moved-aside,*.xccheckout,*.xcscmblueprint,*.hmap,*.ipa,*.dSYM.zip,*.dSYM,*.zip,Pods,Carthage/Build,fastlane,iOSInjectionProject</span><br></pre></td></tr></table></figure></p>
+<p>iOS 开发</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">*.o,*.lo,*.la,*.al,.libs,*.so,*.so.[0-9]*,*.pyc,*.pyo,*.rej,*~,#*#,.#*,.*.swp,.DS_Store,.git,.gitignore,build,DerivedData,*.pbxuser,!default.pbxuser,*.mode1v3,!default.mode1v3,*.mode2v3,!default.mode2v3,*.perspectivev3,!default.perspectivev3,xcuserdata,*.moved-aside,*.xccheckout,*.xcscmblueprint,*.hmap,*.ipa,*.dSYM.zip,*.dSYM,*.zip,Pods,Carthage/Build,fastlane,iOSInjectionProject</span><br></pre></td></tr></table></figure>
 <h3 id="代码冲突"><a href="#代码冲突" class="headerlink" title="代码冲突"></a>代码冲突</h3><hr>
 <p>代码冲突：当多人修改同一文件时，会造成冲突。</p>
 <p>在命令行操作中会提示一下选项让我们选择：</p>
@@ -199,9 +216,9 @@
 <p>每次提交到 Server 后，version 自动加 1.</p>
 <h3 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h3><hr>
 <ul>
-<li><a href="http://blog.csdn.net/q199109106q/article/details/8655204" target="_blank" rel="noopener">Mac环境下svn的使用</a></li>
-<li><a href="http://www.jianshu.com/p/32d17452a4cd" target="_blank" rel="noopener">SVN-客户端-Cornerstone</a></li>
-<li><a href="https://xclient.info/s/cornerstone.html" target="_blank" rel="noopener">Cornerstone 4.0 应该说是mac上最好用的SVN客户端- 精品MAC应用分享</a></li>
+<li><a target="_blank" rel="noopener" href="http://blog.csdn.net/q199109106q/article/details/8655204">Mac环境下svn的使用</a></li>
+<li><a target="_blank" rel="noopener" href="http://www.jianshu.com/p/32d17452a4cd">SVN-客户端-Cornerstone</a></li>
+<li><a target="_blank" rel="noopener" href="https://xclient.info/s/cornerstone.html">Cornerstone 4.0 应该说是mac上最好用的SVN客户端- 精品MAC应用分享</a></li>
 </ul>
   
 	</div>
@@ -210,7 +227,7 @@
 
 <div class="article-categories">
   <span></span>
-  <a class="article-category-link" href="/categories/开发工具/">开发工具</a>
+  <a class="article-category-link" href="/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/">开发工具</a>
 </div>
 
 
@@ -223,7 +240,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2015/03/25/svn-usage/" data-title="SVN 版本控制 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2015/03/25/svn-usage/" data-title="SVN 版本控制 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -264,7 +281,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#仓库结构"><span class="toc-number">2.</span> <span class="toc-text">仓库结构</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Server"><span class="toc-number">3.</span> <span class="toc-text">Server</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Windows"><span class="toc-number">3.1.</span> <span class="toc-text">Windows</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Mac"><span class="toc-number">3.2.</span> <span class="toc-text">Mac</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#命令行"><span class="toc-number">4.</span> <span class="toc-text">命令行</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#仓库地址"><span class="toc-number">5.</span> <span class="toc-text">仓库地址</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#图形化工具"><span class="toc-number">6.</span> <span class="toc-text">图形化工具</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Cornerstone"><span class="toc-number">6.1.</span> <span class="toc-text">Cornerstone</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#忽略配置"><span class="toc-number">6.1.1.</span> <span class="toc-text">忽略配置</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#代码冲突"><span class="toc-number">7.</span> <span class="toc-text">代码冲突</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文件状态"><span class="toc-number">8.</span> <span class="toc-text">文件状态</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#命令解释"><span class="toc-number">9.</span> <span class="toc-text">命令解释</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FAQ"><span class="toc-number">10.</span> <span class="toc-text">FAQ</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#参考资料"><span class="toc-number">11.</span> <span class="toc-text">参考资料</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%93%E5%BA%93%E7%BB%93%E6%9E%84"><span class="toc-number">2.</span> <span class="toc-text">仓库结构</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Server"><span class="toc-number">3.</span> <span class="toc-text">Server</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Windows"><span class="toc-number">3.1.</span> <span class="toc-text">Windows</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Mac"><span class="toc-number">3.2.</span> <span class="toc-text">Mac</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%91%BD%E4%BB%A4%E8%A1%8C"><span class="toc-number">4.</span> <span class="toc-text">命令行</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%93%E5%BA%93%E5%9C%B0%E5%9D%80"><span class="toc-number">5.</span> <span class="toc-text">仓库地址</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9B%BE%E5%BD%A2%E5%8C%96%E5%B7%A5%E5%85%B7"><span class="toc-number">6.</span> <span class="toc-text">图形化工具</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Cornerstone"><span class="toc-number">6.1.</span> <span class="toc-text">Cornerstone</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%BF%BD%E7%95%A5%E9%85%8D%E7%BD%AE"><span class="toc-number">6.1.1.</span> <span class="toc-text">忽略配置</span></a></li></ol></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%A3%E7%A0%81%E5%86%B2%E7%AA%81"><span class="toc-number">7.</span> <span class="toc-text">代码冲突</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E4%BB%B6%E7%8A%B6%E6%80%81"><span class="toc-number">8.</span> <span class="toc-text">文件状态</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%91%BD%E4%BB%A4%E8%A7%A3%E9%87%8A"><span class="toc-number">9.</span> <span class="toc-text">命令解释</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FAQ"><span class="toc-number">10.</span> <span class="toc-text">FAQ</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"><span class="toc-number">11.</span> <span class="toc-text">参考资料</span></a></li></ol>
  
   </div>
 
@@ -338,7 +355,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -385,7 +402,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -529,16 +546,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

@@ -13,17 +13,17 @@
 
     
     <meta name="description" content="Vim 编辑器简介0、vim 编辑器包括命令、插入和底行 3 种模式，具体情况如下：　　（1）命令模式（command mode）　　用于对文件进行编辑操作or切换到其他模式。打开编辑器时，首先进入的是该模式，此时输入的任何字符都被当做命令。　　（2）插入模式（Insert mode）　　用于从当前光标所在位置插入正文，是用户使用最多的工作模式，按 Esc 键可以从插入模式切换到命令模式。　　（3">
-<meta name="keywords" content="vim">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Vim editor">
 <meta property="og:url" content="https://blog.imsoeasy.com/2014/05/12/vim-editor/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="Vim 编辑器简介0、vim 编辑器包括命令、插入和底行 3 种模式，具体情况如下：　　（1）命令模式（command mode）　　用于对文件进行编辑操作or切换到其他模式。打开编辑器时，首先进入的是该模式，此时输入的任何字符都被当做命令。　　（2）插入模式（Insert mode）　　用于从当前光标所在位置插入正文，是用户使用最多的工作模式，按 Esc 键可以从插入模式切换到命令模式。　　（3">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2016-05-02T13:05:18.000Z">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2014-05-12T12:00:00.000Z">
+<meta property="article:modified_time" content="2016-05-02T13:05:18.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="vim">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Vim editor">
-<meta name="twitter:description" content="Vim 编辑器简介0、vim 编辑器包括命令、插入和底行 3 种模式，具体情况如下：　　（1）命令模式（command mode）　　用于对文件进行编辑操作or切换到其他模式。打开编辑器时，首先进入的是该模式，此时输入的任何字符都被当做命令。　　（2）插入模式（Insert mode）　　用于从当前光标所在位置插入正文，是用户使用最多的工作模式，按 Esc 键可以从插入模式切换到命令模式。　　（3">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,7 +97,7 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Vim-编辑器简介"><span class="toc-number">1.</span> <span class="toc-text">Vim 编辑器简介</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#启动-Vim"><span class="toc-number">2.</span> <span class="toc-text">启动 Vim</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#移动光标"><span class="toc-number">3.</span> <span class="toc-text">移动光标</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#文件功能命令"><span class="toc-number">4.</span> <span class="toc-text">文件功能命令</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#常用命令"><span class="toc-number">5.</span> <span class="toc-text">常用命令</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Vim-%E7%BC%96%E8%BE%91%E5%99%A8%E7%AE%80%E4%BB%8B"><span class="toc-number">1.</span> <span class="toc-text">Vim 编辑器简介</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%90%AF%E5%8A%A8-Vim"><span class="toc-number">2.</span> <span class="toc-text">启动 Vim</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%A7%BB%E5%8A%A8%E5%85%89%E6%A0%87"><span class="toc-number">3.</span> <span class="toc-text">移动光标</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%96%87%E4%BB%B6%E5%8A%9F%E8%83%BD%E5%91%BD%E4%BB%A4"><span class="toc-number">4.</span> <span class="toc-text">文件功能命令</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4"><span class="toc-number">5.</span> <span class="toc-text">常用命令</span></a></li></ol>
 		
 		</div>
 		
@@ -105,217 +107,161 @@
 <table>
 <thead>
 <tr>
-<th style="text-align:center">命令</th>
-<th style="text-align:left">功能描述</th>
+<th align="center">命令</th>
+<th align="left">功能描述</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center">H</td>
-<td style="text-align:left">移动到屏幕的第一行</td>
-<td></td>
+<tbody><tr>
+<td align="center">H</td>
+<td align="left">移动到屏幕的第一行</td>
 </tr>
 <tr>
-<td style="text-align:center">M</td>
-<td style="text-align:left">移动屏幕的中间一行</td>
-<td></td>
+<td align="center">M</td>
+<td align="left">移动屏幕的中间一行</td>
 </tr>
 <tr>
-<td style="text-align:center">L</td>
-<td style="text-align:left">移动到屏幕的最后一行</td>
-<td></td>
+<td align="center">L</td>
+<td align="left">移动到屏幕的最后一行</td>
 </tr>
 <tr>
-<td style="text-align:center">G</td>
-<td style="text-align:left">移动屏到文档的最后一行</td>
-<td></td>
+<td align="center">G</td>
+<td align="left">移动屏到文档的最后一行</td>
 </tr>
 <tr>
-<td style="text-align:center">B</td>
-<td style="text-align:left">移动到下一个单词的第一个字母</td>
-<td></td>
+<td align="center">B</td>
+<td align="left">移动到下一个单词的第一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">W</td>
-<td style="text-align:left">移动到上一个单词的第一个字母</td>
-<td></td>
+<td align="center">W</td>
+<td align="left">移动到上一个单词的第一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">E</td>
-<td style="text-align:left">移动到下一个单词的最后一个字母</td>
-<td></td>
+<td align="center">E</td>
+<td align="left">移动到下一个单词的最后一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">0</td>
-<td style="text-align:left">移动当前行的第一个字符，其功能等同Home键</td>
-<td></td>
+<td align="center">0</td>
+<td align="left">移动当前行的第一个字符，其功能等同Home键</td>
 </tr>
 <tr>
-<td style="text-align:center">$</td>
-<td style="text-align:left">移动到第n行</td>
-<td></td>
+<td align="center">$</td>
+<td align="left">移动到第n行</td>
 </tr>
 <tr>
-<td style="text-align:center">……</td>
-<td style="text-align:left">……</td>
-<td></td>
+<td align="center">……</td>
+<td align="left">……</td>
 </tr>
 <tr>
-<td style="text-align:center">Ctrl+U</td>
-<td style="text-align:left">向上滚屏半页</td>
-<td></td>
+<td align="center">Ctrl+U</td>
+<td align="left">向上滚屏半页</td>
 </tr>
 <tr>
-<td style="text-align:center">Ctrl+B</td>
-<td style="text-align:left">向上滚屏一页（等同PgUp）</td>
-<td></td>
+<td align="center">Ctrl+B</td>
+<td align="left">向上滚屏一页（等同PgUp）</td>
 </tr>
 <tr>
-<td style="text-align:center">Ctrl+D</td>
-<td style="text-align:left">向下滚屏半页</td>
-<td></td>
+<td align="center">Ctrl+D</td>
+<td align="left">向下滚屏半页</td>
 </tr>
 <tr>
-<td style="text-align:center">Ctrl+F</td>
-<td style="text-align:left">向下滚屏一页（等同PgDn）</td>
-<td></td>
+<td align="center">Ctrl+F</td>
+<td align="left">向下滚屏一页（等同PgDn）</td>
 </tr>
 <tr>
-<td style="text-align:center">……</td>
-<td style="text-align:left">……</td>
-<td></td>
+<td align="center">……</td>
+<td align="left">……</td>
 </tr>
-</tbody>
-</table>
+</tbody></table>
 <p>1、插入模式中的基本操作</p>
 <table>
 <thead>
 <tr>
-<th style="text-align:center">命令名称</th>
-<th style="text-align:center">功能描述</th>
+<th align="center">命令名称</th>
+<th align="center">功能描述</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center">a</td>
-<td style="text-align:center">从当前光标所在的位置之后插入到正文</td>
+<tbody><tr>
+<td align="center">a</td>
+<td align="center">从当前光标所在的位置之后插入到正文</td>
 </tr>
 <tr>
-<td style="text-align:center">A</td>
-<td style="text-align:center">从当前光标所在行末尾处插入正文</td>
+<td align="center">A</td>
+<td align="center">从当前光标所在行末尾处插入正文</td>
 </tr>
 <tr>
-<td style="text-align:center">i</td>
-<td style="text-align:center">从当前光标所在位置之前插入正文</td>
+<td align="center">i</td>
+<td align="center">从当前光标所在位置之前插入正文</td>
 </tr>
 <tr>
-<td style="text-align:center">I</td>
-<td style="text-align:center">从当前光标所在行的第一个非空白字符之前插入正文</td>
+<td align="center">I</td>
+<td align="center">从当前光标所在行的第一个非空白字符之前插入正文</td>
 </tr>
 <tr>
-<td style="text-align:center">o</td>
-<td style="text-align:center">在当前光标坐在行下芳新增一行并进入插入模式</td>
+<td align="center">o</td>
+<td align="center">在当前光标坐在行下芳新增一行并进入插入模式</td>
 </tr>
 <tr>
-<td style="text-align:center">O</td>
-<td style="text-align:center">在当前光标所在行上方新增加一行并进入插入模式</td>
+<td align="center">O</td>
+<td align="center">在当前光标所在行上方新增加一行并进入插入模式</td>
 </tr>
-</tbody>
-</table>
+</tbody></table>
 <p>将其他文件插入到当前光标所在的位置 <code>:r fileName</code></p>
 <h2 id="文件功能命令"><a href="#文件功能命令" class="headerlink" title="文件功能命令"></a>文件功能命令</h2><p>0、删除与修改</p>
-<table>
-<thead>
-<tr>
-<th style="text-align:center">命令</th>
-<th>功能描述</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:center">x</td>
-<td>删除光标所在的字符</td>
-</tr>
-<tr>
-<td style="text-align:center">dd</td>
-<td>删除光标所在的行</td>
-</tr>
-<tr>
-<td style="text-align:center">r</td>
-<td>修改光标所在的字符，r后接着要插入修正的字符</td>
-</tr>
-<tr>
-<td style="text-align:center">R</td>
-<td>进入覆盖状态，直到按 Esc 键回到命令模式下为止</td>
-</tr>
-<tr>
-<td style="text-align:center">s</td>
-<td>删除光标所在的字符，并进入插入模式</td>
-</tr>
-<tr>
-<td style="text-align:center">S</td>
-<td>删除光标所在的行，并进入插入模式</td>
-</tr>
-</tbody>
-</table>
+<p>| 命令 | 功能描述<br>| :———–: | —:———–<br>| x        | 删除光标所在的字符<br>| dd        | 删除光标所在的行<br>| r        | 修改光标所在的字符，r后接着要插入修正的字符<br>| R        | 进入覆盖状态，直到按 Esc 键回到命令模式下为止<br>| s        | 删除光标所在的字符，并进入插入模式<br>| S        | 删除光标所在的行，并进入插入模式</p>
 <p>1、查找</p>
 <table>
 <thead>
 <tr>
-<th style="text-align:center">命令名称</th>
-<th style="text-align:left">功能描述</th>
+<th align="center">命令名称</th>
+<th align="left">功能描述</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center">set nu</td>
-<td style="text-align:left">显示行号</td>
+<tbody><tr>
+<td align="center">set nu</td>
+<td align="left">显示行号</td>
 </tr>
 <tr>
-<td style="text-align:center">/或？</td>
-<td style="text-align:left">查找，在/或？后输入要查找的内容</td>
+<td align="center">&#x2F;或？</td>
+<td align="left">查找，在&#x2F;或？后输入要查找的内容</td>
 </tr>
 <tr>
-<td style="text-align:center">n</td>
-<td style="text-align:left">与/一起使用，如果查找的内容不是想要找的关键字，按 N 键or向后键（与/合用）or向前键（与？合用）继续查找，直到找到为止</td>
+<td align="center">n</td>
+<td align="left">与&#x2F;一起使用，如果查找的内容不是想要找的关键字，按 N 键or向后键（与&#x2F;合用）or向前键（与？合用）继续查找，直到找到为止</td>
 </tr>
-</tbody>
-</table>
+</tbody></table>
 <p>2、存盘退出</p>
 <table>
 <thead>
 <tr>
-<th style="text-align:center">命令格式</th>
-<th style="text-align:left">功能描述</th>
+<th align="center">命令格式</th>
+<th align="left">功能描述</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center">:w fileName</td>
-<td style="text-align:left">将文章以指定的文件名fileName保存</td>
+<tbody><tr>
+<td align="center">:w fileName</td>
+<td align="left">将文章以指定的文件名fileName保存</td>
 </tr>
 <tr>
-<td style="text-align:center">:wq fileName</td>
-<td style="text-align:left">存储正在编辑的文件为fileName，并退出vi</td>
+<td align="center">:wq fileName</td>
+<td align="left">存储正在编辑的文件为fileName，并退出vi</td>
 </tr>
 <tr>
-<td style="text-align:center">:n,mw fileName</td>
-<td style="text-align:left">将第n行到第m行的文字存放到指定的fileName</td>
+<td align="center">:n,mw fileName</td>
+<td align="left">将第n行到第m行的文字存放到指定的fileName</td>
 </tr>
 <tr>
-<td style="text-align:center">q</td>
-<td style="text-align:left">存盘并退出vi</td>
+<td align="center">q</td>
+<td align="left">存盘并退出vi</td>
 </tr>
 <tr>
-<td style="text-align:center">:q!</td>
-<td style="text-align:left">不存盘强制退出vi</td>
+<td align="center">:q!</td>
+<td align="left">不存盘强制退出vi</td>
 </tr>
 <tr>
-<td style="text-align:center">ZZ</td>
-<td style="text-align:left">存盘退出（命令模式下使用）</td>
+<td align="center">ZZ</td>
+<td align="left">存盘退出（命令模式下使用）</td>
 </tr>
-</tbody>
-</table>
+</tbody></table>
 <h2 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h2><p>0、常用命令</p>
 <ul>
 <li>dd 删除整行</li>
@@ -327,83 +273,70 @@
 <table>
 <thead>
 <tr>
-<th style="text-align:center">命令</th>
-<th style="text-align:center">功能描述</th>
-<th style="text-align:center">命令</th>
-<th style="text-align:center">功能描述</th>
+<th align="center">命令</th>
+<th align="center">功能描述</th>
+<th align="center">命令</th>
+<th align="center">功能描述</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center">d</td>
-<td style="text-align:center">删除（delete）</td>
-<td style="text-align:center">p</td>
-<td style="text-align:center">放置（put）</td>
+<tbody><tr>
+<td align="center">d</td>
+<td align="center">删除（delete）</td>
+<td align="center">p</td>
+<td align="center">放置（put）</td>
 </tr>
 <tr>
-<td style="text-align:center">y</td>
-<td style="text-align:center">复制（yank）</td>
-<td style="text-align:center">c</td>
-<td style="text-align:center">修改（change） </td>
+<td align="center">y</td>
+<td align="center">复制（yank）</td>
+<td align="center">c</td>
+<td align="center">修改（change）</td>
 </tr>
-</tbody>
-</table>
+</tbody></table>
 <p>2、常用的范围命令</p>
 <table>
 <thead>
 <tr>
-<th style="text-align:center">范围命令</th>
-<th style="text-align:center">描述</th>
+<th align="center">范围命令</th>
+<th align="center">描述</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center">e</td>
-<td style="text-align:center">光标所在位置到该单词的最后一个字母</td>
-<td></td>
+<tbody><tr>
+<td align="center">e</td>
+<td align="center">光标所在位置到该单词的最后一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">w</td>
-<td style="text-align:center">光标所在位置到下个单词的第一个字母</td>
-<td></td>
+<td align="center">w</td>
+<td align="center">光标所在位置到下个单词的第一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">b</td>
-<td style="text-align:center">光标所在位置到上个单词的第一个字母</td>
-<td></td>
+<td align="center">b</td>
+<td align="center">光标所在位置到上个单词的第一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">$</td>
-<td style="text-align:center">光标所在位置到该行的最后一个字母</td>
-<td></td>
+<td align="center">$</td>
+<td align="center">光标所在位置到该行的最后一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">0</td>
-<td style="text-align:center">光标所在位置到该行的第一个字母</td>
-<td></td>
+<td align="center">0</td>
+<td align="center">光标所在位置到该行的第一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">）</td>
-<td style="text-align:center">光标所在位置到下个句子的第一个字母</td>
-<td></td>
+<td align="center">）</td>
+<td align="center">光标所在位置到下个句子的第一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">（</td>
-<td style="text-align:center">光标所在位置到该句子的第一个字母</td>
-<td></td>
+<td align="center">（</td>
+<td align="center">光标所在位置到该句子的第一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">}</td>
-<td style="text-align:center">光标所在位置到该段落的最后一个字母</td>
-<td></td>
+<td align="center">}</td>
+<td align="center">光标所在位置到该段落的最后一个字母</td>
 </tr>
 <tr>
-<td style="text-align:center">{</td>
-<td style="text-align:center">光标所在位置到该段落的第一个字母</td>
-<td></td>
+<td align="center">{</td>
+<td align="center">光标所在位置到该段落的第一个字母</td>
 </tr>
-</tbody>
-</table>
+</tbody></table>
 <p>参考资料</p>
 <hr>
 <p>《Red Hat Linux 服务器搭建与管理》</p>
@@ -414,7 +347,7 @@
 
 <div class="article-categories">
   <span></span>
-  <a class="article-category-link" href="/categories/开发工具/">开发工具</a>
+  <a class="article-category-link" href="/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/">开发工具</a>
 </div>
 
 
@@ -427,7 +360,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2014/05/12/vim-editor/" data-title="Vim editor | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2014/05/12/vim-editor/" data-title="Vim editor | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -468,7 +401,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Vim-编辑器简介"><span class="toc-number">1.</span> <span class="toc-text">Vim 编辑器简介</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#启动-Vim"><span class="toc-number">2.</span> <span class="toc-text">启动 Vim</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#移动光标"><span class="toc-number">3.</span> <span class="toc-text">移动光标</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#文件功能命令"><span class="toc-number">4.</span> <span class="toc-text">文件功能命令</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#常用命令"><span class="toc-number">5.</span> <span class="toc-text">常用命令</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Vim-%E7%BC%96%E8%BE%91%E5%99%A8%E7%AE%80%E4%BB%8B"><span class="toc-number">1.</span> <span class="toc-text">Vim 编辑器简介</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%90%AF%E5%8A%A8-Vim"><span class="toc-number">2.</span> <span class="toc-text">启动 Vim</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%A7%BB%E5%8A%A8%E5%85%89%E6%A0%87"><span class="toc-number">3.</span> <span class="toc-text">移动光标</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%96%87%E4%BB%B6%E5%8A%9F%E8%83%BD%E5%91%BD%E4%BB%A4"><span class="toc-number">4.</span> <span class="toc-text">文件功能命令</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4"><span class="toc-number">5.</span> <span class="toc-text">常用命令</span></a></li></ol>
  
   </div>
 
@@ -542,7 +475,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -589,7 +522,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -733,16 +666,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

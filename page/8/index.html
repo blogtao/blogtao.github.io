@@ -18,10 +18,9 @@
 <meta property="og:url" content="https://blog.imsoeasy.com/page/8/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="世上无难事，只怕有心人；只要功夫深，铁棒磨成针。">
-<meta property="og:locale" content="zh-CN">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:author" content="郭工">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="郭工笔记">
-<meta name="twitter:description" content="世上无难事，只怕有心人；只要功夫深，铁棒磨成针。">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -30,7 +29,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -39,7 +40,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -84,10 +85,10 @@
     <h1 itemprop="name">UI控件上阴影效果</h1>
     
      
-           <p itemprop="description" >设置阴影效果阴影效果无非跟layer层相关，我们只需对layer进行操作即可其属性包括：shadowOffset 、 shadowOpacity 、 shadowColor,
+      <p itemprop="description" >设置阴影效果阴影效果无非跟layer层相关，我们只需对layer进行操作即可其属性包括：shadowOffset 、 shadowOpacity 、 shadowColor,
 有圆角的情况下，还需要加上 cornerRadius 和 clipsToBounds 属性，
 12345</p>
-        
+     
     
     <time datetime="2016-09-25T02:10:52.000Z" itemprop="datePublished">2016-09-25</time>
   </a>
@@ -106,11 +107,16 @@
     <h1 itemprop="name">NULL、nil、Nil、NSNull区别</h1>
     
      
-           <p itemprop="description" >前言
-1.NULL 基本类型的指针为空1int *p = NULL;
-2.nil对象类型指针为空12NSString * str = nil;id obj = nil;
-3.Nil 类的类型为空Class类型12Class cl = [NSString class];	   cl</p>
-        
+      <p itemprop="description" >前言
+1.NULL 基本类型的指针为空
+1int *p = NULL;
+
+2.nil对象类型指针为空
+12NSString * str = nil;id obj = nil;
+
+3.Nil 类的类型为空Class类型
+12Class cl = [NSString class];	</p>
+     
     
     <time datetime="2016-08-20T13:49:25.000Z" itemprop="datePublished">2016-08-20</time>
   </a>
@@ -129,11 +135,11 @@
     <h1 itemprop="name">iOS 集成微信支付（WxPay）</h1>
     
      
-           <p itemprop="description" >引言
+      <p itemprop="description" >引言
 首先我们需要向微信开放平台申请账号以及App的一些相关信息，获取key和secret等信息，同时开通微信支付功能。
 流程
-用户在商户客户端选好商品，点击付款 -&amp;gt; 商户服务端会收到消息，然后向微信服务端获取一个Access Token -&amp;gt; 商户服务端获取Acc</p>
-        
+用户在商户客户端选好商品，点击付款 -&gt; 商户服务端会收到消息，然后向微信服务端获取一个Access Token -&gt; 商户服务端获取Access To</p>
+     
     
     <time datetime="2016-08-17T03:32:55.000Z" itemprop="datePublished">2016-08-17</time>
   </a>
@@ -152,12 +158,12 @@
     <h1 itemprop="name">iOS 集成支付宝（AliPay）</h1>
     
      
-           <p itemprop="description" >引言
+      <p itemprop="description" >引言
 移动支付越来越火，每一个应用都开始植入移动支付，比较常用的支付有支付宝、微信、银联等支付方式，今天来讲一下如何集成支付宝，讲的不好之处，请指出，共同探讨进步！
 AliPay
 
 版本号：v2.0.1 支付宝钱包支付接口开发包2.0标准版(20160516)  密码: bfj8</p>
-        
+     
     
     <time datetime="2016-08-17T02:32:55.000Z" itemprop="datePublished">2016-08-17</time>
   </a>
@@ -176,7 +182,7 @@ AliPay
     <h1 itemprop="name">GitHub Pages 说明</h1>
     
      
-           <p itemprop="description" >前言
+      <p itemprop="description" >前言
 GitHub Pages 限制：
 
 仓库源推荐限制在 1GB 以内
@@ -185,8 +191,9 @@ GitHub Pages 限制：
 每小时不超过 10 build.
 
 FQA
-Q1: 禁用 密码 登录，使用 token 代替1234567891011</p>
-        
+Q1: 禁用 密码 登录，使用 token 代替
+123456789101</p>
+     
     
     <time datetime="2016-08-07T13:49:25.000Z" itemprop="datePublished">2016-08-07</time>
   </a>
@@ -205,12 +212,15 @@ Q1: 禁用 密码 登录，使用 token 代替1234567891011</p>
     <h1 itemprop="name">清理 macOS 缓存，释放存储空间</h1>
     
      
-           <p itemprop="description" >前言
+      <p itemprop="description" >前言
 清除 macOS 不常用的软件或文件，释放存储空间
 Xcode
-Provisioning Profiles 配置文件位置：1~/Library/MobileDevice/Provisioning\ Profiles
-真机系统缓存模拟1~/Library/Developer/</p>
-        
+Provisioning Profiles 配置文件位置：
+1~/Library/MobileDevice/Provisioning\ Profiles
+
+真机系统缓存模拟
+1~/Library/Develop</p>
+     
     
     <time datetime="2016-06-30T13:49:25.000Z" itemprop="datePublished">2016-06-30</time>
   </a>
@@ -229,9 +239,9 @@ Provisioning Profiles 配置文件位置：1~/Library/MobileDevice/Provisioning\
     <h1 itemprop="name">AFNetworking 使用</h1>
     
      
-           <p itemprop="description" >Code=3840 和 Code=-1011 问题使用AFNetworking进行POST请求网络解析的时候，我们会遇到解析报错问题，报错如下：
-1Error Domain=NSCocoaErrorDomain Code=3840 &amp;quot;JSON text did not </p>
-        
+      <p itemprop="description" >Code=3840 和 Code=-1011 问题使用AFNetworking进行POST请求网络解析的时候，我们会遇到解析报错问题，报错如下：
+1Error Domain=NSCocoaErrorDomain Code=3840 &#34;JSON text did not start</p>
+     
     
     <time datetime="2016-06-10T01:45:40.000Z" itemprop="datePublished">2016-06-10</time>
   </a>
@@ -250,10 +260,10 @@ Provisioning Profiles 配置文件位置：1~/Library/MobileDevice/Provisioning\
     <h1 itemprop="name">如何获取 iPhone 手机上的 UDID</h1>
     
      
-           <p itemprop="description" >搞iOS的获取UDID,无非是让别人测试自己的应用，相当于内测.
+      <p itemprop="description" >搞iOS的获取UDID,无非是让别人测试自己的应用，相当于内测.
 
 UDID 是一种 iOS 设备的特殊（唯一）识别码，不同于序列号；它是由字母和数字组成的40个字符串的独一无二的序号，用来区别每个唯一的iOS设备，我们就称之为识别码（ Unique Device Identif</p>
-        
+     
     
     <time datetime="2016-03-26T15:11:40.000Z" itemprop="datePublished">2016-03-26</time>
   </a>
@@ -272,10 +282,10 @@ UDID 是一种 iOS 设备的特殊（唯一）识别码，不同于序列号；�
     <h1 itemprop="name">React Native 常见问题</h1>
     
      
-           <p itemprop="description" >0、在使用运行 react-native for ios 时，在终端可能遇到 ERROR  watchman–no-pretty 
+      <p itemprop="description" >0、在使用运行 react-native for ios 时，在终端可能遇到 ERROR  watchman–no-pretty 
 1、查看watchman的版本时，可能会输出一下信息
 12345$ watchman --versiondyld: Library not load</p>
-        
+     
     
     <time datetime="2016-02-14T04:25:30.000Z" itemprop="datePublished">2016-02-14</time>
   </a>
@@ -294,11 +304,12 @@ UDID 是一种 iOS 设备的特殊（唯一）识别码，不同于序列号；�
     <h1 itemprop="name">iOS 逆向工程入门篇</h1>
     
      
-           <p itemprop="description" >引言
+      <p itemprop="description" >引言
 逆向分析软件，就是为了更好的开发软件，借他人之长，补己之短。
 dumpdecrypted
-dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下的 tmp 目录，并输出二进制结果。 在电脑端进行编译，获取 dumpdecrypted.dylib12$</p>
-        
+dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下的 tmp 目录，并输出二进制结果。 在电脑端进行编译，获取 dumpdecrypted.dylib 
+1</p>
+     
     
     <time datetime="2015-12-25T15:45:40.000Z" itemprop="datePublished">2015-12-25</time>
   </a>
@@ -315,6 +326,7 @@ dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下�
   </nav>
 
 </div>
+
       <div class="openaside"><a class="navbutton" href="#" title="显示侧边栏"></a></div>
 
 <div id="asidepart">
@@ -387,7 +399,7 @@ dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下�
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -434,7 +446,7 @@ dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下�
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -501,16 +513,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

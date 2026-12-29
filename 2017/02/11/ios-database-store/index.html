@@ -13,17 +13,17 @@
 
     
     <meta name="description" content="引言 数据的存储离不开数据库，一个良好的数据库的管理，离不开技术选型。 SQLite 操作 SQLite 的第三方工具类库  FMBD MagicalRecord CoreData  Core Data is a framework that you use to manage the model layer objects in your application. It provides gen">
-<meta name="keywords" content="iOS">
 <meta property="og:type" content="article">
 <meta property="og:title" content="iOS 数据库">
 <meta property="og:url" content="https://blog.imsoeasy.com/2017/02/11/ios-database-store/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="引言 数据的存储离不开数据库，一个良好的数据库的管理，离不开技术选型。 SQLite 操作 SQLite 的第三方工具类库  FMBD MagicalRecord CoreData  Core Data is a framework that you use to manage the model layer objects in your application. It provides gen">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2019-06-22T09:33:05.000Z">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2017-02-11T14:07:02.000Z">
+<meta property="article:modified_time" content="2026-11-22T02:43:15.111Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="iOS">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="iOS 数据库">
-<meta name="twitter:description" content="引言 数据的存储离不开数据库，一个良好的数据库的管理，离不开技术选型。 SQLite 操作 SQLite 的第三方工具类库  FMBD MagicalRecord CoreData  Core Data is a framework that you use to manage the model layer objects in your application. It provides gen">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,18 +97,18 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#SQLite"><span class="toc-number">2.</span> <span class="toc-text">SQLite</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#FMBD"><span class="toc-number">2.1.</span> <span class="toc-text">FMBD</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#MagicalRecord"><span class="toc-number">2.2.</span> <span class="toc-text">MagicalRecord</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#CoreData"><span class="toc-number">3.</span> <span class="toc-text">CoreData</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Realm"><span class="toc-number">4.</span> <span class="toc-text">Realm</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#SQLite"><span class="toc-number">2.</span> <span class="toc-text">SQLite</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#FMBD"><span class="toc-number">2.1.</span> <span class="toc-text">FMBD</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#MagicalRecord"><span class="toc-number">2.2.</span> <span class="toc-text">MagicalRecord</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#CoreData"><span class="toc-number">3.</span> <span class="toc-text">CoreData</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Realm"><span class="toc-number">4.</span> <span class="toc-text">Realm</span></a></li></ol>
 		
 		</div>
 		
 		<h3 id="引言"><a href="#引言" class="headerlink" title="引言"></a>引言</h3><hr>
 <p>数据的存储离不开数据库，一个良好的数据库的管理，离不开技术选型。</p>
-<h3 id="SQLite"><a href="#SQLite" class="headerlink" title="SQLite"></a><a href="https://www.sqlite.org/" target="_blank" rel="noopener">SQLite</a></h3><hr>
+<h3 id="SQLite"><a href="#SQLite" class="headerlink" title="SQLite"></a><a target="_blank" rel="noopener" href="https://www.sqlite.org/">SQLite</a></h3><hr>
 <p>操作 SQLite 的第三方工具类库</p>
 <hr>
-<h4 id="FMBD"><a href="#FMBD" class="headerlink" title="FMBD"></a><a href="https://github.com/ccgus/fmdb" target="_blank" rel="noopener">FMBD</a></h4><hr>
-<h4 id="MagicalRecord"><a href="#MagicalRecord" class="headerlink" title="MagicalRecord"></a><a href="https://github.com/magicalpanda/MagicalRecord" target="_blank" rel="noopener">MagicalRecord</a></h4><hr>
-<h3 id="CoreData"><a href="#CoreData" class="headerlink" title="CoreData"></a><a href="https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/CoreData/index.html" target="_blank" rel="noopener">CoreData</a></h3><hr>
+<h4 id="FMBD"><a href="#FMBD" class="headerlink" title="FMBD"></a><a target="_blank" rel="noopener" href="https://github.com/ccgus/fmdb">FMBD</a></h4><hr>
+<h4 id="MagicalRecord"><a href="#MagicalRecord" class="headerlink" title="MagicalRecord"></a><a target="_blank" rel="noopener" href="https://github.com/magicalpanda/MagicalRecord">MagicalRecord</a></h4><hr>
+<h3 id="CoreData"><a href="#CoreData" class="headerlink" title="CoreData"></a><a target="_blank" rel="noopener" href="https://developer.apple.com/library/content/documentation/Cocoa/Conceptual/CoreData/index.html">CoreData</a></h3><hr>
 <blockquote>
 <p>Core Data is a framework that you use to manage the model layer objects in your application. It provides generalized and automated solutions to common tasks associated with object life cycle and object graph management, including persistence.</p>
 </blockquote>
@@ -133,7 +135,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2017/02/11/ios-database-store/" data-title="iOS 数据库 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2017/02/11/ios-database-store/" data-title="iOS 数据库 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -174,7 +176,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#SQLite"><span class="toc-number">2.</span> <span class="toc-text">SQLite</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#FMBD"><span class="toc-number">2.1.</span> <span class="toc-text">FMBD</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#MagicalRecord"><span class="toc-number">2.2.</span> <span class="toc-text">MagicalRecord</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#CoreData"><span class="toc-number">3.</span> <span class="toc-text">CoreData</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Realm"><span class="toc-number">4.</span> <span class="toc-text">Realm</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#SQLite"><span class="toc-number">2.</span> <span class="toc-text">SQLite</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#FMBD"><span class="toc-number">2.1.</span> <span class="toc-text">FMBD</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#MagicalRecord"><span class="toc-number">2.2.</span> <span class="toc-text">MagicalRecord</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#CoreData"><span class="toc-number">3.</span> <span class="toc-text">CoreData</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Realm"><span class="toc-number">4.</span> <span class="toc-text">Realm</span></a></li></ol>
  
   </div>
 
@@ -248,7 +250,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -295,7 +297,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -439,16 +441,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

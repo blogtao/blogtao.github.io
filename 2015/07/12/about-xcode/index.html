@@ -13,18 +13,18 @@
 
     
     <meta name="description" content="前言 工欲善其事，必先利其器；好的开发工具，有助于开发者变得更好。 ATS 官方将在以后会强制应用使用 https使用 Xcode 7 进行网络求，官方建议使用 https 加密形式，需要在plist 文件中添加以下字段： App Transport Security Settings (NSAppTransportSecurity) 类型为字典类型。在字典中添加键值对，键为 Allow Arib">
-<meta name="keywords" content="Xcode">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Xcode 开发工具使用相关技巧">
 <meta property="og:url" content="https://blog.imsoeasy.com/2015/07/12/about-xcode/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="前言 工欲善其事，必先利其器；好的开发工具，有助于开发者变得更好。 ATS 官方将在以后会强制应用使用 https使用 Xcode 7 进行网络求，官方建议使用 https 加密形式，需要在plist 文件中添加以下字段： App Transport Security Settings (NSAppTransportSecurity) 类型为字典类型。在字典中添加键值对，键为 Allow Arib">
-<meta property="og:locale" content="zh-CN">
+<meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://blog.imsoeasy.com/images/xcode/xcode-regular-find-replace.png">
-<meta property="og:updated_time" content="2019-01-19T05:49:19.000Z">
+<meta property="article:published_time" content="2015-07-12T15:01:40.000Z">
+<meta property="article:modified_time" content="2019-01-19T05:49:19.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="Xcode">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Xcode 开发工具使用相关技巧">
-<meta name="twitter:description" content="前言 工欲善其事，必先利其器；好的开发工具，有助于开发者变得更好。 ATS 官方将在以后会强制应用使用 https使用 Xcode 7 进行网络求，官方建议使用 https 加密形式，需要在plist 文件中添加以下字段： App Transport Security Settings (NSAppTransportSecurity) 类型为字典类型。在字典中添加键值对，键为 Allow Arib">
 <meta name="twitter:image" content="https://blog.imsoeasy.com/images/xcode/xcode-regular-find-replace.png">
 
     
@@ -34,7 +34,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -43,7 +45,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -97,7 +99,7 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#前言"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#ATS"><span class="toc-number">2.</span> <span class="toc-text">ATS</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#自定义-NSlog"><span class="toc-number">3.</span> <span class="toc-text">自定义 NSlog</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#设置全局文件"><span class="toc-number">4.</span> <span class="toc-text">设置全局文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#清除运行缓存"><span class="toc-number">5.</span> <span class="toc-text">清除运行缓存</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#插件管理工具"><span class="toc-number">6.</span> <span class="toc-text">插件管理工具</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#快捷键"><span class="toc-number">7.</span> <span class="toc-text">快捷键</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#查找和替换"><span class="toc-number">8.</span> <span class="toc-text">查找和替换</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#ATS"><span class="toc-number">2.</span> <span class="toc-text">ATS</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%87%AA%E5%AE%9A%E4%B9%89-NSlog"><span class="toc-number">3.</span> <span class="toc-text">自定义 NSlog</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%BE%E7%BD%AE%E5%85%A8%E5%B1%80%E6%96%87%E4%BB%B6"><span class="toc-number">4.</span> <span class="toc-text">设置全局文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%B8%85%E9%99%A4%E8%BF%90%E8%A1%8C%E7%BC%93%E5%AD%98"><span class="toc-number">5.</span> <span class="toc-text">清除运行缓存</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8F%92%E4%BB%B6%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7"><span class="toc-number">6.</span> <span class="toc-text">插件管理工具</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BF%AB%E6%8D%B7%E9%94%AE"><span class="toc-number">7.</span> <span class="toc-text">快捷键</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E6%89%BE%E5%92%8C%E6%9B%BF%E6%8D%A2"><span class="toc-number">8.</span> <span class="toc-text">查找和替换</span></a></li></ol>
 		
 		</div>
 		
@@ -106,64 +108,66 @@
 <h3 id="ATS"><a href="#ATS" class="headerlink" title="ATS"></a>ATS</h3><hr>
 <p>官方将在以后会强制应用使用 https<br>使用 Xcode 7 进行网络求，官方建议使用 https 加密形式，需要在plist 文件中添加以下字段：</p>
 <p><code>App Transport Security Settings (NSAppTransportSecurity)</code> 类型为字典类型。<br>在字典中添加键值对，键为 <code>Allow Aribitrary Loads（NSAllowsArbitraryLoads）</code>， 值为 <code>YES</code>。</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">&lt;key&gt;NSAppTransportSecurity&lt;/key&gt;</span><br><span class="line">	&lt;dict&gt;</span><br><span class="line">		&lt;key&gt;NSAllowsArbitraryLoads&lt;/key&gt;</span><br><span class="line">		&lt;true/&gt;</span><br><span class="line">	&lt;/dict&gt;</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">&lt;key&gt;NSAppTransportSecurity&lt;/key&gt;</span><br><span class="line">	&lt;dict&gt;</span><br><span class="line">		&lt;key&gt;NSAllowsArbitraryLoads&lt;/key&gt;</span><br><span class="line">		&lt;true/&gt;</span><br><span class="line">	&lt;/dict&gt;</span><br></pre></td></tr></table></figure>
 <p>如果没有按照要求进行添加，会提示：</p>
 <blockquote>
-<p>App Transport Security has blocked a cleartext HTTP (http://) resource load since it is insecure. Temporary exceptions can be configured via your app’s Info.plist file.</p>
+<p>App Transport Security has blocked a cleartext HTTP (http:&#x2F;&#x2F;) resource load since it is insecure. Temporary exceptions can be configured via your app’s Info.plist file.</p>
 </blockquote>
 <h3 id="自定义-NSlog"><a href="#自定义-NSlog" class="headerlink" title="自定义 NSlog"></a>自定义 NSlog</h3><hr>
 <p>开发APP时，建议自己重定义打印函数，减少 Log 输出。</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">#ifdef DEBUG</span><br><span class="line">#define debugLog(...) NSLog(__VA_ARGS__)</span><br><span class="line">#define debugMethod() NSLog(@&quot;%s&quot;, __func__)</span><br><span class="line">#else</span><br><span class="line">#define debugLog(...)</span><br><span class="line">#define debugMethod()</span><br><span class="line">#endif</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">#ifdef DEBUG</span><br><span class="line">#define debugLog(...) NSLog(__VA_ARGS__)</span><br><span class="line">#define debugMethod() NSLog(@&quot;%s&quot;, __func__)</span><br><span class="line">#else</span><br><span class="line">#define debugLog(...)</span><br><span class="line">#define debugMethod()</span><br><span class="line">#endif</span><br></pre></td></tr></table></figure>
+
 <h3 id="设置全局文件"><a href="#设置全局文件" class="headerlink" title="设置全局文件"></a>设置全局文件</h3><hr>
 <p>设置 PrefixHeader.pch 文件<br>在 Build Setting 选项中 Prefix Header 中绝对路径为：<code>/Users/guohaitao/Documents/execrise/Weather/Weather/Marco/PrefixHeader.pch</code></p>
 <p>我们要将其改为相对路径：<code>$(SRCROOT)/Weather/Marco/PrefixHeader.pch</code></p>
 <h3 id="清除运行缓存"><a href="#清除运行缓存" class="headerlink" title="清除运行缓存"></a>清除运行缓存</h3><hr>
 <p>清除Xcode中的DerviedData缓存<br>方法1：前往文件夹 <code>~/Library/Developer/Xcode/DerivedData</code>，删除里面的内容。<br>方法2：在Finder菜单栏上，按住<code>alt</code>键，点击前往，在资源库中找到上面的路径即可。</p>
 <h3 id="插件管理工具"><a href="#插件管理工具" class="headerlink" title="插件管理工具"></a>插件管理工具</h3><hr>
-<p>0、<a href="https://github.com/alcatraz/Alcatraz" target="_blank" rel="noopener">Alcatraz</a></p>
+<p>0、<a target="_blank" rel="noopener" href="https://github.com/alcatraz/Alcatraz">Alcatraz</a></p>
 <p>Install</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ curl -fsSL https://raw.github.com/alcatraz/Alcatraz/master/Scripts/install.sh | sh</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ curl -fsSL https://raw.github.com/alcatraz/Alcatraz/master/Scripts/install.sh | sh</span><br></pre></td></tr></table></figure>
+
+
 <p>Uninstall</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ rm -rf ~/Library/Application\ Support/Developer/Shared/Xcode/Plug-ins/Alcatraz.xcplugin</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ rm -rf ~/Library/Application\ Support/Developer/Shared/Xcode/Plug-ins/Alcatraz.xcplugin</span><br></pre></td></tr></table></figure>
+
 <p>Remove all packages installed via Alcatraz</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ rm -rf ~/Library/Application\ Support/Alcatraz/</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ rm -rf ~/Library/Application\ Support/Alcatraz/</span><br></pre></td></tr></table></figure>
 <p>插件的位置:<code>/Users/UserName/Library/Application Support/Developer/Shared/Xcode</code></p>
 <h3 id="快捷键"><a href="#快捷键" class="headerlink" title="快捷键"></a>快捷键</h3><hr>
 <table>
 <thead>
 <tr>
-<th style="text-align:center">快捷键</th>
-<th style="text-align:center">功能</th>
+<th align="center">快捷键</th>
+<th align="center">功能</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center">command + shift + k</td>
-<td style="text-align:center">清除Xcode编译文件</td>
+<tbody><tr>
+<td align="center">command + shift + k</td>
+<td align="center">清除Xcode编译文件</td>
 </tr>
 <tr>
-<td style="text-align:center">command + r</td>
-<td style="text-align:center">运行项目</td>
+<td align="center">command + r</td>
+<td align="center">运行项目</td>
 </tr>
 <tr>
-<td style="text-align:center">command + .</td>
-<td style="text-align:center">停止运行的项目</td>
+<td align="center">command + .</td>
+<td align="center">停止运行的项目</td>
 </tr>
 <tr>
-<td style="text-align:center">command + ,</td>
-<td style="text-align:center">调出运行环境配置</td>
+<td align="center">command + ,</td>
+<td align="center">调出运行环境配置</td>
 </tr>
 <tr>
-<td style="text-align:center">alt(option) + 光标上下滑动</td>
-<td style="text-align:center">可选中竖行</td>
+<td align="center">alt(option) + 光标上下滑动</td>
+<td align="center">可选中竖行</td>
 </tr>
-</tbody>
-</table>
+</tbody></table>
 <h3 id="查找和替换"><a href="#查找和替换" class="headerlink" title="查找和替换"></a>查找和替换</h3><hr>
 <p>这里介绍一下使用正则表达式查找和替换方法</p>
-<center><img src="/images/xcode/xcode-regular-find-replace.png" width="50%" height="50%" alt="正则表达式例子"></center>
+<center><img src="/images/xcode/xcode-regular-find-replace.png" width="50%" height="50%" alt="正则表达式例子"/></center>
 
-<p>.<em> 可以匹配任意字符串，要想保留匹配的字串，可以使用 `(.</em>)<code>、</code>$1<code>, 一个</code>(.*)<code>对应一个</code>$1` 符号。</p>
+<p>.* 可以匹配任意字符串，要想保留匹配的字串，可以使用 <code>(.*)</code>、<code>$1</code>, 一个 <code>(.*)</code> 对应一个 <code>$1</code> 符号。</p>
   
 	</div>
 		<footer class="article-footer clearfix">
@@ -171,7 +175,7 @@
 
 <div class="article-categories">
   <span></span>
-  <a class="article-category-link" href="/categories/开发工具/">开发工具</a>
+  <a class="article-category-link" href="/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/">开发工具</a>
 </div>
 
 
@@ -184,7 +188,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2015/07/12/about-xcode/" data-title="Xcode 开发工具使用相关技巧 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2015/07/12/about-xcode/" data-title="Xcode 开发工具使用相关技巧 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -225,7 +229,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#前言"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#ATS"><span class="toc-number">2.</span> <span class="toc-text">ATS</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#自定义-NSlog"><span class="toc-number">3.</span> <span class="toc-text">自定义 NSlog</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#设置全局文件"><span class="toc-number">4.</span> <span class="toc-text">设置全局文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#清除运行缓存"><span class="toc-number">5.</span> <span class="toc-text">清除运行缓存</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#插件管理工具"><span class="toc-number">6.</span> <span class="toc-text">插件管理工具</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#快捷键"><span class="toc-number">7.</span> <span class="toc-text">快捷键</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#查找和替换"><span class="toc-number">8.</span> <span class="toc-text">查找和替换</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%89%8D%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">前言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#ATS"><span class="toc-number">2.</span> <span class="toc-text">ATS</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%87%AA%E5%AE%9A%E4%B9%89-NSlog"><span class="toc-number">3.</span> <span class="toc-text">自定义 NSlog</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AE%BE%E7%BD%AE%E5%85%A8%E5%B1%80%E6%96%87%E4%BB%B6"><span class="toc-number">4.</span> <span class="toc-text">设置全局文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%B8%85%E9%99%A4%E8%BF%90%E8%A1%8C%E7%BC%93%E5%AD%98"><span class="toc-number">5.</span> <span class="toc-text">清除运行缓存</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8F%92%E4%BB%B6%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7"><span class="toc-number">6.</span> <span class="toc-text">插件管理工具</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BF%AB%E6%8D%B7%E9%94%AE"><span class="toc-number">7.</span> <span class="toc-text">快捷键</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E6%89%BE%E5%92%8C%E6%9B%BF%E6%8D%A2"><span class="toc-number">8.</span> <span class="toc-text">查找和替换</span></a></li></ol>
  
   </div>
 
@@ -299,7 +303,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -346,7 +350,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -490,16 +494,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

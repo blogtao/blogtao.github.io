@@ -12,18 +12,18 @@
     
 
     
-    <meta name="description" content="引言 逆向分析软件，就是为了更好的开发软件，借他人之长，补己之短。 dumpdecrypted dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下的 tmp 目录，并输出二进制结果。 在电脑端进行编译，获取 dumpdecrypted.dylib12$ cd dumpdecrypted  // cd 到 dumpdecrypted 目录下$ make  //(建议不要修">
-<meta name="keywords" content="iOS Security">
+    <meta name="description" content="引言 逆向分析软件，就是为了更好的开发软件，借他人之长，补己之短。 dumpdecrypted dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下的 tmp 目录，并输出二进制结果。 在电脑端进行编译，获取 dumpdecrypted.dylib  12$ cd dumpdecrypted  &#x2F;&#x2F; cd 到 dumpdecrypted 目录下$ make  &#x2F;&#x2F;(建议不">
 <meta property="og:type" content="article">
 <meta property="og:title" content="iOS 逆向工程入门篇">
 <meta property="og:url" content="https://blog.imsoeasy.com/2015/12/25/ios-security-tools/index.html">
 <meta property="og:site_name" content="郭工笔记">
-<meta property="og:description" content="引言 逆向分析软件，就是为了更好的开发软件，借他人之长，补己之短。 dumpdecrypted dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下的 tmp 目录，并输出二进制结果。 在电脑端进行编译，获取 dumpdecrypted.dylib12$ cd dumpdecrypted  // cd 到 dumpdecrypted 目录下$ make  //(建议不要修">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2017-03-20T15:32:00.000Z">
+<meta property="og:description" content="引言 逆向分析软件，就是为了更好的开发软件，借他人之长，补己之短。 dumpdecrypted dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下的 tmp 目录，并输出二进制结果。 在电脑端进行编译，获取 dumpdecrypted.dylib  12$ cd dumpdecrypted  &#x2F;&#x2F; cd 到 dumpdecrypted 目录下$ make  &#x2F;&#x2F;(建议不">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2015-12-25T15:45:40.000Z">
+<meta property="article:modified_time" content="2017-03-20T15:32:00.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="iOS Security">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="iOS 逆向工程入门篇">
-<meta name="twitter:description" content="引言 逆向分析软件，就是为了更好的开发软件，借他人之长，补己之短。 dumpdecrypted dumpdecrypted：用于解密二进制文件，将当前应用 .app 应用包下的 tmp 目录，并输出二进制结果。 在电脑端进行编译，获取 dumpdecrypted.dylib12$ cd dumpdecrypted  // cd 到 dumpdecrypted 目录下$ make  //(建议不要修">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,32 +97,42 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#dumpdecrypted"><span class="toc-number">2.</span> <span class="toc-text">dumpdecrypted</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Cycript"><span class="toc-number">3.</span> <span class="toc-text">Cycript</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#class-dump"><span class="toc-number">4.</span> <span class="toc-text">class-dump</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Hopper"><span class="toc-number">5.</span> <span class="toc-text">Hopper</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FAQ"><span class="toc-number">6.</span> <span class="toc-text">FAQ</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Cycript-1"><span class="toc-number">6.1.</span> <span class="toc-text">Cycript</span></a></li></ol></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#dumpdecrypted"><span class="toc-number">2.</span> <span class="toc-text">dumpdecrypted</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Cycript"><span class="toc-number">3.</span> <span class="toc-text">Cycript</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#class-dump"><span class="toc-number">4.</span> <span class="toc-text">class-dump</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Hopper"><span class="toc-number">5.</span> <span class="toc-text">Hopper</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FAQ"><span class="toc-number">6.</span> <span class="toc-text">FAQ</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Cycript-1"><span class="toc-number">6.1.</span> <span class="toc-text">Cycript</span></a></li></ol></li></ol>
 		
 		</div>
 		
 		<h3 id="引言"><a href="#引言" class="headerlink" title="引言"></a>引言</h3><hr>
 <p>逆向分析软件，就是为了更好的开发软件，借他人之长，补己之短。</p>
 <h3 id="dumpdecrypted"><a href="#dumpdecrypted" class="headerlink" title="dumpdecrypted"></a>dumpdecrypted</h3><hr>
-<p><a href="https://github.com/stefanesser/dumpdecrypted" target="_blank" rel="noopener">dumpdecrypted</a>：用于解密二进制文件，将当前应用 .app 应用包下的 tmp 目录，并输出二进制结果。 在电脑端进行编译，获取 <code>dumpdecrypted.dylib</code><br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ cd dumpdecrypted  // cd 到 dumpdecrypted 目录下</span><br><span class="line">$ make  //(建议不要修改参数， Xcode 与 iOS 系统保持一致?)</span><br></pre></td></tr></table></figure></p>
-<p>注：如果你的手机系统也是 iOS 9.3.3 ，我这正好有一份与之相对应 <a href="https://pan.baidu.com/s/1jI3FNls" target="_blank" rel="noopener">dumpdecrypted.dylib</a> 文件。(提取码: 3gtx)</p>
+<p><a target="_blank" rel="noopener" href="https://github.com/stefanesser/dumpdecrypted">dumpdecrypted</a>：用于解密二进制文件，将当前应用 .app 应用包下的 tmp 目录，并输出二进制结果。 在电脑端进行编译，获取 <code>dumpdecrypted.dylib </code></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ cd dumpdecrypted  // cd 到 dumpdecrypted 目录下</span><br><span class="line">$ make  //(建议不要修改参数， Xcode 与 iOS 系统保持一致?)</span><br></pre></td></tr></table></figure>
+<p>注：如果你的手机系统也是 iOS 9.3.3 ，我这正好有一份与之相对应 <a target="_blank" rel="noopener" href="https://pan.baidu.com/s/1jI3FNls">dumpdecrypted.dylib</a> 文件。(提取码: 3gtx)</p>
 <h3 id="Cycript"><a href="#Cycript" class="headerlink" title="Cycript"></a>Cycript</h3><hr>
-<p><a href="http://www.cycript.org/" target="_blank" rel="noopener">Cycript</a> 可以从运行状态下的可执行文件中提取一些有价值的信息，使用 Cycript 与正在运行的程序可以交互，可与 <a href="https://github.com/limneos/weak_classdump" target="_blank" rel="noopener">weak_classdump.cy</a> 结合使用，它的功能类似下面讲的 class-dump 。<br>下面使用 Cycript 获取应用的 Documents 路径，将 dumpdecrypted.dylib 导入其中。<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ssh root@IP // 通过 ssh 连接到手机上</span><br></pre></td></tr></table></figure></p>
-<p>运行 <code>ps -e</code> 命令，获取正在运行的应用的进程<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ ps -e  </span><br><span class="line"> 1960 ?? 0:04.58 /var/containers/Bundle/Application/A7E477AA-A1B1-4A8C-890A-9114A2956C50/SportTarget.app/SportTarget</span><br></pre></td></tr></table></figure></p>
-<p>借助 Cycript 找到 App 的 Documents (注：control + d 退出 Cycript 命令行)<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">cycript -p 进程号(进程名) // 1960(SportTarget)</span><br><span class="line">cy#[[NSFileManager defaultManager] URLsForDirectory:NSDocumentDirectory inDomains:NSUserDomainMask][0]</span><br><span class="line">#&quot;file:///var/mobile/Containers/Data/Application/B3EBD03F-E9E0-4619-B843-7AA1BB1F1E54/Documents/&quot;</span><br></pre></td></tr></table></figure></p>
-<p>将 dumpdecrypted.dylib 拷贝到手机中；cd 到存储 dumpdecrypted.dylib 文件目录下，将 dumpdecrypted.dylib 文件拷贝到 App 刚刚得到的 App 的 Documents 下<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ scp dumpdecrypted.dylib root@192.168.0.101:/var/mobile/Containers/Data/Application/B3EBD03F-E9E0-4619-B843-7AA1BB1F1E54/Documents/</span><br><span class="line">root@192.168.0.101&apos;s password:</span><br></pre></td></tr></table></figure></p>
-<p>在手机终端 cd 到刚刚得到的 Documents 目录，执行下面命令，可以获得 <code>*.decrypted</code> 文件。<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">Ggs-iPhone:/var/mobile/Containers/Data/Application/B3EBD03F-E9E0-4619-B843-7AA1BB1F1E54/Documents root# `DYLD_INSERT_LIBRARIES=dumpdecrypted.dylib /var/containers/Bundle/Application/A7E477AA-A1B1-4A8C-890A-9114A2956C50/SportTarget.app/SportTarget`</span><br></pre></td></tr></table></figure></p>
-<p>将获得 <code>SportTarget.decrypted</code> 文件导出，在电脑端执行<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ scp root@192.168.0.101:/var/mobile/Documents/SportTarget.decrypted ~/Documents/safe/dumpdecrypted  //scp -r  可以拷贝文件夹</span><br></pre></td></tr></table></figure></p>
+<p><a target="_blank" rel="noopener" href="http://www.cycript.org/">Cycript</a> 可以从运行状态下的可执行文件中提取一些有价值的信息，使用 Cycript 与正在运行的程序可以交互，可与 <a target="_blank" rel="noopener" href="https://github.com/limneos/weak_classdump">weak_classdump.cy</a> 结合使用，它的功能类似下面讲的 class-dump 。<br>下面使用 Cycript 获取应用的 Documents 路径，将 dumpdecrypted.dylib 导入其中。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ssh root@IP // 通过 ssh 连接到手机上</span><br></pre></td></tr></table></figure>
+<p>运行 <code>ps -e</code> 命令，获取正在运行的应用的进程</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ ps -e  </span><br><span class="line"> 1960 ?? 0:04.58 /var/containers/Bundle/Application/A7E477AA-A1B1-4A8C-890A-9114A2956C50/SportTarget.app/SportTarget</span><br></pre></td></tr></table></figure>
+<p>借助 Cycript 找到 App 的 Documents (注：control + d 退出 Cycript 命令行)</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">cycript -p 进程号(进程名) // 1960(SportTarget)</span><br><span class="line">cy#[[NSFileManager defaultManager] URLsForDirectory:NSDocumentDirectory inDomains:NSUserDomainMask][0]</span><br><span class="line">#&quot;file:///var/mobile/Containers/Data/Application/B3EBD03F-E9E0-4619-B843-7AA1BB1F1E54/Documents/&quot;</span><br></pre></td></tr></table></figure>
+<p>将 dumpdecrypted.dylib 拷贝到手机中；cd 到存储 dumpdecrypted.dylib 文件目录下，将 dumpdecrypted.dylib 文件拷贝到 App 刚刚得到的 App 的 Documents 下</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ scp dumpdecrypted.dylib root@192.168.0.101:/var/mobile/Containers/Data/Application/B3EBD03F-E9E0-4619-B843-7AA1BB1F1E54/Documents/</span><br><span class="line">root@192.168.0.101&#x27;s password:</span><br></pre></td></tr></table></figure>
+<p>在手机终端 cd 到刚刚得到的 Documents 目录，执行下面命令，可以获得 <code>*.decrypted</code> 文件。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">Ggs-iPhone:/var/mobile/Containers/Data/Application/B3EBD03F-E9E0-4619-B843-7AA1BB1F1E54/Documents root# `DYLD_INSERT_LIBRARIES=dumpdecrypted.dylib /var/containers/Bundle/Application/A7E477AA-A1B1-4A8C-890A-9114A2956C50/SportTarget.app/SportTarget`</span><br></pre></td></tr></table></figure>
+<p>将获得 <code>SportTarget.decrypted</code> 文件导出，在电脑端执行 </p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ scp root@192.168.0.101:/var/mobile/Documents/SportTarget.decrypted ~/Documents/safe/dumpdecrypted  //scp -r  可以拷贝文件夹</span><br></pre></td></tr></table></figure>
+
 <h3 id="class-dump"><a href="#class-dump" class="headerlink" title="class-dump"></a>class-dump</h3><hr>
-<p>分析类的定义、查看汇编指令和二进制构建的其他内容，可以使用 class-dump 处理任何未加密的 iOS 二进制文件。例如处理上面得到解密的 SportTarget.decrypted 文件<br><a href="https://github.com/nygard/class-dump" target="_blank" rel="noopener">class-dump</a>：常用于提取 Objective-C 2.0 版本二进制文件中的类信息，输出结果相当于二进制文件的头文件。</p>
+<p>分析类的定义、查看汇编指令和二进制构建的其他内容，可以使用 class-dump 处理任何未加密的 iOS 二进制文件。例如处理上面得到解密的 SportTarget.decrypted 文件<br><a target="_blank" rel="noopener" href="https://github.com/nygard/class-dump">class-dump</a>：常用于提取 Objective-C 2.0 版本二进制文件中的类信息，输出结果相当于二进制文件的头文件。</p>
 <h3 id="Hopper"><a href="#Hopper" class="headerlink" title="Hopper"></a>Hopper</h3><hr>
-<p>在没有源代码文件的情况下，可以通过反编译软件查看应用程序的实现逻辑。类似反编译软件有 <a href="https://www.hex-rays.com/products/ida/" target="_blank" rel="noopener">IDA Pro</a>、<a href="https://www.hopperapp.com/" target="_blank" rel="noopener">Hopper</a>，由于 IDA Pro 价格昂贵，推荐使用 Hopper 软件进行查看。打开 SportTarget.decrypted 文件可以查看相关信息。</p>
+<p>在没有源代码文件的情况下，可以通过反编译软件查看应用程序的实现逻辑。类似反编译软件有 <a target="_blank" rel="noopener" href="https://www.hex-rays.com/products/ida/">IDA Pro</a>、<a target="_blank" rel="noopener" href="https://www.hopperapp.com/">Hopper</a>，由于 IDA Pro 价格昂贵，推荐使用 Hopper 软件进行查看。打开 SportTarget.decrypted 文件可以查看相关信息。</p>
 <h3 id="FAQ"><a href="#FAQ" class="headerlink" title="FAQ"></a>FAQ</h3><hr>
 <h4 id="Cycript-1"><a href="#Cycript-1" class="headerlink" title="Cycript"></a>Cycript</h4><hr>
-<p>0、提示 -sh: cycript: command not found ，需要在手机端进行安装 Cycript 命令工具<br>1、运行 DYLD_INSERT_LIBRARIES=dumpdecrypted.dylib + 进程名，报 Killed: 9 错误。以下<a href="https://github.com/stefanesser/dumpdecrypted/issues/19" target="_blank" rel="noopener">解决方法</a>：<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">$ scp dumpdecrypted.dylib root@192.168.0.101:/usr/lib   //将 *.dylib 文件复制到 /usr/lib 目录下</span><br><span class="line"># su mobile  //在手机端切换 mobile 用户</span><br><span class="line"># cd /var/mobile/Documents  //cd 到 mobile 用户的 Documents 目录下</span><br><span class="line">// 在此目录下运行下面命令，得到 *.decrypted</span><br><span class="line"># DYLD_INSERT_LIBRARIES=/usr/lib/dumpdecrypted.dylib /var/containers/Bundle/Application/A7E477AA-A1B1-4A8C-890A-9114A2956C50/SportTarget.app/SportTarget</span><br></pre></td></tr></table></figure></p>
+<p>0、提示 -sh: cycript: command not found ，需要在手机端进行安装 Cycript 命令工具<br>1、运行 DYLD_INSERT_LIBRARIES&#x3D;dumpdecrypted.dylib + 进程名，报 Killed: 9 错误。以下<a target="_blank" rel="noopener" href="https://github.com/stefanesser/dumpdecrypted/issues/19">解决方法</a>：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">$ scp dumpdecrypted.dylib root@192.168.0.101:/usr/lib   //将 *.dylib 文件复制到 /usr/lib 目录下</span><br><span class="line"># su mobile  //在手机端切换 mobile 用户</span><br><span class="line"># cd /var/mobile/Documents  //cd 到 mobile 用户的 Documents 目录下</span><br><span class="line">// 在此目录下运行下面命令，得到 *.decrypted</span><br><span class="line"># DYLD_INSERT_LIBRARIES=/usr/lib/dumpdecrypted.dylib /var/containers/Bundle/Application/A7E477AA-A1B1-4A8C-890A-9114A2956C50/SportTarget.app/SportTarget</span><br></pre></td></tr></table></figure>
+
 <p>参考资料</p>
 <hr>
-<p>1、<a href="http://wufawei.com/" target="_blank" rel="noopener">http://wufawei.com/</a><br>2、<a href="http://www.ios-wiki.com/" target="_blank" rel="noopener">iOS wiki</a></p>
+<p>1、<a target="_blank" rel="noopener" href="http://wufawei.com/">http://wufawei.com/</a><br>2、<a target="_blank" rel="noopener" href="http://www.ios-wiki.com/">iOS wiki</a></p>
   
 	</div>
 		<footer class="article-footer clearfix">
@@ -141,7 +153,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2015/12/25/ios-security-tools/" data-title="iOS 逆向工程入门篇 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2015/12/25/ios-security-tools/" data-title="iOS 逆向工程入门篇 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -182,7 +194,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#dumpdecrypted"><span class="toc-number">2.</span> <span class="toc-text">dumpdecrypted</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Cycript"><span class="toc-number">3.</span> <span class="toc-text">Cycript</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#class-dump"><span class="toc-number">4.</span> <span class="toc-text">class-dump</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Hopper"><span class="toc-number">5.</span> <span class="toc-text">Hopper</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FAQ"><span class="toc-number">6.</span> <span class="toc-text">FAQ</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Cycript-1"><span class="toc-number">6.1.</span> <span class="toc-text">Cycript</span></a></li></ol></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#dumpdecrypted"><span class="toc-number">2.</span> <span class="toc-text">dumpdecrypted</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Cycript"><span class="toc-number">3.</span> <span class="toc-text">Cycript</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#class-dump"><span class="toc-number">4.</span> <span class="toc-text">class-dump</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Hopper"><span class="toc-number">5.</span> <span class="toc-text">Hopper</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FAQ"><span class="toc-number">6.</span> <span class="toc-text">FAQ</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Cycript-1"><span class="toc-number">6.1.</span> <span class="toc-text">Cycript</span></a></li></ol></li></ol>
  
   </div>
 
@@ -256,7 +268,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -303,7 +315,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -447,16 +459,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

@@ -12,18 +12,18 @@
     
 
     
-    <meta name="description" content="更新 epel如果系统中安装的是 epel7, 则使用12$ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm  //下载最新 epel7 安装包$ rpm -Uvh epel-release*rpm // 升级安装 epel-release 软件包 若系统中为 epel6 ，则需要对 epel6">
-<meta name="keywords" content="linux">
+    <meta name="description" content="更新 epel如果系统中安装的是 epel7, 则使用 12$ wget https:&#x2F;&#x2F;dl.fedoraproject.org&#x2F;pub&#x2F;epel&#x2F;epel-release-latest-7.noarch.rpm  &#x2F;&#x2F;下载最新 epel7 安装包$ rpm -Uvh epel-release*rpm &#x2F;&#x2F; 升级安装 epel-release 软件包 若系统中为 epel6 ，则需要对 epel">
 <meta property="og:type" content="article">
 <meta property="og:title" content="类 UNIX（Linux or Centos）基本操作">
 <meta property="og:url" content="https://blog.imsoeasy.com/2014/08/15/about-linux/index.html">
 <meta property="og:site_name" content="郭工笔记">
-<meta property="og:description" content="更新 epel如果系统中安装的是 epel7, 则使用12$ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm  //下载最新 epel7 安装包$ rpm -Uvh epel-release*rpm // 升级安装 epel-release 软件包 若系统中为 epel6 ，则需要对 epel6">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2019-01-12T13:57:58.000Z">
+<meta property="og:description" content="更新 epel如果系统中安装的是 epel7, 则使用 12$ wget https:&#x2F;&#x2F;dl.fedoraproject.org&#x2F;pub&#x2F;epel&#x2F;epel-release-latest-7.noarch.rpm  &#x2F;&#x2F;下载最新 epel7 安装包$ rpm -Uvh epel-release*rpm &#x2F;&#x2F; 升级安装 epel-release 软件包 若系统中为 epel6 ，则需要对 epel">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2014-08-15T15:11:40.000Z">
+<meta property="article:modified_time" content="2019-01-12T13:57:58.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="linux">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="类 UNIX（Linux or Centos）基本操作">
-<meta name="twitter:description" content="更新 epel如果系统中安装的是 epel7, 则使用12$ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm  //下载最新 epel7 安装包$ rpm -Uvh epel-release*rpm // 升级安装 epel-release 软件包 若系统中为 epel6 ，则需要对 epel6">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,47 +97,69 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#更新-epel"><span class="toc-number">1.</span> <span class="toc-text">更新 epel</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#查看架构"><span class="toc-number">2.</span> <span class="toc-text">查看架构</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#解压"><span class="toc-number">3.</span> <span class="toc-text">解压</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#查看命令"><span class="toc-number">4.</span> <span class="toc-text">查看命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FTP-命令"><span class="toc-number">5.</span> <span class="toc-text">FTP 命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#sftp"><span class="toc-number">6.</span> <span class="toc-text">sftp</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#定时启动"><span class="toc-number">7.</span> <span class="toc-text">定时启动</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">8.</span> <span class="toc-text">文档信息</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9B%B4%E6%96%B0-epel"><span class="toc-number">1.</span> <span class="toc-text">更新 epel</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8B%E6%9E%B6%E6%9E%84"><span class="toc-number">2.</span> <span class="toc-text">查看架构</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E5%8E%8B"><span class="toc-number">3.</span> <span class="toc-text">解压</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8B%E5%91%BD%E4%BB%A4"><span class="toc-number">4.</span> <span class="toc-text">查看命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FTP-%E5%91%BD%E4%BB%A4"><span class="toc-number">5.</span> <span class="toc-text">FTP 命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#sftp"><span class="toc-number">6.</span> <span class="toc-text">sftp</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%9A%E6%97%B6%E5%90%AF%E5%8A%A8"><span class="toc-number">7.</span> <span class="toc-text">定时启动</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">8.</span> <span class="toc-text">文档信息</span></a></li></ol>
 		
 		</div>
 		
-		<h3 id="更新-epel"><a href="#更新-epel" class="headerlink" title="更新 epel"></a>更新 epel</h3><p>如果系统中安装的是 epel7, 则使用<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm  //下载最新 epel7 安装包</span><br><span class="line">$ rpm -Uvh epel-release*rpm // 升级安装 epel-release 软件包</span><br></pre></td></tr></table></figure></p>
-<p>若系统中为 epel6 ，则需要对 epel6 进行升级安装:<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm</span><br><span class="line">$ rpm -Uvh epel-release*rpm</span><br></pre></td></tr></table></figure></p>
-<p><a href="https://pkgs.org/download/epel-release" target="_blank" rel="noopener">Epel-release Download for Linux (rpm, noarch)</a><br><a href="https://fedoraproject.org/wiki/EPEL" target="_blank" rel="noopener">EPEL</a></p>
-<h3 id="查看架构"><a href="#查看架构" class="headerlink" title="查看架构"></a>查看架构</h3><p>查看 Linux 架构<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ uname -a</span><br></pre></td></tr></table></figure></p>
-<h3 id="解压"><a href="#解压" class="headerlink" title="解压"></a>解压</h3><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ tar -xvzf fileName.tgz</span><br><span class="line">$ upzip fileName.zip</span><br><span class="line">$ zip FileName.zip fileDirName</span><br></pre></td></tr></table></figure>
-<h3 id="查看命令"><a href="#查看命令" class="headerlink" title="查看命令"></a>查看命令</h3><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ cat hitao.m //显示全部内容</span><br><span class="line">$ more hitao.m //分页查看内容</span><br></pre></td></tr></table></figure>
+		<h3 id="更新-epel"><a href="#更新-epel" class="headerlink" title="更新 epel"></a>更新 epel</h3><p>如果系统中安装的是 epel7, 则使用</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm  //下载最新 epel7 安装包</span><br><span class="line">$ rpm -Uvh epel-release*rpm // 升级安装 epel-release 软件包</span><br></pre></td></tr></table></figure>
+<p>若系统中为 epel6 ，则需要对 epel6 进行升级安装:</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm</span><br><span class="line">$ rpm -Uvh epel-release*rpm</span><br></pre></td></tr></table></figure>
+
+<p><a target="_blank" rel="noopener" href="https://pkgs.org/download/epel-release">Epel-release Download for Linux (rpm, noarch)</a><br><a target="_blank" rel="noopener" href="https://fedoraproject.org/wiki/EPEL">EPEL</a></p>
+<h3 id="查看架构"><a href="#查看架构" class="headerlink" title="查看架构"></a>查看架构</h3><p>查看 Linux 架构</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ uname -a</span><br></pre></td></tr></table></figure>
+
+<h3 id="解压"><a href="#解压" class="headerlink" title="解压"></a>解压</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ tar -xvzf fileName.tgz</span><br><span class="line">$ upzip fileName.zip</span><br><span class="line">$ zip FileName.zip fileDirName</span><br></pre></td></tr></table></figure>
+<h3 id="查看命令"><a href="#查看命令" class="headerlink" title="查看命令"></a>查看命令</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ cat hitao.m //显示全部内容</span><br><span class="line">$ more hitao.m //分页查看内容</span><br></pre></td></tr></table></figure>
+
+
 <h3 id="FTP-命令"><a href="#FTP-命令" class="headerlink" title="FTP 命令"></a>FTP 命令</h3><p>1、连接远程 FTP 服务器</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ftp 域名 或者 IP地址 // eg： ftp imsoeasy.com</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ftp 域名 或者 IP地址 // eg： ftp devhitao.com</span><br></pre></td></tr></table></figure>
 <p>接下来 FTP 服务器会询问你用户名和密码，输入用户名和密码即可</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">Name (imsoeasy.com:guohaitao):    //此处输入 FTP 账号 eg：xg@imsoeasy.com  </span><br><span class="line">331 User xg@imsoeasy.com OK. Password required</span><br><span class="line">Password:    //此处输入 FTP 密码</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">Name (devhitao.com:guohaitao):    //此处输入 FTP 账号 eg：xg@devhitao.com  </span><br><span class="line">331 User xg@devhitao.com OK. Password required</span><br><span class="line">Password:    //此处输入 FTP 密码</span><br></pre></td></tr></table></figure>
+
 <p>2、下载文件</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ ftp &gt; get  //单个文件</span><br><span class="line">or</span><br><span class="line">$ ftp &gt; mget  //多个文件</span><br></pre></td></tr></table></figure>
-<p>3、上传文件<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ ftp &gt; put  //单个文件</span><br><span class="line">or</span><br><span class="line">$ ftp &gt; mput  //多个文件</span><br></pre></td></tr></table></figure></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ ftp &gt; get  //单个文件</span><br><span class="line">or</span><br><span class="line">$ ftp &gt; mget  //多个文件</span><br></pre></td></tr></table></figure>
+
+<p>3、上传文件</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">$ ftp &gt; put  //单个文件</span><br><span class="line">or</span><br><span class="line">$ ftp &gt; mput  //多个文件</span><br></pre></td></tr></table></figure>
+
 <p>4、断开连接</p>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ftp&gt; bye</span><br></pre></td></tr></table></figure>
-<p>查看命令<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ftp &gt; ?</span><br></pre></td></tr></table></figure></p>
-<p>查看命令格式<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ ftp&gt; help mput</span><br><span class="line">mput       	send multiple files</span><br></pre></td></tr></table></figure></p>
-<p>查看本地路径<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">lcd //查看本地路径 pwd</span><br></pre></td></tr></table></figure></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ftp&gt; bye </span><br></pre></td></tr></table></figure>
+
+<p>查看命令</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ftp &gt; ?</span><br></pre></td></tr></table></figure>
+
+<p>查看命令格式</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">$ ftp&gt; help mput</span><br><span class="line">mput       	send multiple files</span><br></pre></td></tr></table></figure>
+
+<p>查看本地路径</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">lcd //查看本地路径 pwd</span><br></pre></td></tr></table></figure>
+
 <p>参考资料</p>
 <hr>
 <ul>
-<li><a href="http://www.cnblogs.com/weafer/archive/2011/06/13/2079509.html" target="_blank" rel="noopener">linux远程下载文件 的两种方法之 ftp命令和scp命令</a></li>
+<li><a target="_blank" rel="noopener" href="http://www.cnblogs.com/weafer/archive/2011/06/13/2079509.html">linux远程下载文件 的两种方法之 ftp命令和scp命令</a></li>
 </ul>
-<h3 id="sftp"><a href="#sftp" class="headerlink" title="sftp"></a>sftp</h3><p>vsftpd<br>Available commands:<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br></pre></td><td class="code"><pre><span class="line">bye                                Quit sftp</span><br><span class="line">cd path                            Change remote directory to &apos;path&apos;</span><br><span class="line">chgrp grp path                     Change group of file &apos;path&apos; to &apos;grp&apos;</span><br><span class="line">chmod mode path                    Change permissions of file &apos;path&apos; to &apos;mode&apos;</span><br><span class="line">chown own path                     Change owner of file &apos;path&apos; to &apos;own&apos;</span><br><span class="line">df [-hi] [path]                    Display statistics for current directory or</span><br><span class="line">                                   filesystem containing &apos;path&apos;</span><br><span class="line">exit                               Quit sftp</span><br><span class="line">get [-afPpRr] remote [local]       Download file</span><br><span class="line">reget [-fPpRr] remote [local]      Resume download file</span><br><span class="line">reput [-fPpRr] [local] remote      Resume upload file</span><br><span class="line">help                               Display this help text</span><br><span class="line">lcd path                           Change local directory to &apos;path&apos;</span><br><span class="line">lls [ls-options [path]]            Display local directory listing</span><br><span class="line">lmkdir path                        Create local directory</span><br><span class="line">ln [-s] oldpath newpath            Link remote file (-s for symlink)</span><br><span class="line">lpwd                               Print local working directory</span><br><span class="line">ls [-1afhlnrSt] [path]             Display remote directory listing</span><br><span class="line">lumask umask                       Set local umask to &apos;umask&apos;</span><br><span class="line">mkdir path                         Create remote directory</span><br><span class="line">progress                           Toggle display of progress meter</span><br><span class="line">put [-afPpRr] local [remote]       Upload file</span><br><span class="line">pwd                                Display remote working directory</span><br><span class="line">quit                               Quit sftp</span><br><span class="line">rename oldpath newpath             Rename remote file</span><br><span class="line">rm path                            Delete remote file</span><br><span class="line">rmdir path                         Remove remote directory</span><br><span class="line">symlink oldpath newpath            Symlink remote file</span><br><span class="line">version                            Show SFTP version</span><br><span class="line">!command                           Execute &apos;command&apos; in local shell</span><br><span class="line">!                                  Escape to local shell</span><br><span class="line">?                                  Synonym for help</span><br></pre></td></tr></table></figure></p>
+<h3 id="sftp"><a href="#sftp" class="headerlink" title="sftp"></a>sftp</h3><p>vsftpd<br>Available commands:</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br></pre></td><td class="code"><pre><span class="line">bye                                Quit sftp</span><br><span class="line">cd path                            Change remote directory to &#x27;path&#x27;</span><br><span class="line">chgrp grp path                     Change group of file &#x27;path&#x27; to &#x27;grp&#x27;</span><br><span class="line">chmod mode path                    Change permissions of file &#x27;path&#x27; to &#x27;mode&#x27;</span><br><span class="line">chown own path                     Change owner of file &#x27;path&#x27; to &#x27;own&#x27;</span><br><span class="line">df [-hi] [path]                    Display statistics for current directory or</span><br><span class="line">                                   filesystem containing &#x27;path&#x27;</span><br><span class="line">exit                               Quit sftp</span><br><span class="line">get [-afPpRr] remote [local]       Download file</span><br><span class="line">reget [-fPpRr] remote [local]      Resume download file</span><br><span class="line">reput [-fPpRr] [local] remote      Resume upload file</span><br><span class="line">help                               Display this help text</span><br><span class="line">lcd path                           Change local directory to &#x27;path&#x27;</span><br><span class="line">lls [ls-options [path]]            Display local directory listing</span><br><span class="line">lmkdir path                        Create local directory</span><br><span class="line">ln [-s] oldpath newpath            Link remote file (-s for symlink)</span><br><span class="line">lpwd                               Print local working directory</span><br><span class="line">ls [-1afhlnrSt] [path]             Display remote directory listing</span><br><span class="line">lumask umask                       Set local umask to &#x27;umask&#x27;</span><br><span class="line">mkdir path                         Create remote directory</span><br><span class="line">progress                           Toggle display of progress meter</span><br><span class="line">put [-afPpRr] local [remote]       Upload file</span><br><span class="line">pwd                                Display remote working directory</span><br><span class="line">quit                               Quit sftp</span><br><span class="line">rename oldpath newpath             Rename remote file</span><br><span class="line">rm path                            Delete remote file</span><br><span class="line">rmdir path                         Remove remote directory</span><br><span class="line">symlink oldpath newpath            Symlink remote file</span><br><span class="line">version                            Show SFTP version</span><br><span class="line">!command                           Execute &#x27;command&#x27; in local shell</span><br><span class="line">!                                  Escape to local shell</span><br><span class="line">?                                  Synonym for help</span><br></pre></td></tr></table></figure>
+
 <ul>
-<li><a href="https://www.kancloud.cn/chandler/bc-linux/52710" target="_blank" rel="noopener">CentOS下的FTP设置</a></li>
-<li><a href="https://www.digitalocean.com/community/tutorials/how-to-use-sftp-to-securely-transfer-files-with-a-remote-server" target="_blank" rel="noopener">How To Use SFTP to Securely Transfer Files with a Remote Server</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.kancloud.cn/chandler/bc-linux/52710">CentOS下的FTP设置</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.digitalocean.com/community/tutorials/how-to-use-sftp-to-securely-transfer-files-with-a-remote-server">How To Use SFTP to Securely Transfer Files with a Remote Server</a></li>
 </ul>
 <h3 id="定时启动"><a href="#定时启动" class="headerlink" title="定时启动"></a>定时启动</h3><hr>
-<p>crontab 工具<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">分钟(0-59) 小时(0-23) 天(1-31) 月份(1-12) 工作日(0-6) 命令(cmd)</span><br></pre></td></tr></table></figure></p>
+<p>crontab 工具</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">分钟(0-59) 小时(0-23) 天(1-31) 月份(1-12) 工作日(0-6) 命令(cmd)</span><br></pre></td></tr></table></figure>
 <p>编辑添加 crontab -e<br>查看 crontab -l</p>
 <p>or</p>
-<p>编辑 crontab，最后添加一个执行命令，eg: <code>30 04 * * * root reboot</code>。<br><figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ sudo vi /etc/crontab</span><br></pre></td></tr></table></figure></p>
-<p>注：root /sbin/reboot</p>
+<p>编辑 crontab，最后添加一个执行命令，eg: <code>30 04 * * * root reboot</code>。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ sudo vi /etc/crontab</span><br></pre></td></tr></table></figure>
+<p>注：root &#x2F;sbin&#x2F;reboot</p>
 <h3 id="文档信息"><a href="#文档信息" class="headerlink" title="文档信息"></a>文档信息</h3><hr>
 <ul>
-<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="noopener" href="http://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY-NC-ND 4.0</a> )</li>
+<li>版权声明：自由转载-保持署名-非商用-非衍生 ( <a rel="license noopener" target="_blank" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> )</li>
 </ul>
   
 	</div>
@@ -157,7 +181,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2014/08/15/about-linux/" data-title="类 UNIX（Linux or Centos）基本操作 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2014/08/15/about-linux/" data-title="类 UNIX（Linux or Centos）基本操作 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -198,7 +222,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#更新-epel"><span class="toc-number">1.</span> <span class="toc-text">更新 epel</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#查看架构"><span class="toc-number">2.</span> <span class="toc-text">查看架构</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#解压"><span class="toc-number">3.</span> <span class="toc-text">解压</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#查看命令"><span class="toc-number">4.</span> <span class="toc-text">查看命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FTP-命令"><span class="toc-number">5.</span> <span class="toc-text">FTP 命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#sftp"><span class="toc-number">6.</span> <span class="toc-text">sftp</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#定时启动"><span class="toc-number">7.</span> <span class="toc-text">定时启动</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#文档信息"><span class="toc-number">8.</span> <span class="toc-text">文档信息</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9B%B4%E6%96%B0-epel"><span class="toc-number">1.</span> <span class="toc-text">更新 epel</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8B%E6%9E%B6%E6%9E%84"><span class="toc-number">2.</span> <span class="toc-text">查看架构</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A7%A3%E5%8E%8B"><span class="toc-number">3.</span> <span class="toc-text">解压</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9F%A5%E7%9C%8B%E5%91%BD%E4%BB%A4"><span class="toc-number">4.</span> <span class="toc-text">查看命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#FTP-%E5%91%BD%E4%BB%A4"><span class="toc-number">5.</span> <span class="toc-text">FTP 命令</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#sftp"><span class="toc-number">6.</span> <span class="toc-text">sftp</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%9A%E6%97%B6%E5%90%AF%E5%8A%A8"><span class="toc-number">7.</span> <span class="toc-text">定时启动</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%96%87%E6%A1%A3%E4%BF%A1%E6%81%AF"><span class="toc-number">8.</span> <span class="toc-text">文档信息</span></a></li></ol>
  
   </div>
 
@@ -272,7 +296,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -319,7 +343,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -463,16 +487,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

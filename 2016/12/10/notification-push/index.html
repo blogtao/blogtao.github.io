@@ -12,20 +12,18 @@
     
 
     
-    <meta name="description" content="通知 通知有助于便于粘粘用户，让用户实时了解动态内容。 推送 目前推送的第三方有很多，比如极光、个推等其他第三方推送，下面我们拿极光推送进行举例说明； 极光推送  APNs 通知  JPush 代理开发者的应用（需要开发者提供的应用证书）,想苹果 APNs 服务器推送，再由 APNs Server 推送到 iOS 设备上进行展示相关样式的信息，开发者也可以根据 Apple 提供的接口自行开发。同时">
-<meta name="keywords" content="APNs">
+    <meta name="description" content="通知 通知有助于便于粘粘用户，让用户实时了解动态内容。 推送 目前推送的第三方有很多，比如极光、个推等其他第三方推送，下面我们拿极光推送进行举例说明； 极光推送 ![jpush_ios](&#x2F;images&#x2F;push-notification&#x2F;jpush_ios.png) ##### APNs 通知 *** &gt; JPush 代理开发者的应用（需要开发者提供的应用证书）,想苹果 APNs 服务器推送，再">
 <meta property="og:type" content="article">
 <meta property="og:title" content="通知（Notification）和推送（Push）">
 <meta property="og:url" content="https://blog.imsoeasy.com/2016/12/10/notification-push/index.html">
 <meta property="og:site_name" content="郭工笔记">
-<meta property="og:description" content="通知 通知有助于便于粘粘用户，让用户实时了解动态内容。 推送 目前推送的第三方有很多，比如极光、个推等其他第三方推送，下面我们拿极光推送进行举例说明； 极光推送  APNs 通知  JPush 代理开发者的应用（需要开发者提供的应用证书）,想苹果 APNs 服务器推送，再由 APNs Server 推送到 iOS 设备上进行展示相关样式的信息，开发者也可以根据 Apple 提供的接口自行开发。同时">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:image" content="https://blog.imsoeasy.com/images/push-notification/jpush_ios.png">
-<meta property="og:updated_time" content="2018-09-09T09:53:01.000Z">
+<meta property="og:description" content="通知 通知有助于便于粘粘用户，让用户实时了解动态内容。 推送 目前推送的第三方有很多，比如极光、个推等其他第三方推送，下面我们拿极光推送进行举例说明； 极光推送 ![jpush_ios](&#x2F;images&#x2F;push-notification&#x2F;jpush_ios.png) ##### APNs 通知 *** &gt; JPush 代理开发者的应用（需要开发者提供的应用证书）,想苹果 APNs 服务器推送，再">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2016-12-10T11:25:05.000Z">
+<meta property="article:modified_time" content="2018-09-09T09:53:01.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="APNs">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="通知（Notification）和推送（Push）">
-<meta name="twitter:description" content="通知 通知有助于便于粘粘用户，让用户实时了解动态内容。 推送 目前推送的第三方有很多，比如极光、个推等其他第三方推送，下面我们拿极光推送进行举例说明； 极光推送  APNs 通知  JPush 代理开发者的应用（需要开发者提供的应用证书）,想苹果 APNs 服务器推送，再由 APNs Server 推送到 iOS 设备上进行展示相关样式的信息，开发者也可以根据 Apple 提供的接口自行开发。同时">
-<meta name="twitter:image" content="https://blog.imsoeasy.com/images/push-notification/jpush_ios.png">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -34,7 +32,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -43,7 +43,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -97,27 +97,29 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#通知"><span class="toc-number">1.</span> <span class="toc-text">通知</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#推送"><span class="toc-number">2.</span> <span class="toc-text">推送</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#极光推送"><span class="toc-number">2.1.</span> <span class="toc-text">极光推送</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#APNs-通知"><span class="toc-number">2.1.1.</span> <span class="toc-text">APNs 通知</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#应用内消息"><span class="toc-number">2.1.2.</span> <span class="toc-text">应用内消息</span></a></li></ol></li></ol></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%80%9A%E7%9F%A5"><span class="toc-number">1.</span> <span class="toc-text">通知</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8E%A8%E9%80%81"><span class="toc-number">2.</span> <span class="toc-text">推送</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9E%81%E5%85%89%E6%8E%A8%E9%80%81"><span class="toc-number">2.1.</span> <span class="toc-text">极光推送</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%BA%94%E7%94%A8%E5%86%85%E6%B6%88%E6%81%AF"><span class="toc-number">2.1.1.</span> <span class="toc-text">应用内消息</span></a></li></ol></li></ol></li></ol>
 		
 		</div>
 		
 		<h3 id="通知"><a href="#通知" class="headerlink" title="通知"></a>通知</h3><hr>
 <p>通知有助于便于粘粘用户，让用户实时了解动态内容。</p>
 <h3 id="推送"><a href="#推送" class="headerlink" title="推送"></a>推送</h3><hr>
-<p>目前推送的第三方有很多，比如<a href="https://www.jiguang.cn/" target="_blank" rel="noopener">极光</a>、<a href="http://www.getui.com/" target="_blank" rel="noopener">个推</a>等其他第三方推送，下面我们拿极光推送进行举例说明；</p>
+<p>目前推送的第三方有很多，比如<a target="_blank" rel="noopener" href="https://www.jiguang.cn/">极光</a>、<a target="_blank" rel="noopener" href="http://www.getui.com/">个推</a>等其他第三方推送，下面我们拿极光推送进行举例说明；</p>
 <h4 id="极光推送"><a href="#极光推送" class="headerlink" title="极光推送"></a>极光推送</h4><hr>
-<p><div align="center"><img src="/images/push-notification/jpush_ios.png" alt="jpush_ios"></div></p>
-<h5 id="APNs-通知"><a href="#APNs-通知" class="headerlink" title="APNs 通知"></a>APNs 通知</h5><hr>
-<blockquote>
-<p>JPush 代理开发者的应用（需要开发者提供的应用证书）,想苹果 APNs 服务器推送，再由 APNs Server 推送到 iOS 设备上进行展示相关样式的信息，开发者也可以根据 Apple 提供的接口自行开发。同时用户可以通过 “设置” -&gt; “通知” 进行设置，开启或者关闭某个 App 的推送能力。</p>
-</blockquote>
+<div align="center">![jpush_ios](/images/push-notification/jpush_ios.png)</div>
+##### APNs 通知
+***
+> JPush 代理开发者的应用（需要开发者提供的应用证书）,想苹果 APNs 服务器推送，再由 APNs Server 推送到 iOS 设备上进行展示相关样式的信息，开发者也可以根据 Apple 提供的接口自行开发。同时用户可以通过 "设置" -> "通知" 进行设置，开启或者关闭某个 App 的推送能力。
+
 <h5 id="应用内消息"><a href="#应用内消息" class="headerlink" title="应用内消息"></a>应用内消息</h5><hr>
 <blockquote>
 <p>应用内推送，即 App 启动时，内嵌的 JPush SDK 会开启长链接到 JPush Server，从而 JPush Server 可以推送消息到 App 里。</p>
 </blockquote>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line">NSDictionary * userInfo = response.notification.request.content.userInfo;</span><br><span class="line"></span><br><span class="line">UNNotificationRequest *request = response.notification.request; // 收到推送的请求</span><br><span class="line">UNNotificationContent *content = request.content; // 收到推送的消息内容</span><br><span class="line"></span><br><span class="line">NSNumber *badge = content.badge;  // 推送消息的角标</span><br><span class="line">NSString *body = content.body;    // 推送消息体</span><br><span class="line">UNNotificationSound *sound = content.sound;  // 推送消息的声音</span><br><span class="line">NSString *subtitle = content.subtitle;  // 推送消息的副标题</span><br><span class="line">NSString *title = content.title;  // 推送消息的标题</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">if ([response.notification.request.trigger isKindOfClass:[UNPushNotificationTrigger class]]) &#123;</span><br><span class="line">    [JPUSHService handleRemoteNotification:userInfo];</span><br><span class="line">    NSLog(@&quot;iOS10 收到远程通知:%@&quot;, userInfo);</span><br><span class="line">&#125;</span><br><span class="line">completionHandler();</span><br></pre></td></tr></table></figure>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line">// log NSSet with UTF8</span><br><span class="line">// if not ,log will be \Uxxx</span><br><span class="line">- (NSString *)logDic:(NSDictionary *)dic &#123;</span><br><span class="line">    if (![dic count]) &#123;</span><br><span class="line">        return nil;</span><br><span class="line">    &#125;</span><br><span class="line">    NSString *tempStr1 = [[dic description] stringByReplacingOccurrencesOfString:@&quot;\\u&quot; withString:@&quot;\\U&quot;];</span><br><span class="line">    NSString *tempStr2 = [tempStr1 stringByReplacingOccurrencesOfString:@&quot;\&quot;&quot; withString:@&quot;\\\&quot;&quot;];</span><br><span class="line">    NSString *tempStr3 = [[@&quot;\&quot;&quot; stringByAppendingString:tempStr2] stringByAppendingString:@&quot;\&quot;&quot;];</span><br><span class="line">    NSData *tempData = [tempStr3 dataUsingEncoding:NSUTF8StringEncoding];</span><br><span class="line">    NSString *str = [NSPropertyListSerialization propertyListFromData:tempData mutabilityOption:NSPropertyListImmutable format:NULL errorDescription:NULL];</span><br><span class="line">    return str;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<figure class="highlight plain"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">// 取得 APNs 标准信息内容</span><br><span class="line">    NSDictionary *aps = [userInfo valueForKey:@&quot;aps&quot;];</span><br><span class="line">    NSString *content = [aps valueForKey:@&quot;alert&quot;]; //推送显示的内容</span><br><span class="line">    NSInteger badge = [[aps valueForKey:@&quot;badge&quot;] integerValue]; //badge数量</span><br><span class="line">    NSString *sound = [aps valueForKey:@&quot;sound&quot;]; //播放的声音</span><br><span class="line">    </span><br><span class="line">    // 取得Extras字段内容</span><br><span class="line">    NSString *customizeField1 = [userInfo valueForKey:@&quot;customizeExtras&quot;]; //服务端中Extras字段，key是自己定义的</span><br><span class="line">    NSLog(@&quot;content =[%@], badge=[%d], sound=[%@], customize field  =[%@]&quot;,content,badge,sound,customizeField1);</span><br></pre></td></tr></table></figure>  
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line">NSDictionary * userInfo = response.notification.request.content.userInfo;</span><br><span class="line"></span><br><span class="line">UNNotificationRequest *request = response.notification.request; // 收到推送的请求</span><br><span class="line">UNNotificationContent *content = request.content; // 收到推送的消息内容</span><br><span class="line"></span><br><span class="line">NSNumber *badge = content.badge;  // 推送消息的角标</span><br><span class="line">NSString *body = content.body;    // 推送消息体</span><br><span class="line">UNNotificationSound *sound = content.sound;  // 推送消息的声音</span><br><span class="line">NSString *subtitle = content.subtitle;  // 推送消息的副标题</span><br><span class="line">NSString *title = content.title;  // 推送消息的标题</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">if ([response.notification.request.trigger isKindOfClass:[UNPushNotificationTrigger class]]) &#123;</span><br><span class="line">    [JPUSHService handleRemoteNotification:userInfo];</span><br><span class="line">    NSLog(@&quot;iOS10 收到远程通知:%@&quot;, userInfo);</span><br><span class="line">&#125;</span><br><span class="line">completionHandler();</span><br></pre></td></tr></table></figure>
+
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line">// log NSSet with UTF8</span><br><span class="line">// if not ,log will be \Uxxx</span><br><span class="line">- (NSString *)logDic:(NSDictionary *)dic &#123;</span><br><span class="line">    if (![dic count]) &#123;</span><br><span class="line">        return nil;</span><br><span class="line">    &#125;</span><br><span class="line">    NSString *tempStr1 = [[dic description] stringByReplacingOccurrencesOfString:@&quot;\\u&quot; withString:@&quot;\\U&quot;];</span><br><span class="line">    NSString *tempStr2 = [tempStr1 stringByReplacingOccurrencesOfString:@&quot;\&quot;&quot; withString:@&quot;\\\&quot;&quot;];</span><br><span class="line">    NSString *tempStr3 = [[@&quot;\&quot;&quot; stringByAppendingString:tempStr2] stringByAppendingString:@&quot;\&quot;&quot;];</span><br><span class="line">    NSData *tempData = [tempStr3 dataUsingEncoding:NSUTF8StringEncoding];</span><br><span class="line">    NSString *str = [NSPropertyListSerialization propertyListFromData:tempData mutabilityOption:NSPropertyListImmutable format:NULL errorDescription:NULL];</span><br><span class="line">    return str;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">// 取得 APNs 标准信息内容</span><br><span class="line">    NSDictionary *aps = [userInfo valueForKey:@&quot;aps&quot;];</span><br><span class="line">    NSString *content = [aps valueForKey:@&quot;alert&quot;]; //推送显示的内容</span><br><span class="line">    NSInteger badge = [[aps valueForKey:@&quot;badge&quot;] integerValue]; //badge数量</span><br><span class="line">    NSString *sound = [aps valueForKey:@&quot;sound&quot;]; //播放的声音</span><br><span class="line">    </span><br><span class="line">    // 取得Extras字段内容</span><br><span class="line">    NSString *customizeField1 = [userInfo valueForKey:@&quot;customizeExtras&quot;]; //服务端中Extras字段，key是自己定义的</span><br><span class="line">    NSLog(@&quot;content =[%@], badge=[%d], sound=[%@], customize field  =[%@]&quot;,content,badge,sound,customizeField1);</span><br></pre></td></tr></table></figure>  
 	</div>
 		<footer class="article-footer clearfix">
 <div class="article-catetags">
@@ -137,7 +139,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2016/12/10/notification-push/" data-title="通知（Notification）和推送（Push） | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2016/12/10/notification-push/" data-title="通知（Notification）和推送（Push） | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -178,7 +180,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#通知"><span class="toc-number">1.</span> <span class="toc-text">通知</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#推送"><span class="toc-number">2.</span> <span class="toc-text">推送</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#极光推送"><span class="toc-number">2.1.</span> <span class="toc-text">极光推送</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#APNs-通知"><span class="toc-number">2.1.1.</span> <span class="toc-text">APNs 通知</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#应用内消息"><span class="toc-number">2.1.2.</span> <span class="toc-text">应用内消息</span></a></li></ol></li></ol></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%80%9A%E7%9F%A5"><span class="toc-number">1.</span> <span class="toc-text">通知</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8E%A8%E9%80%81"><span class="toc-number">2.</span> <span class="toc-text">推送</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9E%81%E5%85%89%E6%8E%A8%E9%80%81"><span class="toc-number">2.1.</span> <span class="toc-text">极光推送</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%E5%BA%94%E7%94%A8%E5%86%85%E6%B6%88%E6%81%AF"><span class="toc-number">2.1.1.</span> <span class="toc-text">应用内消息</span></a></li></ol></li></ol></li></ol>
  
   </div>
 
@@ -252,7 +254,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -299,7 +301,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -443,16 +445,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

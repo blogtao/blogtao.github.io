@@ -13,17 +13,18 @@
 
     
     <meta name="description" content="引言 近一年来，HTTPS 在国内很火的，这离不开免费证书的颁发机构，其次也离不开开发者对知识的探索，同时也离不开用户对网络安全的重视，下面我介绍一下关于 HTTPS。 什么是 HTTPS  HTTPS（Secure Hypertext Transfer Protocol）安全超文本传输协议是在 HTTP（Hypertext Transfer Protocol）超文本传输协议基础上开发，基于安全套">
-<meta name="keywords" content="SSL,HTTPS">
 <meta property="og:type" content="article">
 <meta property="og:title" content="SSL 或 HTTPS 优势及证书">
 <meta property="og:url" content="https://blog.imsoeasy.com/2016/11/07/ssl-https/index.html">
 <meta property="og:site_name" content="郭工笔记">
 <meta property="og:description" content="引言 近一年来，HTTPS 在国内很火的，这离不开免费证书的颁发机构，其次也离不开开发者对知识的探索，同时也离不开用户对网络安全的重视，下面我介绍一下关于 HTTPS。 什么是 HTTPS  HTTPS（Secure Hypertext Transfer Protocol）安全超文本传输协议是在 HTTP（Hypertext Transfer Protocol）超文本传输协议基础上开发，基于安全套">
-<meta property="og:locale" content="zh-CN">
-<meta property="og:updated_time" content="2020-12-04T15:30:40.000Z">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2016-11-07T14:00:05.000Z">
+<meta property="article:modified_time" content="2020-12-04T15:30:40.000Z">
+<meta property="article:author" content="郭工">
+<meta property="article:tag" content="HTTPS">
+<meta property="article:tag" content="SSL">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="SSL 或 HTTPS 优势及证书">
-<meta name="twitter:description" content="引言 近一年来，HTTPS 在国内很火的，这离不开免费证书的颁发机构，其次也离不开开发者对知识的探索，同时也离不开用户对网络安全的重视，下面我介绍一下关于 HTTPS。 什么是 HTTPS  HTTPS（Secure Hypertext Transfer Protocol）安全超文本传输协议是在 HTTP（Hypertext Transfer Protocol）超文本传输协议基础上开发，基于安全套">
 
     
     <link rel="alternative" href="/atom.xml" title="郭工笔记" type="application/atom+xml">
@@ -32,7 +33,9 @@
     <link rel="icon" href="/img/favicon.png">
     
     
-    <link rel="stylesheet" href="/css/style.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
 <!-- </script> -->
     <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
     <script>
@@ -41,7 +44,7 @@
         enable_page_level_ads: true
       });
     </script>
-</head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
   <body>
     <header>
@@ -95,7 +98,7 @@
 		<div id="toc" class="toc-article">
 			<strong class="toc-title">文章目录</strong>
 		
-			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#什么是-HTTPS"><span class="toc-number">2.</span> <span class="toc-text">什么是 HTTPS</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HTTPS-的优势"><span class="toc-number">3.</span> <span class="toc-text">HTTPS 的优势</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#防流量劫持"><span class="toc-number">3.1.</span> <span class="toc-text">防流量劫持</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#提高搜索排名"><span class="toc-number">3.2.</span> <span class="toc-text">提高搜索排名</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#杜绝钓鱼网站"><span class="toc-number">3.3.</span> <span class="toc-text">杜绝钓鱼网站</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HTTPS-与-HTTP-的区别"><span class="toc-number">4.</span> <span class="toc-text">HTTPS 与 HTTP 的区别</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#什么是-SSL-证书"><span class="toc-number">5.</span> <span class="toc-text">什么是 SSL 证书</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#SSL-证书问世"><span class="toc-number">5.1.</span> <span class="toc-text">SSL 证书问世</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#SSL-证书作用"><span class="toc-number">5.2.</span> <span class="toc-text">SSL 证书作用</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#颁发-SSL-机构"><span class="toc-number">6.</span> <span class="toc-text">颁发 SSL 机构</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#国外"><span class="toc-number">6.1.</span> <span class="toc-text">国外</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#国内"><span class="toc-number">6.2.</span> <span class="toc-text">国内</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#SSL-证书分类"><span class="toc-number">7.</span> <span class="toc-text">SSL 证书分类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#安装-SSL-证书-仅供参考"><span class="toc-number">8.</span> <span class="toc-text">安装 SSL 证书 (仅供参考)</span></a></li></ol>
+			<ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%80%E4%B9%88%E6%98%AF-HTTPS"><span class="toc-number">2.</span> <span class="toc-text">什么是 HTTPS</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HTTPS-%E7%9A%84%E4%BC%98%E5%8A%BF"><span class="toc-number">3.</span> <span class="toc-text">HTTPS 的优势</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%98%B2%E6%B5%81%E9%87%8F%E5%8A%AB%E6%8C%81"><span class="toc-number">3.1.</span> <span class="toc-text">防流量劫持</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%8F%90%E9%AB%98%E6%90%9C%E7%B4%A2%E6%8E%92%E5%90%8D"><span class="toc-number">3.2.</span> <span class="toc-text">提高搜索排名</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9D%9C%E7%BB%9D%E9%92%93%E9%B1%BC%E7%BD%91%E7%AB%99"><span class="toc-number">3.3.</span> <span class="toc-text">杜绝钓鱼网站</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HTTPS-%E4%B8%8E-HTTP-%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="toc-number">4.</span> <span class="toc-text">HTTPS 与 HTTP 的区别</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%80%E4%B9%88%E6%98%AF-SSL-%E8%AF%81%E4%B9%A6"><span class="toc-number">5.</span> <span class="toc-text">什么是 SSL 证书</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#SSL-%E8%AF%81%E4%B9%A6%E9%97%AE%E4%B8%96"><span class="toc-number">5.1.</span> <span class="toc-text">SSL 证书问世</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#SSL-%E8%AF%81%E4%B9%A6%E4%BD%9C%E7%94%A8"><span class="toc-number">5.2.</span> <span class="toc-text">SSL 证书作用</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%81%E5%8F%91-SSL-%E6%9C%BA%E6%9E%84"><span class="toc-number">6.</span> <span class="toc-text">颁发 SSL 机构</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9B%BD%E5%A4%96"><span class="toc-number">6.1.</span> <span class="toc-text">国外</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9B%BD%E5%86%85"><span class="toc-number">6.2.</span> <span class="toc-text">国内</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#SSL-%E8%AF%81%E4%B9%A6%E5%88%86%E7%B1%BB"><span class="toc-number">7.</span> <span class="toc-text">SSL 证书分类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85-SSL-%E8%AF%81%E4%B9%A6-%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83"><span class="toc-number">8.</span> <span class="toc-text">安装 SSL 证书 (仅供参考)</span></a></li></ol>
 		
 		</div>
 		
@@ -103,7 +106,7 @@
 <p>近一年来，HTTPS 在国内很火的，这离不开免费证书的颁发机构，其次也离不开开发者对知识的探索，同时也离不开用户对网络安全的重视，下面我介绍一下关于 HTTPS。</p>
 <h3 id="什么是-HTTPS"><a href="#什么是-HTTPS" class="headerlink" title="什么是 HTTPS"></a>什么是 HTTPS</h3><hr>
 <blockquote>
-<p>HTTPS（Secure Hypertext Transfer Protocol）安全超文本传输协议是在 HTTP（Hypertext Transfer Protocol）超文本传输协议基础上开发，基于安全套接字层（SSL）进行安全数据传输的加密版Http协议。简单讲，HTTPS = HTTP + SSL，是 HTTP 的安全版。</p>
+<p>HTTPS（Secure Hypertext Transfer Protocol）安全超文本传输协议是在 HTTP（Hypertext Transfer Protocol）超文本传输协议基础上开发，基于安全套接字层（SSL）进行安全数据传输的加密版Http协议。简单讲，HTTPS &#x3D; HTTP + SSL，是 HTTP 的安全版。</p>
 </blockquote>
 <h3 id="HTTPS-的优势"><a href="#HTTPS-的优势" class="headerlink" title="HTTPS 的优势"></a>HTTPS 的优势</h3><hr>
 <h4 id="防流量劫持"><a href="#防流量劫持" class="headerlink" title="防流量劫持"></a>防流量劫持</h4><hr>
@@ -120,7 +123,7 @@
 </blockquote>
 <h3 id="HTTPS-与-HTTP-的区别"><a href="#HTTPS-与-HTTP-的区别" class="headerlink" title="HTTPS 与 HTTP 的区别"></a>HTTPS 与 HTTP 的区别</h3><hr>
 <blockquote>
-<p>HTTP（Hypertext Transfer Protocol）超文本传输协议是用来在 Internet 上传送超文本的传送协议，它可以使浏览器更加高效，使网络传输减少。但 HTTP 协议采用明文传输信息，存在信息窃听、信息篡改和信息劫持的风险。<br>HTTPS(Secure Hypertext Transfer Protocol) 安全超文本传输协议是一个安全的通信通道，它基于 HTTP 开发，用于在客户计算机和服务器之间交换信息。HTTPS 使用安全套接字层(SSL)进行信息交换，简单来说 HTTPS 是 HTTP 的安全版，是使用 TLS/SSL 加密的 HTTP 协议。</p>
+<p>HTTP（Hypertext Transfer Protocol）超文本传输协议是用来在 Internet 上传送超文本的传送协议，它可以使浏览器更加高效，使网络传输减少。但 HTTP 协议采用明文传输信息，存在信息窃听、信息篡改和信息劫持的风险。<br>HTTPS(Secure Hypertext Transfer Protocol) 安全超文本传输协议是一个安全的通信通道，它基于 HTTP 开发，用于在客户计算机和服务器之间交换信息。HTTPS 使用安全套接字层(SSL)进行信息交换，简单来说 HTTPS 是 HTTP 的安全版，是使用 TLS&#x2F;SSL 加密的 HTTP 协议。</p>
 </blockquote>
 <h3 id="什么是-SSL-证书"><a href="#什么是-SSL-证书" class="headerlink" title="什么是 SSL 证书"></a>什么是 SSL 证书</h3><hr>
 <blockquote>
@@ -128,7 +131,7 @@
 </blockquote>
 <h4 id="SSL-证书问世"><a href="#SSL-证书问世" class="headerlink" title="SSL 证书问世"></a>SSL 证书问世</h4><hr>
 <blockquote>
-<p>SSL 证书就是遵守 SSL 安全套接层协议的服务器数字证书。而 SSL 安全协议最初是由美国网景 Netscape Communication 公司设计开发的,全称为:安全套接层协议 (Secure Sockets Layer) , 它指定了在应用程序协议(如 HTTP、Telnet、FTP)和 TCP/IP 之间提供数据安全性 分层的机制,它是在传输通信协议(TCP/IP)上实现的一种安全协议,采用公开密钥技术,它为 TCP/IP 连接提供数据加密、服务器认证、消息完整性以及可选的客户机认证。由于此协议很 好地解决了互联网明文传输的不安全问题,很快得到了业界的支持,并已经成为国际标准。SSL 证书由浏览器中“受信任的根证书颁发机构”在验证服务器身份后颁发,具有网站身份 验证和加密传输双重功能。</p>
+<p>SSL 证书就是遵守 SSL 安全套接层协议的服务器数字证书。而 SSL 安全协议最初是由美国网景 Netscape Communication 公司设计开发的,全称为:安全套接层协议 (Secure Sockets Layer) , 它指定了在应用程序协议(如 HTTP、Telnet、FTP)和 TCP&#x2F;IP 之间提供数据安全性 分层的机制,它是在传输通信协议(TCP&#x2F;IP)上实现的一种安全协议,采用公开密钥技术,它为 TCP&#x2F;IP 连接提供数据加密、服务器认证、消息完整性以及可选的客户机认证。由于此协议很 好地解决了互联网明文传输的不安全问题,很快得到了业界的支持,并已经成为国际标准。SSL 证书由浏览器中“受信任的根证书颁发机构”在验证服务器身份后颁发,具有网站身份 验证和加密传输双重功能。</p>
 </blockquote>
 <h4 id="SSL-证书作用"><a href="#SSL-证书作用" class="headerlink" title="SSL 证书作用"></a>SSL 证书作用</h4><hr>
 <blockquote>
@@ -137,15 +140,15 @@
 <h3 id="颁发-SSL-机构"><a href="#颁发-SSL-机构" class="headerlink" title="颁发 SSL 机构"></a>颁发 SSL 机构</h3><hr>
 <p>国内厂商经常合作的机构，从国内厂商申请的证书，一般都是与国外机构进行合作的。</p>
 <h4 id="国外"><a href="#国外" class="headerlink" title="国外"></a>国外</h4><hr>
-<p>0、<a href="https://www.symantec.com/" target="_blank" rel="noopener">赛门铁克 (Symantec)</a> 是 SSL/TLS 证书的领先提供商，为全球一百多万台网络服务器提供安全防护。选择赛门铁克后，证书颁发机构 (CA) 将妥善保护您的网站和信誉，让您安枕无忧。<br>1、<a href="https://www.geotrust.com/" target="_blank" rel="noopener">GeoTrust</a> 是全球第二大数字证书颁发机构，也是身份认证和信任服务的领导者<br>2、<a href="https://letsencrypt.org/" target="_blank" rel="noopener">Let’s Encrypt</a>，3个月续签一次，建议使用自动续签功能。<br>3、<a href="https://www.startssl.com/Certificates" target="_blank" rel="noopener">StartCom</a> 免费，不建议使用</p>
+<p>0、<a target="_blank" rel="noopener" href="https://www.symantec.com/">赛门铁克 (Symantec)</a> 是 SSL&#x2F;TLS 证书的领先提供商，为全球一百多万台网络服务器提供安全防护。选择赛门铁克后，证书颁发机构 (CA) 将妥善保护您的网站和信誉，让您安枕无忧。<br>1、<a target="_blank" rel="noopener" href="https://www.geotrust.com/">GeoTrust</a> 是全球第二大数字证书颁发机构，也是身份认证和信任服务的领导者<br>2、<a target="_blank" rel="noopener" href="https://letsencrypt.org/">Let’s Encrypt</a>，3个月续签一次，建议使用自动续签功能。<br>3、<a target="_blank" rel="noopener" href="https://www.startssl.com/Certificates">StartCom</a> 免费，不建议使用</p>
 <h4 id="国内"><a href="#国内" class="headerlink" title="国内"></a>国内</h4><hr>
-<p>0、<a href="https://www.trustasia.com" target="_blank" rel="noopener">亚洲诚信</a>® 是Symantec™（赛门铁克）的白金合作伙伴，<a href="https://mpki.trustasia.com" target="_blank" rel="noopener">登录入口</a>，近期(截止到20161130)可以关注微信，使用兑换码免费使用一年。<br>1、<a href="https://console.qcloud.com/ssl" target="_blank" rel="noopener">腾讯证书</a>申请，是基于亚洲诚信的，可以免费申请使用，有效期也是一年，百度、阿里云也提供相关 SSL 证书。<br>2、中国权威数字证书认证机构自主研发，纯国产证书，是国际CA浏览器联盟组织成员，同时通过国际WebTrust 认证，遵循全球统一鉴证标准；提供 7 * 24 小时金融级的安全保障服务；完善的风险承保计划。中文版 CPS（全球信任体系电子认证业务规则）便于用户理解双方权利和义务。(注: CFCA 服务器证书目前不支持Safari浏览器)</p>
+<p>0、<a target="_blank" rel="noopener" href="https://www.trustasia.com/">亚洲诚信</a>® 是Symantec™（赛门铁克）的白金合作伙伴，<a target="_blank" rel="noopener" href="https://mpki.trustasia.com/">登录入口</a>，近期(截止到20161130)可以关注微信，使用兑换码免费使用一年。<br>1、<a target="_blank" rel="noopener" href="https://console.qcloud.com/ssl">腾讯证书</a>申请，是基于亚洲诚信的，可以免费申请使用，有效期也是一年，百度、阿里云也提供相关 SSL 证书。<br>2、中国权威数字证书认证机构自主研发，纯国产证书，是国际CA浏览器联盟组织成员，同时通过国际WebTrust 认证，遵循全球统一鉴证标准；提供 7 * 24 小时金融级的安全保障服务；完善的风险承保计划。中文版 CPS（全球信任体系电子认证业务规则）便于用户理解双方权利和义务。(注: CFCA 服务器证书目前不支持Safari浏览器)</p>
 <h3 id="SSL-证书分类"><a href="#SSL-证书分类" class="headerlink" title="SSL 证书分类"></a>SSL 证书分类</h3><hr>
 <blockquote>
 <p>用于网站HTTPS化的SSL数字证书，当前主要分为DV SSL、OV SSL、EV SSL三种类型的证书。<br>DV 证书是域名级别验证的证书，通常无需人工审核，快速办法。适合小型网站。</p>
 </blockquote>
 <h3 id="安装-SSL-证书-仅供参考"><a href="#安装-SSL-证书-仅供参考" class="headerlink" title="安装 SSL 证书 (仅供参考)"></a>安装 SSL 证书 (仅供参考)</h3><hr>
-<p>0、<a href="https://www.trustasia.com/help/ssl-certificate-install.htm" target="_blank" rel="noopener">TrustAsia亚洲诚信 SSL证书安装指南</a><br>1、<a href="https://www.qcloud.com/doc/product/400/6814" target="_blank" rel="noopener">域名型证书申请流程</a><br>2、<a href="https://letsencrypt.org/getting-started/" target="_blank" rel="noopener">Let’s Encrypt Getting Started</a><br>3、<a href="https://help.aliyun.com/knowledge_detail/44596.html?spm=5176.7968328.237602.16.j0GboF" target="_blank" rel="noopener">Aliyun 配置</a></p>
+<p>0、<a target="_blank" rel="noopener" href="https://www.trustasia.com/help/ssl-certificate-install.htm">TrustAsia亚洲诚信 SSL证书安装指南</a><br>1、<a target="_blank" rel="noopener" href="https://www.qcloud.com/doc/product/400/6814">域名型证书申请流程</a><br>2、<a target="_blank" rel="noopener" href="https://letsencrypt.org/getting-started/">Let’s Encrypt Getting Started</a><br>3、<a target="_blank" rel="noopener" href="https://help.aliyun.com/knowledge_detail/44596.html?spm=5176.7968328.237602.16.j0GboF">Aliyun 配置</a></p>
   
 	</div>
 		<footer class="article-footer clearfix">
@@ -166,7 +169,7 @@
 
 	<div class="article-share" id="share">
 	
-	  <div data-url="https://blog.imsoeasy.com/2016/11/07/ssl-https/" data-title="SSL 或 HTTPS 优势及证书 | 郭工笔记" data-tsina="undefined" class="share clearfix">
+	  <div data-url="https://blog.imsoeasy.com/2016/11/07/ssl-https/" data-title="SSL 或 HTTPS 优势及证书 | 郭工笔记" data-tsina="" class="share clearfix">
 	  </div>
 	
 	</div>
@@ -207,7 +210,7 @@
   <div id="toc" class="toc-aside">
   <strong class="toc-title">文章目录</strong>
  
- <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#引言"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#什么是-HTTPS"><span class="toc-number">2.</span> <span class="toc-text">什么是 HTTPS</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HTTPS-的优势"><span class="toc-number">3.</span> <span class="toc-text">HTTPS 的优势</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#防流量劫持"><span class="toc-number">3.1.</span> <span class="toc-text">防流量劫持</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#提高搜索排名"><span class="toc-number">3.2.</span> <span class="toc-text">提高搜索排名</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#杜绝钓鱼网站"><span class="toc-number">3.3.</span> <span class="toc-text">杜绝钓鱼网站</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HTTPS-与-HTTP-的区别"><span class="toc-number">4.</span> <span class="toc-text">HTTPS 与 HTTP 的区别</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#什么是-SSL-证书"><span class="toc-number">5.</span> <span class="toc-text">什么是 SSL 证书</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#SSL-证书问世"><span class="toc-number">5.1.</span> <span class="toc-text">SSL 证书问世</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#SSL-证书作用"><span class="toc-number">5.2.</span> <span class="toc-text">SSL 证书作用</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#颁发-SSL-机构"><span class="toc-number">6.</span> <span class="toc-text">颁发 SSL 机构</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#国外"><span class="toc-number">6.1.</span> <span class="toc-text">国外</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#国内"><span class="toc-number">6.2.</span> <span class="toc-text">国内</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#SSL-证书分类"><span class="toc-number">7.</span> <span class="toc-text">SSL 证书分类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#安装-SSL-证书-仅供参考"><span class="toc-number">8.</span> <span class="toc-text">安装 SSL 证书 (仅供参考)</span></a></li></ol>
+ <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%A8%80"><span class="toc-number">1.</span> <span class="toc-text">引言</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%80%E4%B9%88%E6%98%AF-HTTPS"><span class="toc-number">2.</span> <span class="toc-text">什么是 HTTPS</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HTTPS-%E7%9A%84%E4%BC%98%E5%8A%BF"><span class="toc-number">3.</span> <span class="toc-text">HTTPS 的优势</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%98%B2%E6%B5%81%E9%87%8F%E5%8A%AB%E6%8C%81"><span class="toc-number">3.1.</span> <span class="toc-text">防流量劫持</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%8F%90%E9%AB%98%E6%90%9C%E7%B4%A2%E6%8E%92%E5%90%8D"><span class="toc-number">3.2.</span> <span class="toc-text">提高搜索排名</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9D%9C%E7%BB%9D%E9%92%93%E9%B1%BC%E7%BD%91%E7%AB%99"><span class="toc-number">3.3.</span> <span class="toc-text">杜绝钓鱼网站</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#HTTPS-%E4%B8%8E-HTTP-%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="toc-number">4.</span> <span class="toc-text">HTTPS 与 HTTP 的区别</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%80%E4%B9%88%E6%98%AF-SSL-%E8%AF%81%E4%B9%A6"><span class="toc-number">5.</span> <span class="toc-text">什么是 SSL 证书</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#SSL-%E8%AF%81%E4%B9%A6%E9%97%AE%E4%B8%96"><span class="toc-number">5.1.</span> <span class="toc-text">SSL 证书问世</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#SSL-%E8%AF%81%E4%B9%A6%E4%BD%9C%E7%94%A8"><span class="toc-number">5.2.</span> <span class="toc-text">SSL 证书作用</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A2%81%E5%8F%91-SSL-%E6%9C%BA%E6%9E%84"><span class="toc-number">6.</span> <span class="toc-text">颁发 SSL 机构</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9B%BD%E5%A4%96"><span class="toc-number">6.1.</span> <span class="toc-text">国外</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9B%BD%E5%86%85"><span class="toc-number">6.2.</span> <span class="toc-text">国内</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#SSL-%E8%AF%81%E4%B9%A6%E5%88%86%E7%B1%BB"><span class="toc-number">7.</span> <span class="toc-text">SSL 证书分类</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%89%E8%A3%85-SSL-%E8%AF%81%E4%B9%A6-%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83"><span class="toc-number">8.</span> <span class="toc-text">安装 SSL 证书 (仅供参考)</span></a></li></ol>
  
   </div>
 
@@ -281,7 +284,7 @@
 <!--
   <p class="asidetitle">微信打赏，赞助小猿</p>
   <p>你的支持，是对小猿的最大鼓励</p>
-  <img src="/images/ads/weixin-pay.png" width="220px" />
+  <img src="/ad/weixin-pay.png" width="220px" />
 -->
 <br />
   <p class="asidetitle">欢迎关注微博</p>
@@ -328,7 +331,7 @@
 <!--cc 图标-->
 <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png" /></a>
 	&nbsp;&nbsp;&nbsp;
-	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2025
+	Powered by <a href="https://hexo.io" target="_blank" title="hexo">Hexo</a> and Theme by <a href="https://github.com/wuchong/jacman" target="_blank" title="Jacman">Jacman</a> © 2026
 	
 	<a href="/about" target="_blank" title="郭工">郭工</a>
 	
@@ -472,16 +475,12 @@ $(document).ready(function(){
 
 
 
-<!-- Analytics Begin -->
 
-<script type="text/javascript">
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-ga('create', 'UA-79883090-2', 'blog.imsoeasy.com');  
-ga('send', 'pageview');
-</script>
+
+
+
+
+<!-- Analytics Begin -->
 
 
 

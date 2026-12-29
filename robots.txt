@@ -15,3 +15,5 @@ Disallow: /link/
 Disallow: /site/
 Disallow: /baidu_verify_IH05gTwXFo.html
 Disallow: /googlecb9885b940fa1d4b.html
+
+Sitemap: https://blog.imsoeasy.com/sitemap.xml

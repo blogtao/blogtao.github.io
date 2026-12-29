@@ -101,24 +101,6 @@
   </url>
   
   <url>
-    <loc>https://blog.imsoeasy.com/2015/04/05/git-basics/</loc>
-    
-    <lastmod>2026-11-22</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.imsoeasy.com/2015/04/09/git-basics-tag/</loc>
-    
-    <lastmod>2026-11-22</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.imsoeasy.com/2015/04/07/git-branch/</loc>
     
     <lastmod>2026-11-22</lastmod>
@@ -137,7 +119,25 @@
   </url>
   
   <url>
+    <loc>https://blog.imsoeasy.com/2015/04/05/git-basics/</loc>
+    
+    <lastmod>2026-11-22</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.imsoeasy.com/2020/03/20/heroku-guide/</loc>
+    
+    <lastmod>2026-11-22</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.imsoeasy.com/2015/04/09/git-basics-tag/</loc>
     
     <lastmod>2026-11-22</lastmod>
     

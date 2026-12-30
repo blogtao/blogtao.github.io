@@ -4,7 +4,7 @@
   <url>
     <loc>https://blog.imsoeasy.com/2026/12/29/blog-domain-change/</loc>
     
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -110,7 +110,7 @@
   </url>
   
   <url>
-    <loc>https://blog.imsoeasy.com/2015/04/09/git-basics-tag/</loc>
+    <loc>https://blog.imsoeasy.com/2015/04/07/git-branch/</loc>
     
     <lastmod>2026-11-22</lastmod>
     
@@ -128,7 +128,7 @@
   </url>
   
   <url>
-    <loc>https://blog.imsoeasy.com/2015/04/07/git-branch/</loc>
+    <loc>https://blog.imsoeasy.com/2015/04/09/git-basics-tag/</loc>
     
     <lastmod>2026-11-22</lastmod>
     
@@ -1255,7 +1255,7 @@
 
   <url>
     <loc>https://blog.imsoeasy.com/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
